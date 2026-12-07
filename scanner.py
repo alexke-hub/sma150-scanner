@@ -214,7 +214,16 @@ a{{color:var(--acc);text-decoration:none;font-weight:600}}
 .cnt{{color:var(--mut);font-size:13px;margin-inline-start:auto}}
 tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 .ext{{font-size:12px;margin-inline-start:6px;opacity:.7}}
-@media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}}}
+.btn.sm{{padding:5px 10px;font-size:13px}}.btn.ghost{{background:transparent;border:1px solid var(--line);color:var(--mut)}}
+.btn:disabled{{opacity:.4;cursor:default;filter:none}}.btn.on{{background:#14532d;color:#bbf7d0}}
+.side-a{{display:flex;gap:8px;align-items:center;flex-shrink:0}}
+.wl{{border-top:1px solid var(--line);padding:10px 12px}}
+.wl-h{{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;margin-bottom:8px;flex-wrap:wrap}}
+.wl-i{{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow-y:auto}}
+.chip{{display:inline-flex;align-items:center;gap:6px;background:#1c2029;border:1px solid var(--line);border-radius:14px;padding:3px 6px 3px 10px;font-size:13px;cursor:pointer;direction:ltr}}
+.chip:hover{{border-color:var(--acc)}}.chip i{{font-style:normal;color:var(--mut);padding:0 4px;border-radius:50%}}.chip i:hover{{color:var(--dn)}}
+.wl-e{{color:var(--mut);font-size:12px}}.star{{color:#facc15;margin-inline-start:4px}}
+@media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}.wl-i{{max-height:64px}}}}
 </style></head><body><div class="wrap">
 <h1>סורק מניות ליד SMA 150</h1>
 <div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · נתוני סגירה של {html.escape(str(data_date))}<br>{params}</div>
@@ -235,10 +244,12 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="s">SMA150</th>
 <th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
 </tr></thead><tbody id="tb"></tbody></table></div>
-<div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><a id="ctv" target="_blank" style="display:none">פתח ב-TradingView ↗</a></div>
-<div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div></div>
+<div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
+<div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div>
+<div class="wl"><div class="wl-h"><b>הרשימה שלי (<span id="wlc">0</span>)</b><span><button class="btn sm" id="wlx" type="button">ייצוא ל-TradingView</button> <button class="btn sm ghost" id="wlclr" type="button">נקה</button></span></div>
+<div class="wl-i" id="wli"></div></div></div>
 </div>
-<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · הייצוא לאקסל כולל את הרשימה המסוננת · אין לראות בכך המלצת השקעה</div>
+<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://s3.tradingview.com/tv.js"></script>
@@ -257,7 +268,7 @@ function render(){{
  r.sort((a,b)=>{{let A=a[sk],B=b[sk];if(sk==="d"){{A=Math.abs(A);B=Math.abs(B)}}return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
  if(!r.length){{tb.innerHTML='<tr><td colspan="9" class="empty">אין תוצאות</td></tr>';return}}
- tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{x.new?'<span class="badge">חדש</span>':''}}</td>
+ tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{inWL(x.t)?'<span class="star" title="ברשימה שלי">★</span>':''}}${{x.new?'<span class="badge">חדש</span>':''}}</td>
  <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
  <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num pos">${{f(x.sl)}}</td><td class="num">${{x.a}}</td>
  <td class="num">${{x.m.toFixed(1)}}</td><td>${{x.x}}</td></tr>`).join("");
@@ -266,6 +277,7 @@ function tvSym(x){{const e=x.x||"";const p=e.startsWith("Nasdaq")?"NASDAQ:":e===
 function show(x){{
  selT=x.t;document.querySelectorAll("#tb tr").forEach(tr=>tr.classList.toggle("sel",tr.dataset.t===x.t));
  document.getElementById("cs").textContent=x.t;document.getElementById("cn").textContent=x.n;
+ updAdd();
  const a=document.getElementById("ctv");a.href="https://www.tradingview.com/chart/?symbol="+tvSym(x);a.style.display="";
  const c=document.getElementById("chart");c.innerHTML="";
  if(!window.TradingView){{c.innerHTML='<div class="hint">הגרף לא נטען. אפשר לפתוח ב-TradingView בקישור למעלה.</div>';return}}
@@ -273,6 +285,33 @@ function show(x){{
   hide_top_toolbar:true,hide_legend:false,allow_symbol_change:false,save_image:false,
   studies:[{{id:"MASimple@tv-basicstudies",inputs:{{length:150}}}}]}});
 }}
+let WL=[];try{{WL=JSON.parse(localStorage.getItem("sma150_wl")||"[]")}}catch(e){{WL=[]}}
+function saveWL(){{try{{localStorage.setItem("sma150_wl",JSON.stringify(WL))}}catch(e){{}}}}
+function inWL(t){{return WL.some(w=>w.t===t)}}
+function updAdd(){{const b=document.getElementById("addb");if(!selT){{b.disabled=true;return}}b.disabled=false;const on=inWL(selT);b.textContent=on?"✓ ברשימה":"+ הוסף";b.classList.toggle("on",on);b.title=on?"לחץ להסרה מהרשימה":"הוסף את המניה לרשימה שלי"}}
+function drawWL(){{
+ document.getElementById("wlc").textContent=WL.length;
+ const box=document.getElementById("wli");
+ box.innerHTML=WL.length?WL.map(w=>`<span class="chip" data-t="${{w.t}}">${{w.t}}<i data-del="${{w.t}}" title="הסר">×</i></span>`).join(""):'<span class="wl-e">בחר מניה בטבלה ולחץ "הוסף"</span>';
+ document.getElementById("wlx").disabled=!WL.length;document.getElementById("wlclr").disabled=!WL.length;
+}}
+function toggleWL(t){{
+ if(inWL(t))WL=WL.filter(w=>w.t!==t);else{{const x=D.find(d=>d.t===t);if(!x)return;WL.push({{t:x.t,s:tvSym(x)}})}}
+ saveWL();drawWL();updAdd();render();
+}}
+document.getElementById("addb").onclick=()=>{{if(selT)toggleWL(selT)}};
+document.getElementById("wli").addEventListener("click",e=>{{
+ const del=e.target.closest("[data-del]");if(del){{e.stopPropagation();toggleWL(del.dataset.del);return}}
+ const c=e.target.closest(".chip");if(!c)return;const x=D.find(d=>d.t===c.dataset.t);
+ if(x)show(x);else{{window.open("https://www.tradingview.com/chart/?symbol="+WL.find(w=>w.t===c.dataset.t).s,"_blank")}}
+}});
+document.getElementById("wlclr").onclick=()=>{{if(confirm("לנקות את כל הרשימה?")){{WL=[];saveWL();drawWL();updAdd();render()}}}};
+document.getElementById("wlx").onclick=()=>{{
+ if(!WL.length)return;
+ const blob=new Blob([WL.map(w=>w.s).join(",")],{{type:"text/plain;charset=utf-8"}});
+ const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sma150_tradingview_"+DATA_DATE+".txt";a.click();
+}};
+drawWL();
 tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
  const H=["סימול","שם","מחיר","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש"];
