@@ -1,0 +1,2404 @@
+Ticker,Name,Exchange,MarketCap_B
+AAPL,Apple Inc.,NasdaqGS,5026.25
+GOOGL,Alphabet Inc.,NasdaqGS,3508.58
+GOOG,Alphabet Inc.,NasdaqGS,3463.83
+NVDA,NVIDIA Corporation,NasdaqGS,3351.85
+MSFT,Microsoft Corporation,NasdaqGS,3341.79
+AMZN,"Amazon.com, Inc.",NasdaqGS,2752.16
+TSM,Taiwan Semiconductor Manufactur,NYSE,1858.88
+SPCX,Space Exploration Technologies ,NasdaqGS,1792.84
+ANT,"Anthropic, PBC",NasdaqGS,1684.2
+TSLA,"Tesla, Inc.",NasdaqGS,1623.2
+META,"Meta Platforms, Inc.",NasdaqGS,1599.44
+AVGO,Broadcom Inc.,NasdaqGS,1514.1
+LLY,Eli Lilly and Company,NYSE,1268.48
+BRK-A,Berkshire Hathaway Inc.,NYSE,1236.75
+BRK-B,Berkshire Hathaway Inc. New,NYSE,1236.36
+WMT,Walmart Inc.,NasdaqGS,1003.75
+SKHY,SK hynix Inc.,NasdaqGS,933.09
+JPM,JP Morgan Chase & Co.,NYSE,844.09
+MU,"Micron Technology, Inc.",NasdaqGS,825.19
+V,Visa Inc.,NYSE,804.1
+AMD,"Advanced Micro Devices, Inc.",NasdaqGS,746.67
+XOM,ExxonMobil Holdings Corporation,NYSE,662.06
+JNJ,Johnson & Johnson,NYSE,645.86
+MA,Mastercard Incorporated,NYSE,582.0
+ABBV,AbbVie Inc.,NYSE,511.81
+ASML,ASML Holding N.V. - New York Re,NasdaqGS,510.04
+COST,Costco Wholesale Corporation,NasdaqGS,489.68
+CSCO,"Cisco Systems, Inc.",NasdaqGS,431.54
+PLTR,Palantir Technologies Inc.,NasdaqGS,428.7
+CVX,Chevron Corporation,NYSE,414.27
+KO,Coca-Cola Company (The),NYSE,411.78
+PG,Procter & Gamble Company (The),NYSE,407.65
+PANW,"Palo Alto Networks, Inc.",NasdaqGS,383.09
+MRK,"Merck & Company, Inc.",NYSE,356.38
+HD,"Home Depot, Inc. (The)",NYSE,356.02
+GE,GE Aerospace,NYSE,348.05
+UNH,UnitedHealth Group Incorporated,NYSE,324.5
+BAC,Bank of America Corporation,NYSE,322.93
+INTC,Intel Corporation,NasdaqGS,310.98
+ORCL,Oracle Corporation,NYSE,304.04
+PM,Philip Morris International Inc,NYSE,297.11
+NVS,Novartis AG,NYSE,295.4
+AZN,AstraZeneca PLC,NYSE,293.33
+JPM-PC,J P Morgan Chase & Co Depositar,NYSE,0.0
+HSBC,"HSBC Holdings, plc.",NYSE,283.39
+RTX,RTX Corporation,NYSE,278.34
+JPM-PD,J P Morgan Chase & Co Depositar,NYSE,0.0
+CRWD,"CrowdStrike Holdings, Inc.",NasdaqGS,275.49
+SHEL,Shell PLC,NYSE,275.15
+CAT,"Caterpillar, Inc.",NYSE,268.35
+MS,Morgan Stanley,NYSE,265.56
+AMGN,Amgen Inc.,NasdaqGS,262.53
+TMO,Thermo Fisher Scientific Inc,NYSE,261.55
+RY,Royal Bank Of Canada,NYSE,260.73
+TXN,Texas Instruments Incorporated,NasdaqGS,257.86
+IBM,International Business Machines,NYSE,255.76
+AMAT,"Applied Materials, Inc.",NasdaqGS,255.22
+TM,Toyota Motor Corporation,NYSE,254.93
+ANET,"Arista Networks, Inc.",NYSE,247.69
+LRCX,Lam Research Corporation,NasdaqGS,245.46
+LIN,Linde plc,NasdaqGS,242.82
+WFC,Wells Fargo & Company,NYSE,241.92
+NFLX,"Netflix, Inc.",NasdaqGS,238.08
+BML-PG,Bank of America Corporation Dep,NYSE,0.0
+GS,"Goldman Sachs Group, Inc. (The)",NYSE,236.37
+BML-PH,Bank of America Corporation Dep,NYSE,0.0
+SAP,SAP  SE,NYSE,235.99
+MUFG,"Mitsubishi UFJ Financial Group,",NYSE,229.91
+DELL,Dell Technologies Inc.,NYSE,225.82
+DIS,Walt Disney Company (The),NYSE,222.1
+GILD,"Gilead Sciences, Inc.",NasdaqGS,216.96
+BML-PL,Bank of America Corporation Dep,NYSE,0.0
+BAC-PB,Bank of America Corporation Dep,NYSE,0.0
+BABA,Alibaba Group Holding Limited,NYSE,212.56
+BAC-PK,Bank of America Corporation Dep,NYSE,0.0
+BML-PJ,Bank of America Corporation Dep,NYSE,0.0
+BAC-PE,Bank of America Corporation Dep,NYSE,0.0
+GEV,GE Vernova Inc.,NYSE,207.82
+AXP,American Express Company,NYSE,207.23
+MCD,McDonald's Corporation,NYSE,200.89
+VZ,Verizon Communications Inc.,NYSE,200.81
+APH,Amphenol Corporation,NYSE,195.89
+BHP,BHP Group Limited,NYSE,193.56
+C,"Citigroup, Inc.",NYSE,192.98
+TTE,TotalEnergies SE,NYSE,191.28
+KLAC,KLA Corporation,NasdaqGS,189.78
+PEP,"Pepsico, Inc.",NasdaqGS,188.29
+WELL,Welltower Inc.,NYSE,186.42
+NEE,"NextEra Energy, Inc.",NYSE,183.39
+TD,Toronto Dominion Bank (The),NYSE,182.79
+SHOP,Shopify Inc.,NasdaqGS,182.26
+NVO,Novo Nordisk A/S,NYSE,181.62
+DE,Deere & Company,NYSE,180.69
+ABT,Abbott Laboratories,NYSE,179.79
+UNP,Union Pacific Corporation,NYSE,179.61
+TMUS,"T-Mobile US, Inc.",NasdaqGS,178.14
+BLK,"BlackRock, Inc.",NYSE,176.77
+QCOM,QUALCOMM Incorporated,NasdaqGS,173.31
+ARM,Arm Holdings plc,NasdaqGS,172.69
+ADI,"Analog Devices, Inc.",NasdaqGS,168.98
+SAN,"Banco Santander, S.A. Sponsored",NYSE,165.09
+PFE,"Pfizer, Inc.",NYSE,164.5
+DHR,Danaher Corporation,NYSE,163.64
+WFC-PY,Wells Fargo & Company Depositar,NYSE,0.0
+COP,ConocoPhillips,NYSE,162.37
+WFC-PL,Wells Fargo & Company 7.50% Non,NYSE,0.0
+SCHW,Charles Schwab Corporation (The,NYSE,155.15
+T,AT&T Inc.,NYSE,154.27
+BUD,Anheuser-Busch Inbev SA Sponsor,NYSE,153.79
+SONY,Sony Group Corporation,NYSE,152.76
+TJX,"TJX Companies, Inc. (The)",NYSE,151.9
+ACN,Accenture plc,NYSE,151.6
+SMFG,Sumitomo Mitsui Financial Group,NYSE,147.79
+HDB,HDFC Bank Limited,NYSE,147.3
+ISRG,"Intuitive Surgical, Inc.",NasdaqGS,146.16
+LMT,Lockheed Martin Corporation,NYSE,144.87
+CB,Chubb Limited,NYSE,144.15
+UL,Unilever PLC,NYSE,143.67
+CRM,"Salesforce, Inc.",NYSE,143.46
+VRTX,Vertex Pharmaceuticals Incorpor,NasdaqGS,138.77
+NET,"Cloudflare, Inc.",NYSE,137.63
+MRVL,"Marvell Technology, Inc.",NasdaqGS,136.72
+SPGI,S&P Global Inc.,NYSE,136.01
+UBS,UBS Group AG Registered,NYSE,134.51
+IBN,ICICI Bank Limited,NYSE,134.45
+LOW,"Lowe's Companies, Inc.",NYSE,134.39
+BA,Boeing Company (The),NYSE,134.31
+ETN,"Eaton Corporation, PLC",NYSE,133.17
+BMY,Bristol-Myers Squibb Company,NYSE,132.62
+PGR,Progressive Corporation (The),NYSE,132.39
+MO,"Altria Group, Inc.",NYSE,131.88
+UBER,"Uber Technologies, Inc.",NYSE,131.82
+FTNT,"Fortinet, Inc.",NasdaqGS,130.96
+RIO,Rio Tinto Plc,NYSE,130.56
+SCCO,Southern Copper Corporation,NYSE,130.31
+BTI,British American Tobacco  Indus,NYSE,130.2
+SPOT,Spotify Technology S.A.,NYSE,129.59
+SNY,Sanofi,NasdaqGS,129.11
+APP,Applovin Corporation,NasdaqGS,128.38
+BBVA,Banco Bilbao Vizcaya Argentaria,NYSE,128.3
+ADP,"Automatic Data Processing, Inc.",NasdaqGS,126.35
+SBUX,Starbucks Corporation,NasdaqGS,124.69
+STX,Seagate Technology Holdings PLC,NasdaqGS,124.68
+MCK,McKesson Corporation,NYSE,123.98
+PLD,"Prologis, Inc.",NYSE,124.81
+SYK,Stryker Corporation,NYSE,120.41
+PH,Parker-Hannifin Corporation,NYSE,119.93
+PDD,PDD Holdings Inc.,NasdaqGS,119.48
+NEM,Newmont Corporation,NYSE,118.91
+WDC,Western Digital Corporation,NasdaqGS,118.15
+SNDK,Sandisk Corporation,NasdaqGS,116.63
+MDT,Medtronic plc.,NYSE,115.35
+CME,CME Group Inc.,NasdaqGS,114.33
+BP,BP p.l.c.,NYSE,113.92
+BKNG,Booking Holdings Inc. Common St,NasdaqGS,111.93
+SO,Southern Company (The),NYSE,111.56
+BMO,Bank Of Montreal,NYSE,110.87
+CVS,CVS Health Corporation,NYSE,110.1
+MAR,Marriott International,NasdaqGS,108.93
+ENB,Enbridge Inc,NYSE,108.67
+COF,Capital One Financial Corporati,NYSE,106.53
+PBR,Petroleo Brasileiro S.A. Petrob,NYSE,106.27
+ABNB,"Airbnb, Inc.",NasdaqGS,107.69
+REGN,"Regeneron Pharmaceuticals, Inc.",NasdaqGS,105.4
+GSK,GSK plc,NYSE,104.56
+SNOW,Snowflake Inc.,NYSE,104.43
+WFC-PC,Wells Fargo & Company Depositar,NYSE,103.95
+DUK,Duke Energy Corporation (Holdin,NYSE,103.05
+MRNA,"Moderna, Inc.",NasdaqGS,102.51
+MPC,Marathon Petroleum Corporation,NYSE,102.44
+MRSH,Marsh,NYSE,102.37
+GD,General Dynamics Corporation,NYSE,101.9
+BNS,Bank Nova Scotia Halifax Pfd 3,NYSE,101.49
+UPS,"United Parcel Service, Inc.",NYSE,101.41
+EQIX,"Equinix, Inc.",NasdaqGS,100.43
+PBR-A,Petroleo Brasileiro S.A. Petrob,NYSE,100.23
+VLO,Valero Energy Corporation,NYSE,99.39
+MMM,3M Company,NYSE,99.23
+PWR,"Quanta Services, Inc.",NYSE,98.67
+ICE,Intercontinental Exchange Inc.,NYSE,98.63
+BNY,The Bank of New York Mellon Cor,NYSE,98.34
+CM,Canadian Imperial Bank of Comme,NYSE,98.33
+HCA,"HCA Healthcare, Inc.",NYSE,98.31
+PSX,Phillips 66,NYSE,98.23
+GLW,Corning Incorporated,NYSE,97.28
+WM,"Waste Management, Inc.",NYSE,97.19
+CSX,CSX Corporation,NasdaqGS,96.52
+BX,Blackstone Inc.,NYSE,150.45
+BN,Brookfield Corporation Ltd.,NYSE,96.34
+CNQ,Canadian Natural Resources Limi,NYSE,95.85
+WAT,Waters Corporation,NYSE,95.6
+EQNR,Equinor ASA,NYSE,93.77
+MSI,"Motorola Solutions, Inc.",NYSE,93.74
+TT,Trane Technologies plc,NYSE,92.45
+AEM,Agnico Eagle Mines Limited,NYSE,92.37
+EMR,Emerson Electric Company,NYSE,91.61
+WMB,"Williams Companies, Inc. (The)",NYSE,91.39
+HWM,Howmet Aerospace Inc.,NYSE,90.92
+MNST,Monster Beverage Corporation,NasdaqGS,88.38
+USB,U.S. Bancorp,NYSE,88.38
+CTAS,Cintas Corporation,NasdaqGS,88.3
+RCL,Royal Caribbean Cruises Ltd.,NYSE,88.16
+ECL,Ecolab Inc.,NYSE,87.88
+NOW,"ServiceNow, Inc.",NYSE,87.66
+SHW,Sherwin-Williams Company (The),NYSE,87.58
+CEG,Constellation Energy Corporatio,NasdaqGS,87.22
+AMT,American Tower Corporation (REI,NYSE,87.09
+CMCSA,Comcast Corporation,NasdaqGS,86.82
+JCI,Johnson Controls International ,NYSE,86.6
+BAM,Brookfield Asset Management Inc,NYSE,86.54
+ADBE,Adobe Inc.,NasdaqGS,85.08
+MCO,Moody's Corporation,NYSE,84.76
+KKR,KKR & Co. Inc.,NYSE,87.01
+PNC,"PNC Financial Services Group, I",NYSE,84.44
+MDLZ,"Mondelez International, Inc.",NasdaqGS,84.22
+ING,"ING Group, N.V.",NYSE,84.09
+ELV,"Elevance Health, Inc.",NYSE,84.04
+NGG,"National Grid Transco, PLC Nati",NYSE,83.88
+CP,Canadian Pacific Kansas City Li,NYSE,83.59
+TRV,"The Travelers Companies, Inc.",NYSE,83.56
+NOC,Northrop Grumman Corporation,NYSE,83.36
+HLT,Hilton Worldwide Holdings Inc.,NasdaqGS,82.29
+ITW,Illinois Tool Works Inc.,NYSE,81.91
+EPD,Enterprise Products Partners L.,NYSE,80.36
+CDNS,"Cadence Design Systems, Inc.",NasdaqGS,80.29
+TGT,Target Corporation,NYSE,80.06
+CL,Colgate-Palmolive Company,NYSE,78.76
+SU,Suncor Energy  Inc.,NYSE,78.13
+SNPS,"Synopsys, Inc.",NasdaqGS,77.89
+EOG,"EOG Resources, Inc.",NYSE,77.73
+FCX,"Freeport-McMoRan, Inc.",NYSE,77.57
+CNI,Canadian National Railway Compa,NYSE,77.34
+RSG,"Republic Services, Inc.",NYSE,76.56
+E,ENI S.p.A.,NYSE,76.54
+NSC,Norfolk Southern Corporation,NYSE,76.12
+FDX,FedEx Corporation,NYSE,75.95
+ASX,"ASE Technology Holding Co., Ltd",NYSE,75.43
+MELI,"MercadoLibre, Inc.",NasdaqGS,75.01
+SPG,"Simon Property Group, Inc.",NYSE,88.04
+DASH,"DoorDash, Inc.",NasdaqGS,74.72
+ARGX,argenx SE,NasdaqGS,74.69
+AJG,Arthur J. Gallagher & Co.,NYSE,74.56
+KMI,"Kinder Morgan, Inc.",NYSE,74.03
+TAK,Takeda Pharmaceutical Company L,NYSE,73.87
+HON,Honeywell International Inc.,NasdaqGS,73.86
+VRT,"Vertiv Holdings, LLC",NYSE,73.75
+AMX,"America Movil, S.A.B. de C.V.",NYSE,73.21
+ORLY,"O'Reilly Automotive, Inc.",NasdaqGS,73.04
+INTU,Intuit Inc.,NasdaqGS,72.89
+RELX,RELX PLC PLC,NYSE,72.75
+CI,The Cigna Group,NYSE,72.15
+SLB,SLB Limited,NYSE,71.48
+GM,General Motors Company,NasdaqGS,71.19
+APO,"Apollo Global Management, Inc. ",NYSE,71.15
+BCS,Barclays PLC,NYSE,71.07
+RACE,Ferrari N.V.,NYSE,70.96
+APD,"Air Products and Chemicals, Inc",NYSE,70.92
+AON,Aon plc,NYSE,70.73
+AEP,American Electric Power Company,NasdaqGS,70.61
+URI,"United Rentals, Inc.",NYSE,70.44
+TRP,TC Energy Corporation,NYSE,69.95
+USB-PH,U.S. Bancorp Depositary Shares ,NYSE,0.0
+MFC,Manulife Financial Corporation,NYSE,69.44
+GWW,"W.W. Grainger, Inc.",NYSE,69.31
+COR,"Cencora, Inc.",NYSE,68.31
+GS-PA,"Goldman Sachs Group, Inc. (The)",NYSE,0.0
+NXPI,NXP Semiconductors N.V.,NasdaqGS,67.7
+KMB,Kimberly-Clark Corporation,NasdaqGS,67.36
+DDOG,"Datadog, Inc.",NasdaqGS,67.35
+TRGP,"Targa Resources, Inc.",NYSE,66.93
+NTES,"NetEase, Inc.",NasdaqGS,66.77
+TDG,Transdigm Group Incorporated,NYSE,66.43
+LNG,"Cheniere Energy, Inc.",NYSE,66.29
+ALL,Allstate Corporation (The),NYSE,66.17
+ROST,"Ross Stores, Inc.",NasdaqGS,65.5
+MPWR,"Monolithic Power Systems, Inc.",NasdaqGS,65.34
+BSX,Boston Scientific Corporation,NYSE,65.18
+GS-PD,"Goldman Sachs Group, Inc. (The)",NYSE,0.0
+DLR,"Digital Realty Trust, Inc.",NYSE,65.23
+CRH,CRH PLC,NYSE,63.91
+MS-PA,Morgan Stanley Dep Shs repstg 1,NYSE,0.0
+BE,Bloom Energy Corporation,NYSE,63.72
+MS-PE,Morgan Stanley DEPOSITARY SHARE,NYSE,0.0
+WPM,Wheaton Precious Metals Corp,NYSE,63.26
+PSA,Public Storage,NYSE,63.19
+MS-PF,Morgan Stanley Dep Shs Rpstg 1/,NYSE,0.0
+MET,"MetLife, Inc.",NYSE,62.55
+CAH,"Cardinal Health, Inc.",NYSE,62.43
+FAST,Fastenal Company,NasdaqGS,62.33
+HOOD,"Robinhood Markets, Inc.",NasdaqGS,62.19
+TEL,TE Connectivity plc,NYSE,62.1
+EW,Edwards Lifesciences Corporatio,NYSE,61.91
+B,Barrick Mining Corporation,NYSE,61.82
+NDAQ,"Nasdaq, Inc.",NasdaqGS,61.73
+NUE,Nucor Corporation,NYSE,61.67
+USB-PP,U.S. Bancorp Depositary Shares ,NYSE,0.0
+AFL,AFLAC Incorporated,NYSE,61.28
+D,"Dominion Energy, Inc.",NYSE,60.84
+CMI,Cummins Inc.,NYSE,60.83
+HPE,Hewlett Packard Enterprise Comp,NYSE,60.83
+MS-PI,Morgan Stanley Depository Share,NYSE,0.0
+DB,Deutsche Bank AG,NYSE,60.3
+PCAR,PACCAR Inc.,NasdaqGS,59.86
+NWG,NatWest Group plc,NYSE,59.85
+BDX,"Becton, Dickinson and Company",NYSE,58.99
+DEO,Diageo plc,NYSE,58.42
+MPLX,MPLX LP,NYSE,58.32
+OKE,"ONEOK, Inc.",NYSE,58.1
+NU,Nu Holdings Ltd.,NYSE,58.01
+IMO,Imperial Oil Limited,NYSE American,57.92
+O,Realty Income Corporation,NYSE,57.46
+IDXX,"IDEXX Laboratories, Inc.",NasdaqGS,56.81
+MS-PK,Morgan Stanley Depositary Share,NYSE,0.0
+GRMN,Garmin Ltd.,NYSE,55.89
+AME,"AMETEK, Inc.",NYSE,55.38
+TFC,Truist Financial Corporation,NYSE,55.25
+DAL,"Delta Air Lines, Inc.",NYSE,54.86
+OXY,Occidental Petroleum Corporatio,NYSE,54.55
+SRE,DBA Sempra,NYSE,53.53
+CCEP,Coca-Cola Europacific Partners ,NasdaqGS,53.0
+CVNA,Carvana Co.,NYSE,80.74
+ETR,Entergy Corporation,NYSE,52.55
+XEL,Xcel Energy Inc.,NasdaqGS,52.48
+INFY,Infosys Limited,NYSE,52.46
+LITE,Lumentum Holdings Inc.,NasdaqGS,52.4
+HONA,Honeywell Aerospace Inc.,NasdaqGS,52.28
+CVE,Cenovus Energy Inc,NYSE,52.08
+A,"Agilent Technologies, Inc.",NYSE,51.96
+FNV,Franco-Nevada Corporation,NYSE,51.91
+NKE,"Nike, Inc.",NYSE,51.6
+HUM,Humana Inc.,NYSE,51.6
+ONC,BeOne Medicines Ltd.,NasdaqGS,51.53
+DUK-PA,Duke Energy Corporation Deposit,NYSE,0.0
+VMRK,Vivmark Residential,NYSE,51.44
+HEI,Heico Corporation,NYSE,51.22
+FANG,"Diamondback Energy, Inc.",NasdaqGS,50.91
+AZO,"AutoZone, Inc.",NYSE,50.63
+ADSK,"Autodesk, Inc.",NasdaqGS,50.3
+LHX,"L3Harris Technologies, Inc.",NYSE,50.3
+KDP,Keurig Dr Pepper Inc.,NasdaqGS,50.19
+FERG,Ferguson Enterprises Inc.,NYSE,50.12
+WAB,Westinghouse Air Brake Technolo,NYSE,50.12
+DVN,Devon Energy Corporation,NYSE,49.68
+KEYS,Keysight Technologies Inc.,NYSE,49.57
+CMG,"Chipotle Mexican Grill, Inc.",NYSE,48.89
+ROP,"Roper Technologies, Inc.",NasdaqGS,48.78
+ZS,"Zscaler, Inc.",NasdaqGS,48.74
+BKR,Baker Hughes Company,NasdaqGS,48.57
+COHR,Coherent Corp.,NYSE,48.12
+VTR,"Ventas, Inc.",NYSE,47.99
+F,Ford Motor Company,NYSE,47.84
+TRI,Thomson Reuters Corp,NasdaqGS,47.8
+PYPL,"PayPal Holdings, Inc.",NasdaqGS,47.77
+EXC,Exelon Corporation,NasdaqGS,47.56
+VYLR,Vylor Inc.,NYSE,47.45
+EBAY,eBay Inc.,NasdaqGS,47.42
+MSCI,MSCI Inc.,NYSE,47.24
+TEVA,Teva Pharmaceutical Industries ,NYSE,47.1
+XYZ,"Block, Inc.",NYSE,46.51
+MT,Arcelor Mittal NY Registry Shar,NYSE,46.3
+CARR,Carrier Global Corporation,NYSE,45.85
+UI,Ubiquiti Inc.,NYSE,45.84
+YUM,"Yum! Brands, Inc.",NYSE,45.23
+WCN,"Waste Connections, Inc.",NYSE,45.2
+LYV,"Live Nation Entertainment, Inc.",NYSE,45.17
+ED,"Consolidated Edison, Inc.",NYSE,45.17
+VIK,Viking Holdings Ltd,NYSE,45.03
+HMC,"Honda Motor Company, Ltd.",NYSE,44.86
+FITB,Fifth Third Bancorp,NYSE,44.8
+SPG-PJ,"Simon Property Group, Inc. Simo",NYSE,0.0
+BIIB,Biogen Inc.,NasdaqGS,44.57
+VEEV,Veeva Systems Inc.,NYSE,44.48
+NTRA,"Natera, Inc.",NasdaqGS,44.45
+STT,State Street Corporation,NYSE,44.4
+ROK,"Rockwell Automation, Inc.",NYSE,44.19
+CTA-PB,"EIDP, Inc. Preferred Stock $4.5",NYSE,0.0
+FMX,Fomento Economico Mexicano S.A.,NYSE,43.97
+FER,Ferrovial N.V.,NasdaqGS,43.87
+VST,Vistra Corp.,NYSE,43.8
+IQV,"IQVIA Holdings, Inc.",NYSE,43.7
+VALE,VALE S.A.,NYSE,43.54
+TTWO,"Take-Two Interactive Software, ",NasdaqGS,43.5
+JBS,JBS N.V.,NYSE,43.35
+RKT,"Rocket Companies, Inc.",NYSE,43.19
+AMP,"Ameriprise Financial, Inc.",NYSE,43.19
+RBLX,Roblox Corporation,NYSE,42.76
+SE,Sea Limited,NYSE,42.27
+SCHW-PD,The Charles Schwab Corporation ,NYSE,0.0
+AU,AngloGold Ashanti PLC,NYSE,41.94
+AIG,"American International Group, I",NYSE,41.6
+PAYX,"Paychex, Inc.",NasdaqGS,41.4
+FIX,"Comfort Systems USA, Inc.",NYSE,41.39
+EL,"Estee Lauder Companies, Inc. (T",NYSE,41.32
+WDAY,"Workday, Inc.",NasdaqGS,41.3
+SYY,Sysco Corporation,NYSE,41.05
+KR,Kroger Company (The),NYSE,40.98
+PRU,"Prudential Financial, Inc.",NYSE,40.89
+RVMD,"Revolution Medicines, Inc.",NasdaqGS,40.52
+DHI,"D.R. Horton, Inc.",NYSE,40.04
+OKTA,"Okta, Inc.",NasdaqGS,39.96
+MLM,"Martin Marietta Materials, Inc.",NYSE,39.54
+CIEN,Ciena Corporation,NYSE,39.42
+KB,KB Financial Group Inc,NYSE,39.42
+WEC,"WEC Energy Group, Inc.",NYSE,39.26
+CBRE,CBRE Group Inc,NYSE,39.22
+SLF,Sun Life Financial Inc.,NYSE,39.03
+CCL,Carnival Corporation Ltd.,NYSE,39.02
+FOXA,Fox Corporation,NasdaqGS,38.83
+CHT,"Chunghwa Telecom Co., Ltd.",NYSE,38.17
+GEHC,GE HealthCare Technologies Inc.,NasdaqGS,38.02
+PEG,Public Service Enterprise Group,NYSE,38.02
+STM,STMicroelectronics N.V.,NYSE,37.94
+MET-PA,"MetLife, Inc. Preferred Series ",NYSE,0.0
+RKLB,Rocket Lab Corporation,NasdaqGS,37.64
+VMC,Vulcan Materials Company (Holdi,NYSE,37.5
+ODFL,"Old Dominion Freight Line, Inc.",NasdaqGS,37.48
+INSM,Insmed Incorporated,NasdaqGS,37.47
+P,"Everpure, Inc.",NYSE,37.46
+HEI-A,Heico Corporation,NYSE,37.23
+ALC,Alcon Inc.,NYSE,37.07
+SN,"SharkNinja, Inc.",NYSE,37.02
+BIP,Brookfield Infrastructure Partn,NYSE,52.26
+TER,"Teradyne, Inc.",NasdaqGS,36.78
+CTA-PA,"EIDP, Inc. Preferred Stock $3.5",NYSE,0.0
+CCI,Crown Castle Inc.,NYSE,36.55
+IX,ORIX Corporation,NYSE,36.52
+HIG,"The Hartford Insurance Group, I",NYSE,35.96
+HSY,The Hershey Company,NYSE,35.89
+MET-PE,"MetLife, Inc. Depositary Shares",NYSE,0.0
+ALAB,"Astera Labs, Inc.",NasdaqGS,35.21
+MDLN,Medline Inc.,NasdaqGS,51.3
+GMAB,Genmab A/S,NasdaqGS,35.14
+UMC,United Microelectronics Corpora,NYSE,34.78
+UAL,"United Airlines Holdings, Inc.",NasdaqGS,34.75
+ESLT,Elbit Systems Ltd.,NasdaqGS,34.4
+TEAM,Atlassian Corporation,NasdaqGS,34.37
+ACGL,Arch Capital Group Ltd.,NasdaqGS,34.3
+ROIV,Roivant Sciences Ltd.,NasdaqGS,34.19
+MTD,"Mettler-Toledo International, I",NYSE,34.04
+MCHP,Microchip Technology Incorporat,NasdaqGS,34.01
+IBKR,"Interactive Brokers Group, Inc.",NasdaqGS,127.86
+JD,"JD.com, Inc.",NasdaqGS,33.95
+IR,Ingersoll Rand Inc.,NYSE,33.74
+EXR,Extra Space Storage Inc,NYSE,35.26
+RMD,ResMed Inc.,NYSE,33.71
+NTAP,"NetApp, Inc.",NasdaqGS,33.7
+SUNB,"Sunbelt Rentals Holdings, Inc.",NYSE,33.66
+ERIC,Ericsson,NasdaqGS,33.48
+STLD,"Steel Dynamics, Inc.",NasdaqGS,33.12
+ZTS,Zoetis Inc.,NYSE,33.11
+WTW,Willis Towers Watson Public Lim,NasdaqGS,32.79
+NTR,Nutrien Ltd.,NYSE,32.54
+RPRX,Royalty Pharma plc,NasdaqGS,41.84
+ALL-PB,Allstate Corporation (The) 5.10,NYSE,0.0
+CNC,Centene Corporation,NYSE,32.31
+PSA-PH,Public Storage Depositary Share,NYSE,0.0
+GFI,Gold Fields Limited,NYSE,32.15
+PCG,Pacific Gas & Electric Co.,NYSE,32.09
+ILMN,"Illumina, Inc.",NasdaqGS,31.87
+VOD,Vodafone Group Plc,NasdaqGS,31.81
+AEE,Ameren Corporation,NYSE,31.5
+IRM,Iron Mountain Incorporated (Del,NYSE,31.44
+ADM,Archer-Daniels-Midland Company,NYSE,31.42
+EQT,EQT Corporation,NYSE,31.4
+ARES,Ares Management Corporation,NYSE,45.73
+AWK,"American Water Works Company, I",NYSE,31.27
+FTS,Fortis Inc.,NYSE,31.1
+TDY,Teledyne Technologies Incorpora,NYSE,31.02
+LH,Labcorp Holdings Inc.,NYSE,31.0
+RJF,"Raymond James Financial, Inc.",NYSE,30.89
+VG,"Venture Global, Inc.",NYSE,30.82
+SHG,Shinhan Financial Group Co Ltd,NYSE,30.73
+PUK,Prudential Public Limited Compa,NYSE,30.7
+EXPE,"Expedia Group, Inc.",NasdaqGS,30.62
+NTRS,Northern Trust Corporation,NasdaqGS,30.5
+VRSN,"VeriSign, Inc.",NasdaqGS,30.27
+KHC,The Kraft Heinz Company,NYSE,30.23
+DG,Dollar General Corporation,NYSE,30.17
+OTIS,Otis Worldwide Corporation,NYSE,30.17
+PBA,Pembina Pipeline Corp.,NYSE,30.17
+AXON,"Axon Enterprise, Inc.",NasdaqGS,29.9
+CPAY,"Corpay, Inc.",NYSE,29.79
+NBIS,Nebius Group N.V.,NasdaqGS,29.77
+CQP,"Cheniere Energy Partners, LP",NYSE,29.76
+DGX,Quest Diagnostics Incorporated,NYSE,29.75
+MTB,M&T Bank Corporation,NYSE,29.69
+CTSH,Cognizant Technology Solutions ,NasdaqGS,29.51
+PHG,Koninklijke Philips N.V. NY Reg,NYSE,29.49
+ATO,Atmos Energy Corporation,NYSE,29.39
+EME,"EMCOR Group, Inc.",NYSE,29.33
+VLTO,Veralto Corp,NYSE,29.26
+TS,Tenaris S.A.,NYSE,29.2
+TWLO,Twilio Inc.,NYSE,29.2
+CPNG,"Coupang, Inc.",NYSE,29.02
+CINF,Cincinnati Financial Corporatio,NasdaqGS,28.95
+RYAAY,Ryanair Holdings plc,NasdaqGS,28.88
+HBAN,Huntington Bancshares Incorpora,NasdaqGS,28.82
+CCJ,Cameco Corporation,NYSE,28.77
+DTE,DTE Energy Company,NYSE,28.74
+FISV,"Fiserv, Inc.",NasdaqGS,28.74
+WRB,W.R. Berkley Corporation,NYSE,28.57
+DLTR,"Dollar Tree, Inc.",NasdaqGS,28.41
+HPQ,HP Inc.,NYSE,28.41
+ULTA,"Ulta Beauty, Inc.",NasdaqGS,28.29
+FWONK,Liberty Media Corporation - Ser,NasdaqGS,28.19
+QSR,Restaurant Brands International,NYSE,36.99
+DOV,Dover Corporation,NYSE,28.08
+BAP,Credicorp Ltd.,NYSE,27.99
+TECK,Teck Resources Ltd,NYSE,27.86
+CNP,"CenterPoint Energy, Inc (Holdin",NYSE,27.76
+PSA-PK,Public Storage Depositary Share,NYSE,0.0
+FE,FirstEnergy Corp.,NYSE,27.71
+PPG,"PPG Industries, Inc.",NYSE,27.71
+DRI,"Darden Restaurants, Inc.",NYSE,27.51
+ATI,ATI Inc.,NYSE,27.48
+TW,Tradeweb Markets Inc.,NasdaqGS,28.12
+MSTR,Strategy Inc,NasdaqGS,27.42
+FLEX,Flex Ltd.,NasdaqGS,27.33
+BSP,Bending Spoons S.p.A.,NasdaqGS,27.28
+ES,Eversource Energy (D/B/A),NYSE,27.21
+ALL-PH,Allstate Corporation (The) Depo,NYSE,27.2
+FWONA,Liberty Media Corporation - Ser,NasdaqGS,27.19
+VICI,VICI Properties Inc.,NYSE,27.17
+DXCM,"DexCom, Inc.",NasdaqGS,27.05
+CHD,"Church & Dwight Company, Inc.",NYSE,26.97
+PPL,PPL Corporation,NYSE,26.96
+AER,AerCap Holdings N.V.,NYSE,26.88
+EXPD,Expeditors International of Was,NYSE,26.72
+CASY,"Caseys General Stores, Inc.",NasdaqGS,26.7
+CRWV,"CoreWeave, Inc.",NasdaqGS,26.66
+ECHO,EchoStar Corporation,NasdaqGS,26.36
+EC,Ecopetrol S.A.,NYSE,26.31
+CPRT,"Copart, Inc.",NasdaqGS,26.29
+HAL,Halliburton Company,NYSE,26.19
+ZM,"Zoom Communications, Inc.",NasdaqGS,26.11
+IHG,Intercontinental Hotels Group,NYSE,26.05
+VRSK,"Verisk Analytics, Inc.",NasdaqGS,25.98
+CLS,"Celestica, Inc.",NYSE,25.87
+FOX,Fox Corporation,NasdaqGS,25.86
+ON,ON Semiconductor Corporation,NasdaqGS,25.84
+RBRK,"Rubrik, Inc.",NYSE,25.66
+CBRS,Cerebras Systems Inc.,NasdaqGS,25.6
+WST,"West Pharmaceutical Services, I",NYSE,25.55
+OMC,Omnicom Group Inc.,NYSE,25.5
+JBL,Jabil Inc.,NYSE,25.3
+STE,STERIS plc (Ireland),NYSE,25.28
+TPR,"Tapestry, Inc.",NYSE,25.21
+IOT,Samsara Inc.,NYSE,25.19
+TCOM,Trip.com Group Limited,NasdaqGS,25.04
+GPN,Global Payments Inc.,NYSE,25.03
+BRO,"Brown & Brown, Inc.",NYSE,24.96
+STZ,"Constellation Brands, Inc.",NYSE,24.93
+CFG,"Citizens Financial Group, Inc.",NYSE,24.84
+EIX,Edison International,NYSE,24.77
+INCY,Incyte Corporation,NasdaqGS,24.54
+KOF,Coca Cola Femsa S.A.B. de C.V.,NYSE,24.53
+USFD,US Foods Holding Corp.,NYSE,24.51
+BNTX,BioNTech SE,NasdaqGS,24.27
+ENTG,"Entegris, Inc.",NasdaqGS,24.27
+FTI,TechnipFMC plc,NYSE,24.27
+COIN,"Coinbase Global, Inc.",NasdaqGS,24.18
+Q,"Qnity Electronics, Inc.",NYSE,24.14
+UTHR,United Therapeutics Corporation,NasdaqGS,24.07
+ARXS,"Arxis, Inc.",NasdaqGS,23.97
+KGC,Kinross Gold Corporation,NYSE,23.86
+ALNY,"Alnylam Pharmaceuticals, Inc.",NasdaqGS,23.66
+RL,Ralph Lauren Corporation,NYSE,23.64
+PHM,"PulteGroup, Inc.",NYSE,23.59
+VTRS,Viatris Inc.,NasdaqGS,23.46
+MKL,Markel Group Inc.,NYSE,23.42
+HUBB,Hubbell Inc,NYSE,23.4
+XPO,"XPO, Inc.",NYSE,23.39
+AMRZ,Amrize Ltd,NYSE,23.36
+PFG,Principal Financial Group Inc,NasdaqGS,23.3
+SMMT,Summit Therapeutics Inc.,NasdaqGM,23.23
+LUV,Southwest Airlines Company,NYSE,23.12
+FCNCA,"First Citizens BancShares, Inc.",NasdaqGS,23.1
+XYL,Xylem Inc.,NYSE,23.02
+CDW,CDW Corporation,NasdaqGS,22.96
+LVS,Las Vegas Sands Corp.,NYSE,22.8
+WSM,"Williams-Sonoma, Inc.",NYSE,22.63
+RGLD,"Royal Gold, Inc.",NasdaqGS,22.61
+FFIV,"F5, Inc.",NasdaqGS,22.54
+RF,Regions Financial Corporation,NYSE,22.44
+THC,Tenet Healthcare Corporation,NYSE,22.38
+CMS,CMS Energy Corporation,NYSE,22.36
+TROW,"T. Rowe Price Group, Inc.",NasdaqGS,22.27
+GH,"Guardant Health, Inc.",NasdaqGS,22.24
+U,Unity Software Inc.,NYSE,22.2
+JBHT,"J.B. Hunt Transport Services, I",NasdaqGS,22.1
+L,Loews Corporation,NYSE,22.08
+SW,Smurfit WestRock plc,NYSE,22.04
+BBY,"Best Buy Co., Inc.",NYSE,22.04
+PKG,Packaging Corporation of Americ,NYSE,22.03
+RS,"Reliance, Inc.",NYSE,21.89
+TSN,"Tyson Foods, Inc.",NYSE,21.88
+GFS,GlobalFoundries Inc.,NasdaqGS,21.51
+IFF,International Flavors & Fragran,NYSE,21.46
+NI,NiSource Inc,NYSE,21.44
+PTC,PTC Inc.,NasdaqGS,21.42
+WWD,"Woodward, Inc.",NasdaqGS,21.34
+AFRM,"Affirm Holdings, Inc.",NasdaqGS,21.32
+DOW,Dow Inc.,NYSE,21.31
+DD,"DuPont de Nemours, Inc.",NYSE,21.3
+BIDU,"Baidu, Inc.",NasdaqGS,21.24
+LPLA,LPL Financial Holdings Inc.,NasdaqGS,21.19
+AMCR,Amcor plc,NYSE,20.96
+MDB,"MongoDB, Inc.",NasdaqGM,20.94
+EFX,"Equifax, Inc.",NYSE,20.92
+NRG,"NRG Energy, Inc.",NYSE,20.87
+DLR-PK,"Digital Realty Trust, Inc. 5.85",NYSE,0.0
+EVRG,"Evergy, Inc.",NasdaqGS,20.67
+ZBH,"Zimmer Biomet Holdings, Inc.",NYSE,20.66
+ITT,ITT Inc.,NYSE,20.61
+SYF,Synchrony Financial,NYSE,20.56
+LSCC,Lattice Semiconductor Corporati,NasdaqGS,20.48
+TOST,"Toast, Inc.",NYSE,20.43
+BR,"Broadridge Financial Solutions,",NYSE,20.43
+FTV,Fortive Corporation,NYSE,20.37
+KEY,KeyCorp,NYSE,20.3
+APG,APi Group Corporation,NYSE,20.24
+BEKE,KE Holdings Inc,NYSE,20.21
+CNH,CNH Industrial N.V.,NYSE,19.94
+BCE,"BCE, Inc.",NYSE,19.93
+RCI,"Rogers Communication, Inc.",NYSE,19.69
+EXE,Expand Energy Corporation,NasdaqGS,19.56
+TSCO,Tractor Supply Company,NasdaqGS,19.39
+CRDO,Credo Technology Group Holding ,NasdaqGS,19.33
+TPL,Texas Pacific Land Corporation,NYSE,19.29
+FDXF,"FedEx Freight Holding Company, ",NYSE,19.28
+VIV,Telefonica Brasil S.A.,NYSE,19.25
+SWKS,"Skyworks Solutions, Inc.",NasdaqGS,19.19
+GEN,Gen Digital Inc.,NasdaqGS,19.15
+LNT,Alliant Energy Corporation,NasdaqGS,19.09
+GFL,GFL Environmental Inc. Subordin,NYSE,19.01
+SBAC,SBA Communications Corporation,NasdaqGS,18.97
+LEN,Lennar Corporation,NYSE,18.95
+DLR-PJ,"Digital Realty Trust, Inc. 5.25",NYSE,0.0
+RDDT,"Reddit, Inc.",NYSE,18.81
+BCH,Banco De Chile,NYSE,18.79
+NDSN,Nordson Corporation,NasdaqGS,18.73
+CIB,Grupo Cibest S.A.,NYSE,18.73
+SNA,Snap-On Incorporated,NYSE,18.61
+CHKP,Check Point Software Technologi,NasdaqGS,18.56
+ASND,Ascendis Pharma A/S,NasdaqGS,18.46
+SNX,TD SYNNEX Corporation,NYSE,18.42
+LEN-B,Lennar Corporation,NYSE,18.41
+FTAI,FTAI Aviation Ltd.,NasdaqGS,18.32
+PR,Permian Resources Corporation,NYSE,18.17
+NVT,nVent Electric plc,NYSE,18.11
+J,Jacobs Solutions Inc.,NYSE,18.05
+SSNC,"SS&C Technologies Holdings, Inc",NasdaqGS,18.05
+RIVN,"Rivian Automotive, Inc.",NasdaqGS,17.97
+H,Hyatt Hotels Corporation,NYSE,17.92
+GIS,"General Mills, Inc.",NYSE,17.92
+LYB,LyondellBasell Industries NV,NYSE,17.9
+MEDP,"Medpace Holdings, Inc.",NasdaqGS,17.86
+ESS,"Essex Property Trust, Inc.",NYSE,19.08
+ROL,"Rollins, Inc.",NYSE,17.76
+AS,"Amer Sports, Inc.",NYSE,17.69
+NBIX,"Neurocrine Biosciences, Inc.",NasdaqGS,17.68
+BBIO,"BridgeBio Pharma, Inc.",NasdaqGS,17.68
+HST,"Host Hotels & Resorts, Inc.",NasdaqGS,17.92
+WF,Woori Financial Group Inc.,NYSE,17.66
+YUMC,"Yum China Holdings, Inc.",NYSE,17.66
+PFGC,Performance Food Group Company,NYSE,17.62
+CF,"CF Industries Holdings, Inc.",NYSE,17.6
+RGA,"Reinsurance Group of America, I",NYSE,17.59
+RVTY,"Revvity, Inc.",NYSE,17.59
+GIB,CGI Inc.,NYSE,17.5
+BEN,"Franklin Templeton, Inc.",NYSE,17.5
+WES,"Western Midstream Partners, LP",NYSE,17.49
+BG,Bunge Limited,NYSE,17.49
+WMG,Warner Music Group Corp.,NasdaqGS,17.46
+BALL,Ball Corporation,NYSE,17.43
+CRL,Charles River Laboratories Inte,NYSE,17.42
+RBA,"RB Global, Inc.",NYSE,17.38
+MTSI,MACOM Technology Solutions Hold,NasdaqGS,17.38
+IEX,IDEX Corporation,NYSE,17.38
+IP,International Paper Company,NYSE,17.33
+GPC,Genuine Parts Company,NYSE,17.27
+CHTR,"Charter Communications, Inc.",NasdaqGS,26.91
+LDOS,"Leidos Holdings, Inc.",NYSE,17.16
+EXEL,"Exelixis, Inc.",NasdaqGS,17.16
+CW,Curtiss-Wright Corporation,NYSE,17.1
+CHRW,"C.H. Robinson Worldwide, Inc.",NasdaqGS,17.06
+KSPI,Joint Stock Company Kaspi.kz - ,NasdaqGS,17.04
+KYMR,"Kymera Therapeutics, Inc.",NasdaqGM,17.02
+PAA,"Plains All American Pipeline, L",NasdaqGS,16.98
+MAS,Masco Corporation,NYSE,16.95
+TYL,"Tyler Technologies, Inc.",NYSE,16.95
+KIM,Kimco Realty Corporation (HC),NYSE,16.86
+JLL,Jones Lang LaSalle Incorporated,NYSE,16.8
+SOFI,"SoFi Technologies, Inc.",NasdaqGS,16.79
+OVV,Ovintiv Inc. (DE),NYSE,16.72
+ULS,UL Solutions Inc.,NYSE,16.67
+MGA,"Magna International, Inc.",NYSE,16.64
+HTHT,H World Group Limited,NasdaqGS,16.64
+JAZZ,Jazz Pharmaceuticals plc,NasdaqGS,16.59
+TLN,Talen Energy Corporation,NasdaqGS,16.57
+TU,Telus Corporation,NYSE,16.55
+DOCU,"DocuSign, Inc.",NasdaqGS,16.5
+JHX,James Hardie Industries plc.,NYSE,16.47
+EMA,Emera Incorporated,NYSE,16.33
+EWBC,"East West Bancorp, Inc.",NasdaqGS,16.32
+SWK,"Stanley Black & Decker, Inc.",NYSE,16.29
+RBC,RBC Bearings Incorporated,NYSE,16.28
+CSL,Carlisle Companies Incorporated,NYSE,16.27
+ALLE,Allegion plc,NYSE,16.22
+SMCI,"Super Micro Computer, Inc.",NasdaqGS,16.17
+ICLR,ICON plc,NasdaqGS,16.14
+FSLR,"First Solar, Inc.",NasdaqGS,16.09
+INVH,Invitation Homes Inc.,NYSE,16.05
+ARMK,Aramark,NYSE,15.94
+HIG-PG,"The Hartford Insurance Group, I",NYSE,0.0
+CACI,"CACI International, Inc.",NYSE,15.85
+NWS,News Corporation,NasdaqGS,15.78
+LAMR,Lamar Advertising Company,NasdaqGS,15.77
+GKOS,Glaukos Corporation,NYSE,15.77
+HAS,"Hasbro, Inc.",NasdaqGS,15.75
+WCC,"WESCO International, Inc.",NYSE,15.72
+AKAM,"Akamai Technologies, Inc.",NasdaqGS,15.7
+ZBRA,Zebra Technologies Corporation,NasdaqGS,15.64
+CLH,"Clean Harbors, Inc.",NYSE,15.54
+AIZ,"Assurant, Inc.",NYSE,15.5
+DINO,HF Sinclair Corporation,NYSE,15.45
+EG,"Everest Group, Ltd.",NYSE,15.42
+NTSK,"Netskope, Inc.",NasdaqGS,15.38
+KEY-PK,"KeyCorp Depositary Shares, each",NYSE,16.07
+CRBG,Corebridge Financial Inc.,NYSE,15.23
+APA,APA Corporation,NasdaqGS,15.23
+WPC,W. P. Carey Inc. REIT,NYSE,15.21
+CRS,Carpenter Technology Corporatio,NYSE,15.13
+TSEM,Tower Semiconductor Ltd.,NasdaqGS,15.11
+PKX,POSCO Holdings Inc.,NYSE,15.11
+TKO,"TKO Group Holdings, Inc.",NYSE,39.3
+SAIL,"SailPoint, Inc.",NasdaqGS,15.0
+NVR,"NVR, Inc.",NYSE,14.99
+FROG,JFrog Ltd.,NasdaqGS,14.97
+SGI,Somnigroup International Inc.,NYSE,14.96
+MANH,"Manhattan Associates, Inc.",NasdaqGS,14.93
+KEY-PI,KeyCorp Depositary Shares Each ,NYSE,0.0
+CX,"Cemex, S.A.B. de C.V. Sponsored",NYSE,14.89
+ZTO,ZTO Express (Cayman) Inc.,NYSE,14.86
+OHI,"Omega Healthcare Investors, Inc",NYSE,15.48
+PAAS,Pan American Silver Corp.,NYSE,14.77
+COKE,"Coca-Cola Consolidated, Inc.",NasdaqGS,14.75
+TRU,TransUnion,NYSE,14.74
+SOLV,Solventum Corporation,NYSE,14.73
+LECO,"Lincoln Electric Holdings, Inc.",NasdaqGS,14.73
+MAIR,Madison Air Solutions Corporati,NYSE,14.72
+BSAC,Banco Santander - Chile,NYSE,14.65
+STT-PG,State Street Corporation Deposi,NYSE,0.0
+SJM,The J.M. Smucker Company,NYSE,14.56
+WY,Weyerhaeuser Company,NYSE,14.56
+SUI,"Sun Communities, Inc.",NYSE,15.13
+MTZ,"MasTec, Inc.",NYSE,14.54
+ERIE,Erie Indemnity Company,NasdaqGS,14.52
+PS,Pershing Square Inc.,NYSE,14.5
+AHR,"American Healthcare REIT, Inc.",NYSE,14.39
+IONQ,"IonQ, Inc.",NYSE,14.34
+BF-A,Brown Forman Inc,NYSE,14.33
+EQH,"Equitable Holdings, Inc.",NYSE,14.29
+DOC,"Healthpeak Properties, Inc.",NYSE,15.03
+CG,The Carlyle Group Inc.,NasdaqGS,14.27
+DT,"Dynatrace, Inc.",NYSE,14.26
+BURL,"Burlington Stores, Inc.",NYSE,14.16
+PNFP,"Pinnacle Financial Partners, In",NYSE,14.13
+MKSI,MKS Inc.,NasdaqGS,14.12
+TXT,Textron Inc.,NYSE,14.11
+AVY,Avery Dennison Corporation,NYSE,14.08
+NWSA,News Corporation,NasdaqGS,14.04
+PAG,"Penske Automotive Group, Inc.",NYSE,14.03
+LOGI,Logitech International S.A. - R,NasdaqGS,13.98
+BF-B,Brown Forman Inc,NYSE,13.97
+FICO,Fair Isaac Corporation,NYSE,13.97
+NLY,Annaly Capital Management Inc.,NYSE,13.97
+REG,Regency Centers Corporation,NasdaqGS,14.25
+SQM,Sociedad Quimica y Minera S.A.,NYSE,13.92
+LTM,LATAM Airlines Group S.A.,NYSE,13.91
+BTSG,"BrightSpring Health Services, I",NasdaqGS,13.91
+RPM,RPM International Inc.,NYSE,13.88
+EMBJ,Embraer S.A.,NYSE,13.82
+ELAN,Elanco Animal Health Incorporat,NYSE,13.8
+ARCC,Ares Capital Corporation,NasdaqGS,13.79
+RF-PC,Regions Financial Corporation D,NYSE,0.0
+BAX,Baxter International Inc.,NYSE,13.75
+PAC,Grupo Aeroportuario Del Pacific,NYSE,13.73
+MAA,Mid-America Apartment Communiti,NYSE,14.08
+CDE,"Coeur Mining, Inc.",NYSE,13.67
+CLX,Clorox Company (The),NYSE,13.65
+WTRG,"Essential Utilities, Inc.",NYSE,13.62
+FIS,Fidelity National Information S,NYSE,13.6
+CCK,"Crown Holdings, Inc.",NYSE,13.54
+PHYS,"""Sprott Physical Gold Trust""",NYSE American,13.53
+CHYM,"Chime Financial, Inc.",NasdaqGS,13.52
+TIGO,Millicom International Cellular,NasdaqGS,13.52
+NLY-PG,Annaly Capital Management Inc 6,NYSE,0.0
+EHC,Encompass Health Corporation,NYSE,13.47
+W,Wayfair Inc.,NYSE,13.47
+CSGP,"CoStar Group, Inc.",NasdaqGS,13.45
+GNRC,Generac Holdlings Inc.,NYSE,13.42
+TOL,"Toll Brothers, Inc.",NYSE,13.41
+MKC-V,"McCormick & Company, Incorporat",NYSE,13.33
+CART,Maplebear Inc.,NasdaqGS,13.31
+RNR,RenaissanceRe Holdings Ltd.,NYSE,13.29
+NLY-PF,Annaly Capital Management Inc 6,NYSE,0.0
+MKC,"McCormick & Company, Incorporat",NYSE,13.22
+CR,Crane Company,NYSE,13.21
+SNN,"Smith & Nephew SNATS, Inc.",NYSE,13.14
+NTNX,"Nutanix, Inc.",NasdaqGS,13.1
+YPF,YPF Sociedad Anonima,NYSE,13.08
+WSO,"Watsco, Inc.",NYSE,13.01
+WSO-B,"Watsco, Inc.",NYSE,12.96
+BSY,"Bentley Systems, Incorporated",NasdaqGS,12.95
+CNA,CNA Financial Corporation,NYSE,12.94
+BJ,"BJ's Wholesale Club Holdings, I",NYSE,12.93
+BMRN,BioMarin Pharmaceutical Inc.,NasdaqGS,12.89
+AFG,"American Financial Group, Inc.",NYSE,12.86
+SEIC,SEI Investments Company,NasdaqGS,12.84
+SITM,SiTime Corporation,NasdaqGM,12.82
+IVZ,Invesco Ltd,NYSE,12.79
+TXRH,"Texas Roadhouse, Inc.",NasdaqGS,12.77
+PNW,Pinnacle West Capital Corporati,NYSE,12.76
+PEN,"Penumbra, Inc.",NYSE,12.76
+QXO,"QXO, Inc.",NYSE,12.74
+KEY-PJ,KeyCorp Depositary Shares each ,NYSE,0.0
+RDY,Dr. Reddy's Laboratories Ltd,NYSE,12.72
+GME,GameStop Corporation,NYSE,12.71
+RTO,Rentokil Initial plc,NYSE,12.68
+AGI,Alamos Gold Inc.,NYSE,12.62
+TEM,"Tempus AI, Inc.",NasdaqGS,12.62
+LII,"Lennox International, Inc.",NYSE,12.59
+DTM,"DT Midstream, Inc.",NYSE,12.51
+FUTU,Futu Holdings Limited,NasdaqGM,12.5
+UNM,Unum Group,NYSE,12.48
+TRMB,Trimble Inc.,NasdaqGS,12.47
+WTS,"Watts Water Technologies, Inc.",NYSE,12.47
+HII,"Huntington Ingalls Industries, ",NYSE,12.42
+ELS,"Equity Lifestyle Properties, In",NYSE,12.81
+GDDY,GoDaddy Inc.,NYSE,12.2
+EQX,Equinox Gold Corp.,NYSE American,12.17
+FLUT,Flutter Entertainment plc,NYSE,12.16
+BAH,Booz Allen Hamilton Holding Cor,NYSE,12.16
+JKHY,"Jack Henry & Associates, Inc.",NasdaqGS,12.15
+PCOR,"Procore Technologies, Inc.",NYSE,12.11
+MICC,The Magnum Ice Cream Company N.,NYSE,12.03
+BWXT,"BWX Technologies, Inc.",NYSE,12.01
+AMH,American Homes 4 Rent,NYSE,13.66
+IT,"Gartner, Inc.",NYSE,11.97
+PINS,"Pinterest, Inc.",NYSE,11.95
+LULU,lululemon athletica inc.,NasdaqGS,11.88
+DKS,Dick's Sporting Goods Inc,NYSE,11.87
+UDR,"UDR, Inc.",NYSE,13.56
+BNT,Brookfield Wealth Solutions Ltd,NYSE,11.81
+DPZ,Domino's Pizza Inc,NasdaqGS,11.77
+FDS,FactSet Research Systems Inc.,NYSE,11.71
+FNF,"Fidelity National Financial, In",NYSE,11.7
+GGG,Graco Inc.,NYSE,11.68
+NYT,New York Times Company (The),NYSE,11.67
+GL,Globe Life Inc.,NYSE,11.65
+COO,"The Cooper Companies, Inc.",NasdaqGS,11.61
+MLI,"Mueller Industries, Inc.",NYSE,11.6
+PAYC,"Paycom Software, Inc.",NYSE,11.56
+FN,Fabrinet,NYSE,11.54
+R,"Ryder System, Inc.",NYSE,11.53
+GWRE,"Guidewire Software, Inc.",NYSE,11.49
+RRC,Range Resources Corporation,NYSE,11.47
+CRCL,"Circle Internet Group, Inc.",NYSE,11.47
+TECH,Bio-Techne Corp,NasdaqGS,11.47
+SOLS,Solstice Advanced Materials Inc,NasdaqGS,11.41
+PNR,Pentair plc.,NYSE,11.37
+WSE,Wise Group plc,NasdaqGS,11.35
+EVR,Evercore Inc.,NYSE,11.31
+SIRI,SiriusXM Holdings Inc.,NasdaqGS,11.31
+SKM,"SK Telecom Co., Ltd.",NYSE,11.31
+HALO,"Halozyme Therapeutics, Inc.",NasdaqGS,11.29
+ENSG,"The Ensign Group, Inc.",NasdaqGS,11.28
+FIVE,"Five Below, Inc.",NasdaqGS,11.26
+MOH,Molina Healthcare Inc,NYSE,11.23
+AR,Antero Resources Corporation,NYSE,11.21
+LI,Li Auto Inc.,NasdaqGS,11.18
+HRL,Hormel Foods Corporation,NYSE,11.17
+GSAT,"Globalstar, Inc.",NasdaqGS,11.17
+INIO,INNIO N.V.,NasdaqGS,11.17
+TLK,"PT Telekomunikasi Indonesia, Tb",NYSE,11.17
+NXT,Nextpower Inc.,NasdaqGS,11.3
+LTH,"Life Time Group Holdings, Inc.",NYSE,11.13
+ACM,AECOM,NYSE,11.1
+RGEN,Repligen Corporation,NasdaqGS,11.07
+HZN,BRIGHT HORIZON ENERGY CORPORATI,NYSE,11.06
+S,"SentinelOne, Inc.",NYSE,11.06
+ALLY,Ally Financial Inc.,NYSE,11.06
+AIT,Applied Industrial Technologies,NYSE,11.04
+PRAX,"Praxis Precision Medicines, Inc",NasdaqGS,10.97
+RRX,Regal Rexnord Corporation,NYSE,10.96
+ALGN,"Align Technology, Inc.",NasdaqGS,10.92
+FLS,Flowserve Corporation,NYSE,10.89
+ALSN,"Allison Transmission Holdings, ",NYSE,10.85
+ENLT,Enlight Renewable Energy Ltd.,NasdaqGS,10.84
+MOG-A,Moog Inc.,NYSE,10.84
+EGP,"EastGroup Properties, Inc.",NYSE,10.81
+GLPI,"Gaming and Leisure Properties, ",NasdaqGS,11.09
+OGE,OGE Energy Corp,NYSE,10.77
+FRO,Frontline Plc,NYSE,10.76
+FMS,Fresenius Medical Care AG,NYSE,10.75
+KRYS,"Krystal Biotech, Inc.",NasdaqGS,10.73
+AES,The AES Corporation,NYSE,10.73
+DECK,Deckers Outdoor Corporation,NYSE,10.72
+UHAL,U-Haul Holding Company,NYSE,10.68
+TGTX,"TG Therapeutics, Inc.",NasdaqCM,10.65
+MDGL,"Madrigal Pharmaceuticals, Inc.",NasdaqGS,10.54
+MOG-B,Moog Inc.,NYSE,10.54
+LLYVK,"Liberty Live Holdings, Inc. - S",NasdaqGS,10.52
+ACGLO,Arch Capital Group Ltd. - Depos,NasdaqGS,0.0
+IAG,Iamgold Corporation,NYSE,10.47
+BEP,Brookfield Renewable Partners L,NYSE,23.58
+DVA,DaVita Inc.,NYSE,10.41
+TX,Ternium S.A. Ternium S.A.,NYSE,10.39
+KNX,Knight-Swift Transportation Hol,NYSE,10.39
+NVMI,Nova Ltd.,NasdaqGS,10.38
+ONON,On Holding AG,NYSE,10.37
+DCI,"Donaldson Company, Inc.",NYSE,10.35
+LLYVA,"Liberty Live Holdings, Inc. - S",NasdaqGS,10.3
+BWA,BorgWarner Inc.,NYSE,10.29
+UHS,"Universal Health Services, Inc.",NYSE,10.26
+TTC,Toro Company (The),NYSE,10.26
+STN,Stantec Inc,NYSE,10.2
+SCI,Service Corporation Internation,NYSE,10.2
+QGEN,Qiagen N.V.,NYSE,10.16
+FHN,First Horizon Corporation,NYSE,10.13
+PSO,"Pearson, Plc",NYSE,10.07
+CUBE,CubeSmart,NYSE,10.1
+SF,Stifel Financial Corporation,NYSE,10.04
+AVTR,"Avantor, Inc.",NYSE,10.03
+CTRE,"CareTrust REIT, Inc.",NYSE,10.03
+BXP,"BXP, Inc.",NYSE,11.33
+ALB,Albemarle Corporation,NYSE,10.0
+GMED,"Globus Medical, Inc.",NYSE,9.98
+CPT,Camden Property Trust,NYSE,9.95
+BIO,"Bio-Rad Laboratories, Inc.",NYSE,9.95
+AM,Antero Midstream Corporation,NYSE,9.95
+AMG,"Affiliated Managers Group, Inc.",NYSE,9.94
+LFUS,"Littelfuse, Inc.",NasdaqGS,9.94
+VSAT,"ViaSat, Inc.",NasdaqGS,9.94
+SMTC,Semtech Corporation,NasdaqGS,9.88
+TTEK,"Tetra Tech, Inc.",NasdaqGS,9.83
+SYRE,"Spyre Therapeutics, Inc.",NasdaqGS,9.82
+AYI,Acuity Inc.,NYSE,9.82
+JEF,Jefferies Financial Group Inc.,NYSE,9.82
+AA,Alcoa Corporation,NYSE,9.81
+BPYPP,Brookfield Property Partners L.,NasdaqGS,0.0
+FRT,Federal Realty Investment Trust,NYSE,9.8
+RHP,"Ryman Hospitality Properties, I",NYSE,9.73
+HLI,"Houlihan Lokey, Inc.",NYSE,9.73
+SARO,"StandardAero, Inc.",NYSE,9.7
+PCTY,Paylocity Holding Corporation,NasdaqGS,9.7
+WTFC,Wintrust Financial Corporation,NasdaqGS,9.67
+HNGE,"Hinge Health, Inc.",NYSE,9.65
+UHAL-B,U-Haul Holding Company Series N,NYSE,9.62
+PSLV,"""Sprott Physical Silver Trust""",NYSE American,9.55
+MTCH,"Match Group, Inc.",NasdaqGS,9.55
+PTGX,"Protagonist Therapeutics, Inc.",NasdaqGM,9.54
+DOCN,"DigitalOcean Holdings, Inc.",NYSE,9.54
+OC,Owens Corning Inc,NYSE,9.49
+FIG,"Figma, Inc.",NYSE,9.48
+ADC,Agree Realty Corporation,NYSE,9.5
+ORI,Old Republic International Corp,NYSE,9.47
+DRS,"Leonardo DRS, Inc.",NasdaqGS,9.45
+BRX,Brixmor Property Group Inc.,NYSE,9.44
+UMBF,UMB Financial Corporation,NasdaqGS,9.43
+HSIC,"Henry Schein, Inc.",NasdaqGS,9.37
+HMY,Harmony Gold Mining Company Lim,NYSE,9.33
+JAN,"Janus Living, Inc.",NYSE,12.0
+HUBS,"HubSpot, Inc.",NYSE,9.31
+BRKR,Bruker Corporation,NasdaqGS,9.3
+GS-PC,"Goldman Sachs Group, Inc. (The)",NYSE,0.0
+ONTO,Onto Innovation Inc.,NYSE,9.27
+SSB,SouthState Bank Corporation,NYSE,9.26
+KNSL,"Kinsale Capital Group, Inc.",NYSE,9.26
+PODD,Insulet Corporation,NasdaqGS,9.23
+EAT,"Brinker International, Inc.",NYSE,9.23
+CAE,CAE Inc,NasdaqGS,9.21
+STRL,"Sterling Infrastructure, Inc.",NasdaqGS,9.2
+MUSA,Murphy USA Inc.,NYSE,9.16
+LEVI,Levi Strauss & Co,NYSE,9.15
+ARW,"Arrow Electronics, Inc.",NYSE,9.13
+ZETA,Zeta Global Holdings Corp.,NYSE,9.08
+ATR,"AptarGroup, Inc.",NYSE,9.07
+VNO-PL,Vornado Realty Trust Pfd Ser L ,NYSE,0.0
+AOS,A.O. Smith Corporation,NYSE,9.0
+SAIA,"Saia, Inc.",NasdaqGS,8.98
+AEIS,"Advanced Energy Industries, Inc",NasdaqGS,8.97
+VNO-PM,Vornado Realty Trust 5.25% Seri,NYSE,0.0
+TIMB,TIM S.A.,NYSE,8.94
+ALKS,Alkermes plc,NasdaqGS,8.93
+BPOP,"Popular, Inc.",NasdaqGS,8.91
+GTLB,GitLab Inc.,NasdaqGS,8.9
+WMS,"Advanced Drainage Systems, Inc.",NYSE,8.87
+PAYP,PayPay Corporation - American D,NasdaqGS,8.83
+VOYA,"Voya Financial, Inc.",NYSE,8.83
+MHK,"Mohawk Industries, Inc.",NYSE,8.82
+DKNG,DraftKings Inc.,NasdaqGS,8.8
+CBC,"Central Bancompany, Inc.",NasdaqGS,8.79
+MORN,"Morningstar, Inc.",NasdaqGS,8.76
+CYTK,"Cytokinetics, Incorporated",NasdaqGS,8.74
+HL,Hecla Mining Company,NYSE,8.73
+HBM,Hudbay Minerals Inc.,NYSE,8.72
+ZION,Zions Bancorporation N.A.,NasdaqGS,8.7
+ASTS,"AST SpaceMobile, Inc.",NasdaqGS,11.2
+ALV,"Autoliv, Inc.",NYSE,8.68
+ONB,Old National Bancorp,NasdaqGS,8.67
+PRMB,Primo Brands Corporation,NYSE,8.66
+AGNCN,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
+OSK,Oshkosh Corporation (Holding Co,NYSE,8.61
+NCLH,Norwegian Cruise Line Holdings ,NYSE,8.56
+PRI,"Primerica, Inc.",NYSE,8.56
+KNSA,Kiniksa Pharmaceuticals Interna,NasdaqGS,8.56
+IDA,"IDACORP, Inc.",NYSE,8.56
+QLYS,"Qualys, Inc.",NasdaqGS,8.51
+WYNN,"Wynn Resorts, Limited",NasdaqGS,8.5
+CELH,"Celsius Holdings, Inc.",NasdaqCM,8.48
+COMP,"Compass, Inc.",NYSE,8.47
+TPG,TPG Inc.,NasdaqGS,18.73
+ESTC,Elastic N.V.,NYSE,8.46
+EPAM,"EPAM Systems, Inc.",NYSE,8.45
+AGNCM,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
+RAL,Ralliant Corporation,NYSE,8.42
+CGNX,Cognex Corporation,NasdaqGS,8.42
+RYTM,"Rhythm Pharmaceuticals, Inc.",NasdaqGM,8.4
+AXTA,Axalta Coating Systems Ltd.,NYSE,8.39
+FRHC,Freedom Holding Corp.,NasdaqCM,8.36
+THG,Hanover Insurance Group Inc,NYSE,8.33
+RMBS,"Rambus, Inc.",NasdaqGS,8.31
+PCVX,"Vaxcyte, Inc.",NasdaqGS,8.3
+MGM,MGM Resorts International,NYSE,8.29
+HQY,"HealthEquity, Inc.",NasdaqGS,8.28
+VMI,"Valmont Industries, Inc.",NYSE,8.27
+AMKR,"Amkor Technology, Inc.",NasdaqGS,8.25
+JXN,Jackson Financial Inc.,NYSE,8.24
+VNOM,"Viper Energy, Inc.",NasdaqGS,22.25
+EGO,Eldorado Gold Corporation,NYSE,8.22
+ASR,Grupo Aeroportuario del Sureste,NYSE,8.22
+PB,"Prosperity Bancshares, Inc.",NYSE,8.21
+DBX,"Dropbox, Inc.",NasdaqGS,8.15
+SANM,Sanmina Corporation,NasdaqGS,8.13
+AAL,"American Airlines Group, Inc.",NasdaqGS,8.12
+CHWY,"Chewy, Inc.",NYSE,8.12
+TBBB,BBB Foods Inc.,NYSE,8.12
+CORT,Corcept Therapeutics Incorporat,NasdaqCM,8.1
+SSD,"Simpson Manufacturing Company, ",NYSE,8.05
+AMRX,"Amneal Pharmaceuticals, Inc.",NasdaqGS,8.01
+TXG,"10x Genomics, Inc.",NasdaqGS,8.0
+ELPC,Companhia Paranaense de Energia,NYSE,7.99
+OSCR,"Oscar Health, Inc.",NYSE,7.98
+VCTR,"Victory Capital Holdings, Inc. ",NasdaqGS,7.97
+NNN,"NNN REIT, Inc.",NYSE,7.96
+AXSM,"Axsome Therapeutics, Inc.",NasdaqGM,7.96
+SSL,Sasol Ltd.,NYSE,7.95
+ESI,Element Solutions Inc.,NYSE,7.93
+PACS,"PACS Group, Inc.",NYSE,7.9
+KT,KT Corporation,NYSE,7.88
+POOL,Pool Corporation,NasdaqGS,7.85
+TFII,TFI International Inc.,NYSE,7.84
+DAR,Darling Ingredients Inc.,NYSE,7.82
+COLB,"Columbia Banking System, Inc.",NasdaqGS,7.82
+XP,XP Inc.,NasdaqGS,7.82
+IMVT,"Immunovant, Inc.",NasdaqGS,7.8
+REXR,"Rexford Industrial Realty, Inc.",NYSE,8.01
+WLK,Westlake Corporation,NYSE,7.79
+KOD,Kodiak Sciences Inc,NasdaqGM,7.78
+MSGK,MSG Knickerbockers Corp.,NYSE,7.78
+APPF,"AppFolio, Inc.",NasdaqGM,7.76
+ZWS,Zurn Elkay Water Solutions Corp,NYSE,7.75
+NAVN,"Navan, Inc.",NasdaqGS,7.74
+LNC,Lincoln National Corporation,NYSE,7.74
+IESC,"IES Holdings, Inc.",NasdaqGM,7.72
+FCFS,"FirstCash Holdings, Inc.",NasdaqGS,7.72
+AWI,Armstrong World Industries Inc,NYSE,7.72
+APTV,Aptiv PLC,NYSE,7.69
+BMNR,"BitMine Immersion Technologies,",NYSE,7.69
+ANF,Abercrombie & Fitch Company,NYSE,7.68
+VFC,V.F. Corporation,NYSE,7.66
+G,Genpact Limited,NYSE,7.64
+VIAV,Viavi Solutions Inc.,NasdaqGS,7.61
+DUOL,"Duolingo, Inc.",NasdaqGS,7.61
+SFD,"Smithfield Foods, Inc.",NasdaqGS,7.6
+MOD,"Modexus Solutions, Inc.",NYSE,7.59
+CGON,"CG Oncology, Inc.",NasdaqGS,7.58
+GAP,"Gap, Inc. (The)",NYSE,7.57
+DSGX,The Descartes Systems Group Inc,NasdaqGS,7.54
+TKR,Timken Company (The),NYSE,7.53
+PBF,PBF Energy Inc.,NYSE,7.51
+TWST,Twist Bioscience Corporation,NasdaqGS,7.51
+TTAN,"ServiceTitan, Inc.",NasdaqGS,7.5
+AXS,Axis Capital Holdings Limited,NYSE,7.47
+FR,"First Industrial Realty Trust, ",NYSE,7.71
+BLCO,Bausch + Lomb Corporation,NYSE,7.43
+SLAB,"Silicon Laboratories, Inc.",NasdaqGS,7.41
+SOBO,South Bow Corporation,NYSE,7.41
+AMH-PH,American Homes 4 Rent Series H ,NYSE,0.0
+AGCO,AGCO Corporation,NYSE,7.38
+CVLT,"Commvault Systems, Inc.",NasdaqGS,7.37
+CROX,"Crocs, Inc.",NasdaqGS,7.37
+ARWR,"Arrowhead Pharmaceuticals, Inc.",NasdaqGS,7.35
+EDU,New Oriental Education & Techno,NYSE,7.34
+LINE,"Lineage, Inc.",NasdaqGS,8.0
+SPXC,"SPX Technologies, Inc.",NYSE,7.32
+ELF,"e.l.f. Beauty, Inc.",NYSE,7.31
+TAP,Molson Coors Beverage Company,NYSE,7.31
+CNM,"Core & Main, Inc.",NYSE,7.53
+VLY,Valley National Bancorp,NasdaqGS,7.26
+LW,"Lamb Weston Holdings, Inc.",NYSE,7.25
+UGI,UGI Corporation,NYSE,7.24
+CBSH,"Commerce Bancshares, Inc.",NasdaqGS,7.24
+TRNO,Terreno Realty Corporation,NYSE,7.22
+CHE,Chemed Corp,NYSE,7.21
+PPC,Pilgrim's Pride Corporation,NasdaqGS,7.2
+MSA,MSA Safety Incorporated,NYSE,7.19
+STAG,"Stag Industrial, Inc.",NYSE,7.33
+FRT-PC,Federal Realty Investment Trust,NYSE,0.0
+MBGL,Mobility Global Inc.,NYSE,7.16
+AMH-PG,American Homes 4 Rent Series G ,NYSE,0.0
+BOKF,BOK Financial Corporation,NasdaqGS,7.13
+ORKA,"Oruka Therapeutics, Inc.",NasdaqGM,7.13
+KEX,Kirby Corporation,NYSE,7.12
+SAIC,Science Applications Internatio,NasdaqGS,7.12
+FSS,Federal Signal Corporation,NYSE,7.12
+MIRM,"Mirum Pharmaceuticals, Inc.",NasdaqGM,7.11
+WAL,Western Alliance Bancorporation,NYSE,7.11
+VOYA-PB,"Voya Financial, Inc. Depositary",NYSE,0.0
+HUT,Hut 8 Corp.,NasdaqGS,7.1
+TTD,"The Trade Desk, Inc.",NasdaqGM,7.08
+MP,MP Materials Corp.,NYSE,7.07
+KMX,CarMax Inc,NYSE,7.04
+HR,Healthcare Realty Trust Incorpo,NYSE,7.2
+ATH-PA,Athene Holding Ltd. Depositary ,NYSE,0.0
+NFG,National Fuel Gas Company,NYSE,7.0
+CAVA,"CAVA Group, Inc.",NYSE,7.0
+EMN,Eastman Chemical Company,NYSE,6.99
+CPB,The Campbell's Company,NasdaqGS,6.99
+RIOT,"Riot Platforms, Inc.",NasdaqCM,6.99
+ETSY,"Etsy, Inc.",NYSE,6.96
+COGT,"Cogent Biosciences, Inc.",NasdaqGS,6.96
+SM,SM Energy Company,NYSE,6.96
+MAC,Macerich Company (The),NYSE,7.23
+ABVX,Abivax SA,NasdaqGM,6.94
+EXLS,"ExlService Holdings, Inc.",NasdaqGS,6.93
+BOX,"Box, Inc.",NYSE,6.93
+CAG,"ConAgra Brands, Inc.",NYSE,6.93
+TEX,Terex Corporation,NYSE,6.91
+ARE,Alexandria Real Estate Equities,NYSE,6.9
+IDCC,"InterDigital, Inc.",NasdaqGS,6.9
+TTMI,"TTM Technologies, Inc.",NasdaqGS,6.89
+GATX,GATX Corporation,NYSE,6.87
+ESE,ESCO Technologies Inc.,NYSE,6.86
+MOS,Mosaic Company (The),NYSE,6.81
+ZG,"Zillow Group, Inc.",NasdaqGS,6.8
+CMC,Commercial Metals Company,NYSE,6.8
+CHRD,Chord Energy Corporation,NasdaqGS,6.79
+CLF,Cleveland-Cliffs Inc.,NYSE,6.78
+LOAR,Loar Holdings Inc.,NYSE,6.78
+PDI,PIMCO Dynamic Income Fund,NYSE,6.78
+MSM,"MSC Industrial Direct Company, ",NYSE,6.78
+IBP,"Installed Building Products, In",NYSE,6.77
+OR,OR Royalties Inc.,NYSE,6.77
+GXO,"GXO Logistics, Inc.",NYSE,6.75
+FSV,FirstService Corporation,NasdaqGS,6.74
+RUSHB,"Rush Enterprises, Inc.",NasdaqGS,6.72
+Z,"Zillow Group, Inc.",NasdaqGS,6.71
+FLR,Fluor Corporation,NYSE,6.7
+ERAS,"Erasca, Inc.",NasdaqGS,6.7
+TFX,Teleflex Incorporated,NYSE,6.7
+LNTH,"Lantheus Holdings, Inc.",NasdaqGM,6.69
+KVYO,"Klaviyo, Inc. Series A",NYSE,6.68
+SRRK,Scholar Rock Holding Corporatio,NasdaqGS,6.66
+XMTR,"Xometry, Inc.",NasdaqGS,6.61
+VNO,Vornado Realty Trust,NYSE,7.19
+CHDN,"Churchill Downs, Incorporated",NasdaqGS,6.54
+TXNM,"TXNM Energy, Inc.",NYSE,6.53
+NEU,NewMarket Corp,NYSE,6.51
+SUPN,"Supernus, Inc.",NasdaqGS,6.51
+TFPM,Triple Flag Precious Metals Cor,NYSE,6.5
+VICR,Vicor Corporation,NasdaqGS,6.5
+JBTM,JBT Marel Corporation,NYSE,6.48
+AAON,"AAON, Inc.",NasdaqGS,6.47
+FTDR,"frontdoor, inc.",NasdaqGS,6.46
+BEPC,Brookfield Renewable Corporatio,NYSE,6.44
+GIL,"Gildan Activewear, Inc.",NYSE,6.44
+SWX,"Southwest Gas Holdings, Inc.",NYSE,6.44
+NXST,"Nexstar Media Group, Inc.",NasdaqGS,6.43
+MWH,"SOLV Energy, Inc.",NasdaqGS,6.4
+NOV,NOV Inc.,NYSE,6.37
+BLDR,"Builders FirstSource, Inc.",NYSE,6.36
+LYFT,"Lyft, Inc.",NasdaqGS,6.36
+OMF,"OneMain Holdings, Inc.",NYSE,6.35
+WEX,WEX Inc.,NYSE,6.35
+JMKE,Jersey Mike's Subs Inc.,NYSE,6.34
+AVT,"Avnet, Inc.",NasdaqGS,6.33
+EPRT,Essential Properties Realty Tru,NYSE,6.34
+CWST,"Casella Waste Systems, Inc.",NasdaqGS,6.32
+FAF,First American Corporation (New,NYSE,6.31
+BB,BlackBerry Limited,NYSE,6.29
+AMTM,"Amentum Holdings, Inc.",NYSE,6.29
+GLBE,Global-E Online Ltd.,NasdaqGS,6.28
+LAD,"Lithia Motors, Inc.",NYSE,6.25
+CEF,"""Sprott Physical Gold and Silve",NYSE American,6.25
+FORM,"FormFactor, Inc.",NasdaqGS,6.25
+NE,Noble Corporation plc A,NYSE,6.24
+RNG,"Ringcentral, Inc.",NYSE,6.24
+MAAS,Maase Inc.,NasdaqGM,6.24
+CMS-PB,CMS Energy Corporation Preferre,NYSE,0.0
+AG,First Majestic Silver Corp.,NYSE,6.22
+OAK-PB,"Brookfield Oaktree Holdings, LL",NYSE,0.0
+INGM,Ingram Micro Holding Corporatio,NYSE,6.2
+RYN,Rayonier Inc. REIT,NYSE,6.22
+PSN,Parsons Corporation,NYSE,6.18
+JSM,Navient Corporation - 6% Senior,NasdaqGS,0.0
+POWL,"Powell Industries, Inc.",NasdaqGS,6.16
+KIM-PM,Kimco Realty Corporation Class ,NYSE,0.0
+IREN,IREN LIMITED,NasdaqGS,6.14
+MTDR,Matador Resources Company,NYSE,6.13
+CPA,"Copa Holdings, S.A.",NYSE,6.12
+RLI,RLI Corp.,NYSE,6.11
+MGY,Magnolia Oil & Gas Corporation,NYSE,6.24
+LGND,Ligand Pharmaceuticals Incorpor,NasdaqGM,6.11
+SIGI,"Selective Insurance Group, Inc.",NasdaqGS,6.11
+BZ,KANZHUN LIMITED - American Depo,NasdaqGS,6.09
+VNT,Vontier Corporation,NYSE,6.08
+BBUC,Brookfield Business Corporation,NYSE,6.07
+OCTV,Octave Intelligence plc,NasdaqGS,6.07
+VSXY,Victorias Secret & Co.,NYSE,6.06
+MATX,"Matson, Inc.",NYSE,6.06
+URBN,"Urban Outfitters, Inc.",NasdaqGS,6.02
+UBSI,"United Bankshares, Inc.",NasdaqGS,6.02
+FPS,"Forgent Power Solutions, Inc.",NYSE,6.67
+AUGO,Aura Minerals Inc.,NasdaqGS,6.0
+ACT,"Enact Holdings, Inc.",NasdaqGS,5.99
+CZR,"Caesars Entertainment, Inc.",NasdaqGS,5.99
+SLG-PI,SL Green Realty Corporation Pre,NYSE,0.0
+HRB,"H&R Block, Inc.",NYSE,5.97
+OGC,OceanaGold Corporation,NYSE,5.95
+RYAN,"Ryan Specialty Holdings, Inc.",NYSE,12.6
+SGHC,Super Group (SGHC) Limited,NYSE,5.95
+GTES,Gates Industrial Corporation Lt,NYSE,5.94
+FIGR,"Figure Technology Solutions, In",NasdaqGS,5.94
+HXL,Hexcel Corporation,NYSE,5.93
+MIDD,The Middleby Corporation,NasdaqGS,5.91
+RNR-PF,RenaissanceRe Holdings Ltd. Dep,NYSE,0.0
+FBIN,"Fortune Brands Innovations, Inc",NYSE,5.87
+TENB,"Tenable Holdings, Inc.",NasdaqGS,5.86
+MKTX,"MarketAxess Holdings, Inc.",NasdaqGS,5.84
+ACI,"Albertsons Companies, Inc.",NYSE,5.83
+FCN,"FTI Consulting, Inc.",NYSE,5.83
+BLTE,"Belite Bio, Inc",NasdaqGS,5.82
+HAE,Haemonetics Corporation,NYSE,5.82
+KTOS,Kratos Defense & Security Solut,NasdaqGS,5.82
+NPO,Enpro Inc.,NYSE,5.8
+WPP,WPP plc,NYSE,5.8
+SBRA,"Sabra Health Care REIT, Inc.",NasdaqGS,5.8
+AN,"AutoNation, Inc.",NYSE,5.8
+BVN,Buenaventura Mining Company Inc,NYSE,5.76
+ESNT,Essent Group Ltd.,NYSE,5.75
+OUT,OUTFRONT Media Inc.,NYSE,5.74
+VRNS,"Varonis Systems, Inc.",NasdaqGS,5.74
+WH,"Wyndham Hotels & Resorts, Inc.",NYSE,5.73
+RDNT,"RadNet, Inc.",NasdaqGM,5.72
+ALGM,"Allegro MicroSystems, Inc.",NasdaqGS,5.72
+GVA,Granite Construction Incorporat,NYSE,5.72
+ST,Sensata Technologies Holding pl,NYSE,5.71
+EXP,Eagle Materials Inc,NYSE,5.71
+MANE,"Veradermics, Incorporated",NYSE,5.7
+FNB,F.N.B. Corporation,NYSE,5.69
+GBCI,"Glacier Bancorp, Inc.",NYSE,5.69
+PI,"Impinj, Inc.",NasdaqGS,5.69
+PCG-PC,Pacific Gas & Electric Co. 5% 1,NYSE American,0.0
+NJR,NewJersey Resources Corporation,NYSE,5.68
+ORA,"Ormat Technologies, Inc.",NYSE,5.68
+WFRD,Weatherford International Corp,NasdaqGS,5.67
+LPX,Louisiana-Pacific Corporation,NYSE,5.64
+YOU,"Clear Secure, Inc.",NYSE,8.52
+DY,"Dycom Industries, Inc.",NYSE,5.61
+POR,Portland General Electric Co,NYSE,5.61
+VIPS,Vipshop Holdings Limited,NYSE,5.6
+CON,Concentra Group Holdings Parent,NYSE,5.59
+CRUS,"Cirrus Logic, Inc.",NasdaqGS,5.58
+OLLI,Ollie's Bargain Outlet Holdings,NasdaqGM,5.57
+RUSHA,"Rush Enterprises, Inc.",NasdaqGS,5.55
+LQDA,Liquidia Corporation,NasdaqCM,5.54
+HOMB,"Home BancShares, Inc.",NYSE,5.53
+INGR,Ingredion Incorporated,NYSE,5.53
+WULF,TeraWulf Inc.,NasdaqCM,5.53
+CHH,"Choice Hotels International, In",NYSE,5.53
+VIST,Vista Energy S.A.B. de C.V.,NYSE,5.53
+ATAT,Atour Lifestyle Holdings Limite,NasdaqGS,5.51
+BIRK,Birkenstock Holding plc,NYSE,5.5
+MAIN,Main Street Capital Corporation,NYSE,5.49
+REYN,Reynolds Consumer Products Inc.,NasdaqGS,5.48
+CMBT,CMB.TECH NV,NYSE,5.48
+LFST,"LifeStance Health Group, Inc.",NasdaqGS,5.47
+TVTX,"Travere Therapeutics, Inc.",NasdaqGM,5.46
+OTEX,Open Text Corporation,NasdaqGS,5.44
+PATH,"UiPath, Inc.",NYSE,5.44
+VAL,Valaris Limited,NYSE,5.43
+SXT,Sensient Technologies Corporati,NYSE,5.42
+TREX,"Trex Company, Inc.",NYSE,5.42
+VSEC,VSE Corporation,NasdaqGS,5.42
+WAY,Waystar Holding Corp.,NasdaqGS,5.41
+INSW,"International Seaways, Inc.",NYSE,5.41
+CAKE,The Cheesecake Factory Incorpor,NasdaqGS,5.41
+KLAR,Klarna Group plc,NYSE,5.41
+LIVN,LivaNova PLC,NasdaqGS,5.4
+VIRT,"Virtu Financial, Inc.",NYSE,13.22
+BYD,Boyd Gaming Corporation,NYSE,5.4
+OGS,"ONE Gas, Inc.",NYSE,5.39
+PSMT,"PriceSmart, Inc.",NasdaqGS,5.39
+GAB-PG,"Gabelli Equity Trust, Inc. (The",NYSE,0.0
+WFG,West Fraser Timber Co. Ltd,NYSE,5.37
+LSTR,"Landstar System, Inc.",NasdaqGS,5.37
+SIMO,Silicon Motion Technology Corpo,NasdaqGS,5.36
+IFS,Intercorp Financial Services In,NYSE,5.34
+BXSL,Blackstone Secured Lending Fund,NYSE,5.34
+PLXS,Plexus Corp.,NasdaqGS,5.34
+BILL,"BILL Holdings, Inc.",NYSE,5.33
+CVCO,"Cavco Industries, Inc.",NasdaqGS,5.33
+OBDC,Blue Owl Capital Corporation,NYSE,5.33
+GHC,Graham Holdings Company,NYSE,5.33
+SKY,"Champion Homes, Inc.",NYSE,5.32
+BRZE,"Braze, Inc.",NasdaqGS,5.3
+MTG,MGIC Investment Corporation,NYSE,5.3
+VEON,VEON Ltd.,NasdaqGS,5.3
+EWTX,"Edgewise Therapeutics, Inc.",NasdaqGS,5.29
+AVAV,"AeroVironment, Inc.",NasdaqGS,5.29
+MRCY,Mercury Systems Inc,NasdaqGS,5.28
+M,Macy's Inc,NYSE,5.28
+ESAB,ESAB Corporation,NYSE,5.27
+BGC,"BGC Group, Inc.",NasdaqGS,5.26
+BCO,Brinks Company (The),NYSE,5.25
+PBLS,"Parabilis Medicines, Inc.",NasdaqGS,5.25
+PTCT,"PTC Therapeutics, Inc.",NasdaqGS,5.24
+DOCS,"Doximity, Inc.",NYSE,5.23
+CE,Celanese Corporation,NYSE,5.21
+DPC,DPC Holdings PLC,NYSE,5.21
+PECO,"Phillips Edison & Company, Inc.",NasdaqGS,5.7
+SITE,"SiteOne Landscape Supply, Inc.",NYSE,5.2
+BCPC,Balchem Corporation,NasdaqGS,5.2
+MMED,"MiniMed Group, Inc.",NasdaqGS,5.2
+ASB,Associated Banc-Corp,NYSE,5.2
+NIQ,NIQ Global Intelligence plc,NYSE,5.19
+DLB,Dolby Laboratories,NYSE,5.18
+RELY,"Remitly Global, Inc.",NasdaqGS,5.17
+TPC,Tutor Perini Corporation,NYSE,5.16
+MEOH,Methanex Corporation,NasdaqGS,5.15
+ALH,Alliance Laundry Holdings Inc.,NYSE,5.15
+SYM,Symbotic Inc.,NasdaqGM,23.83
+MDA,MDA Space Ltd.,NYSE,5.14
+OMAB,Grupo Aeroportuario del Centro ,NasdaqGS,5.13
+SNDR,"Schneider National, Inc.",NYSE,5.12
+CAR,"Avis Budget Group, Inc.",NasdaqGS,5.12
+ABCB,Ameris Bancorp,NYSE,5.12
+PAGP,"Plains GP Holdings, L.P.",NasdaqGS,6.02
+HRI,Herc Holdings Inc.,NYSE,5.11
+SEZL,Sezzle Inc.,NasdaqCM,5.1
+CNO,"CNO Financial Group, Inc.",NYSE,5.09
+SPHR,Sphere Entertainment Co.,NYSE,5.08
+CNX,CNX Resources Corporation,NYSE,5.08
+CAI,"Caris Life Sciences, Inc.",NasdaqGS,5.08
+PRM,Perimeter Group Inc.,NYSE,5.08
+WHD,"Cactus, Inc. Class A Common Sto",NYSE,5.08
+PCG-PI,Pacific Gas & Electric Co. 4.36,NYSE American,0.0
+IONS,"Ionis Pharmaceuticals, Inc.",NasdaqGS,5.05
+SEI,"Solaris Energy Infrastructure, ",NYSE,7.26
+WTM,White Mountains Insurance Group,NYSE,5.02
+ADPT,Adaptive Biotechnologies Corpor,NasdaqGS,5.02
+AROC,"Archrock, Inc.",NYSE,5.01
+SSRM,SSR Mining Inc.,NasdaqGS,5.01
+OZK,Bank OZK,NasdaqGS,5.0
+SR,Spire Inc.,NYSE,5.0
+BLLN,"BillionToOne, Inc.",NasdaqGS,4.99
+VVV,Valvoline Inc.,NYSE,4.99
+FND,"Floor & Decor Holdings, Inc.",NYSE,4.99
+AUB,Atlantic Union Bankshares Corpo,NYSE,4.98
+LEA,Lear Corporation,NYSE,4.98
+KRG,Kite Realty Group Trust,NYSE,5.1
+MMSI,"Merit Medical Systems, Inc.",NasdaqGS,4.96
+HASI,HA Sustainable Infrastructure C,NYSE,4.95
+PCG-PA,Pacific Gas & Electric Co. 6% P,NYSE American,0.0
+TNL,Travel   Leisure Co.,NYSE,4.94
+KNTK,Kinetik Holdings Inc.,NYSE,10.18
+CSW,"CSW Industrials, Inc.",NYSE,4.93
+CACC,Credit Acceptance Corporation,NasdaqGS,4.92
+NSIT,"Insight Enterprises, Inc.",NasdaqGS,4.91
+DFTX,"Definium Therapeutics, Inc.",NasdaqGS,4.9
+HLNE,Hamilton Lane Incorporated,NasdaqGS,5.92
+ENS,EnerSys,NYSE,4.88
+BROS,Dutch Bros Inc.,NYSE,4.88
+NICE,NICE Ltd,NasdaqGS,4.88
+RXO,"RXO, Inc.",NYSE,4.87
+GOLF,Acushnet Holdings Corp.,NYSE,4.87
+DNTH,"Dianthus Therapeutics, Inc.",NasdaqCM,4.86
+CUZ,Cousins Properties Incorporated,NYSE,4.86
+GRAL,"GRAIL, Inc.",NasdaqGS,4.86
+LKQ,LKQ Corporation,NasdaqGS,4.86
+CIGI,Colliers International Group In,NasdaqGS,4.85
+IRDM,Iridium Communications Inc,NasdaqGS,4.85
+GFF,Griffon Corporation,NYSE,4.81
+VSNT,"Versant Media Group, Inc.",NasdaqGS,4.81
+MMYT,MakeMyTrip Limited,NasdaqGS,4.81
+ACIW,"ACI Worldwide, Inc.",NasdaqGS,4.8
+MTN,"Vail Resorts, Inc.",NYSE,4.8
+PEGA,Pegasystems Inc.,NasdaqGS,4.79
+BC,Brunswick Corporation,NYSE,4.79
+BMI,"Badger Meter, Inc.",NYSE,4.78
+KGS,"Kodiak Gas Services, Inc.",NYSE,4.78
+SHC,Sotera Health Company,NasdaqGS,4.77
+KBR,"KBR, Inc.",NYSE,4.77
+SON,Sonoco Products Company,NYSE,4.76
+APLE,"Apple Hospitality REIT, Inc.",NYSE,4.75
+SFM,"Sprouts Farmers Market, Inc.",NasdaqGS,4.75
+AX,"Axos Financial, Inc.",NYSE,4.73
+OPCH,"Option Care Health, Inc.",NasdaqGS,4.72
+TNGX,"Tango Therapeutics, Inc.",NasdaqGM,4.72
+MIR,"Mirion Technologies, Inc.",NYSE,4.83
+NOVT,Novanta Inc.,NasdaqGS,4.71
+CHEF,"The Chefs' Warehouse, Inc.",NasdaqGS,4.7
+EBC,"Eastern Bankshares, Inc.",NasdaqGS,4.69
+RDN,Radian Group Inc.,NYSE,4.69
+DOX,Amdocs Limited,NasdaqGS,4.67
+CRVL,CorVel Corp.,NasdaqGS,4.67
+FHI,"Federated Hermes, Inc.",NYSE,4.66
+EPR,EPR Properties,NYSE,4.66
+GGAL,Grupo Financiero Galicia S.A.,NasdaqCM,4.64
+PBI-PB,Pitney Bowes Inc 6.70% Notes Du,NYSE,0.0
+CAMT,Camtek Ltd.,NasdaqGM,4.64
+BILI,Bilibili Inc.,NasdaqGS,4.63
+GPGI,"GPGI, Inc.",NYSE,4.63
+HHH,Howard Hughes Holdings Inc.,NYSE,4.63
+TAC,TransAlta Corporation,NYSE,4.62
+ATMU,Atmus Filtration Technologies I,NYSE,4.61
+LAUR,"Laureate Education, Inc.",NasdaqGS,4.59
+MYRG,"MYR Group, Inc.",NasdaqGS,4.58
+SYNA,Synaptics Incorporated,NasdaqGS,4.58
+ITRI,"Itron, Inc.",NasdaqGS,4.58
+BWIN,"The Baldwin Insurance Group, In",NasdaqGS,4.56
+HWC,Hancock Whitney Corporation,NasdaqGS,4.55
+MUR,Murphy Oil Corporation,NYSE,4.53
+MRX,Marex Group Limited,NasdaqGS,4.53
+AKO-B,Embotelladora Andina S.A.,NYSE,4.52
+IPAR,"Interparfums, Inc.",NasdaqGS,4.52
+ECG,"Everus Construction Group, Inc.",NYSE,4.51
+EQPT,EquipmentShare.com Inc,NasdaqGS,4.51
+SNEX,StoneX Group Inc.,NasdaqGS,4.51
+GEO,Geo Group Inc (The) REIT,NYSE,4.51
+AIR,AAR Corp.,NYSE,4.51
+COLD,"Americold Realty Trust, Inc.",NYSE,4.52
+EPR-PG,EPR Properties 5.750% Series G ,NYSE,0.0
+TXR,Torex Resources Inc.,NYSE,4.5
+PCG-PB,Pacific Gas & Electric Co. 5 1/,NYSE American,0.0
+CNK,Cinemark Holdings Inc Cinemark ,NYSE,4.49
+CRSP,CRISPR Therapeutics AG,NasdaqGM,4.48
+KTB,"Kontoor Brands, Inc.",NYSE,4.48
+EXPO,"Exponent, Inc.",NasdaqGS,4.47
+FELE,"Franklin Electric Co., Inc.",NasdaqGS,4.47
+PLMR,"Palomar Holdings, Inc.",NasdaqGS,4.46
+UFPI,"UFP Industries, Inc.",NasdaqGS,4.46
+CRGY,Crescent Energy Company,NYSE,5.11
+SLMBP,SLM Corporation - Floating Rate,NasdaqGS,0.0
+SLGN,Silgan Holdings Inc.,NYSE,4.42
+TEO,Telecom Argentina SA,NYSE,4.4
+SKT,Tanger Inc.,NYSE,4.57
+RLAY,"Relay Therapeutics, Inc.",NasdaqGM,4.39
+VKTX,"Viking Therapeutics, Inc.",NasdaqCM,4.39
+HCC,"Warrior Met Coal, Inc.",NYSE,4.39
+BDC,Belden Inc,NYSE,4.39
+APLD,Applied Digital Corporation,NasdaqGS,4.38
+PAY,"Paymentus Holdings, Inc.",NYSE,4.38
+VRDN,"Viridian Therapeutics, Inc.",NasdaqCM,4.38
+CDNA,"CareDx, Inc.",NasdaqGM,4.37
+MTRN,Materion Corporation,NYSE,4.37
+MCY,Mercury General Corporation,NYSE,4.36
+PIPR,Piper Sandler Companies,NYSE,4.35
+AGX,"Argan, Inc.",NYSE,4.35
+ARX,Accelerant Holdings,NYSE,4.35
+ROAD,"Construction Partners, Inc.",NasdaqGS,4.33
+LBTYB,Liberty Global Ltd.,NasdaqGS,4.11
+AVNT,Avient Corporation,NYSE,4.32
+BETA,"Beta Technologies, Inc.",NYSE,4.29
+WING,Wingstop Inc.,NasdaqGS,4.29
+PVH,PVH Corp.,NYSE,4.27
+TFSL,TFS Financial Corporation,NasdaqGS,4.23
+MXL,"MaxLinear, Inc",NasdaqGS,4.22
+ICUI,"ICU Medical, Inc.",NasdaqGS,4.22
+MRP,"Millrose Properties, Inc.",NYSE,4.22
+PTEN,"Patterson-UTI Energy, Inc.",NasdaqGS,4.22
+NNI,"Nelnet, Inc.",NYSE,4.21
+GNTX,Gentex Corporation,NasdaqGS,4.21
+OPLN,"OPENLANE, Inc.",NYSE,4.19
+AMLX,"Amylyx Pharmaceuticals, Inc.",NasdaqGS,4.18
+GLNG,Golar LNG Limited,NasdaqGS,4.18
+KRMN,Karman Holdings Inc.,NYSE,4.16
+BOOT,"Boot Barn Holdings, Inc.",NYSE,4.16
+ALK,"Alaska Air Group, Inc.",NYSE,4.15
+PLNT,"Planet Fitness, Inc.",NYSE,4.17
+MGNI,"Magnite, Inc.",NasdaqGS,4.14
+LAZ,"Lazard, Inc.",NYSE,4.13
+TARS,"Tarsus Pharmaceuticals, Inc.",NasdaqGS,4.13
+PCG-PD,Pacific Gas & Electric Co. 5% 1,NYSE American,0.0
+LION,Lionsgate Studios Corp,NYSE,4.12
+PL,Planet Labs PBC,NYSE,4.12
+LFTO,"Liftoff Mobile, Inc.",NasdaqGS,4.11
+PCG-PE,Pacific Gas & Electric Co. 5% 1,NYSE American,0.0
+FULT,Fulton Financial Corporation,NasdaqGS,4.1
+DORM,"Dorman Products, Inc.",NasdaqGS,4.1
+SFBS,"ServisFirst Bancshares, Inc.",NYSE,4.09
+ASO,"Academy Sports and Outdoors, In",NasdaqGS,4.09
+XENE,Xenon Pharmaceuticals Inc.,NasdaqGM,4.08
+UCB,"United Community Banks, Inc.",NYSE,4.08
+ABCL,AbCellera Biologics Inc.,NasdaqGS,4.07
+ENVA,"Enova International, Inc.",NYSE,4.06
+QTWO,"Q2 Holdings, Inc.",NYSE,4.05
+MTH,Meritage Homes Corporation,NYSE,4.05
+STWD,"STARWOOD PROPERTY TRUST, INC. S",NYSE,4.15
+MDU,"MDU Resources Group, Inc.",NYSE,4.04
+FLG,"Flagstar Bank, N.A.",NYSE,4.03
+FFIN,"First Financial Bankshares, Inc",NasdaqGS,4.02
+PTRN,Pattern Group Inc. - Series A,NasdaqGS,4.02
+GTX,Garrett Motion Inc.,NasdaqGS,4.01
+MSGE,Madison Square Garden Entertain,NYSE,4.01
+APPN,Appian Corporation,NasdaqGM,4.0
+GLXY,Galaxy Digital Inc.,NasdaqGS,4.0
+STNG,Scorpio Tankers Inc.,NYSE,3.99
+PCG-PH,Pacific Gas & Electric Co. 4.50,NYSE American,0.0
+STEP,StepStone Group Inc.,NasdaqGS,6.15
+CGAU,Centerra Gold Inc.,NYSE,3.98
+KFY,Korn Ferry,NYSE,3.97
+KRC,Kilroy Realty Corporation,NYSE,4.01
+CWEN,"Clearway Energy, Inc.",NYSE,3.97
+BANF,BancFirst Corporation,NasdaqGS,3.96
+ELVN,"Enliven Therapeutics, Inc.",NasdaqGS,3.96
+FA,First Advantage Corporation,NasdaqGS,3.96
+IRON,"Disc Medicine, Inc.",NasdaqGM,3.95
+PCG-PG,Pacific Gas & Electric Co. 4.80,NYSE American,0.0
+HTFL,"Heartflow, Inc.",NasdaqGS,3.94
+AVPT,"AvePoint, Inc.",NasdaqGS,3.93
+MAT,"Mattel, Inc.",NasdaqGS,3.93
+SLS,"SELLAS Life Sciences Group, Inc",NasdaqCM,3.93
+CVSA,Covista Inc.,NYSE,3.93
+SKE,Skeena Resources Limited,NYSE,3.92
+AZZ,AZZ Inc.,NYSE,3.91
+MC,Moelis & Company,NYSE,3.89
+CRC,California Resources Corporatio,NYSE,3.88
+CATY,Cathay General Bancorp,NasdaqGS,3.88
+DOO,BRP Inc.,NasdaqGS,3.87
+HESM,Hess Midstream LP,NYSE,6.21
+OKLO,Oklo Inc.,NYSE,3.86
+THO,"Thor Industries, Inc.",NYSE,3.85
+DIOD,Diodes Incorporated,NasdaqGS,3.85
+MIAX,"Miami International Holdings, I",NYSE,3.84
+KD,"Kyndryl Holdings, Inc.",NYSE,3.84
+STVN,Stevanato Group S.p.A.,NYSE,3.82
+RHI,Robert Half Inc.,NYSE,3.81
+TDW,Tidewater Inc.,NYSE,3.81
+COLM,Columbia Sportswear Company,NasdaqGS,3.8
+VAC,Marriott Vacations Worldwide Co,NYSE,3.8
+SIG,Signet Jewelers Limited,NYSE,3.8
+VSH,"Vishay Intertechnology, Inc.",NYSE,3.79
+SRAD,Sportradar Group AG,NasdaqGS,3.78
+AXGN,"AxoGen, Inc.",NasdaqCM,3.78
+ARQT,"Arcutis Biotherapeutics, Inc.",NasdaqGS,3.78
+CAAP,Corporacion America Airports SA,NYSE,3.78
+CORZ,"Core Scientific, Inc.",NasdaqGS,3.77
+ZIM,ZIM Integrated Shipping Service,NYSE,3.77
+WK,Workiva Inc.,NYSE,3.77
+NP,Neptune Insurance Holdings Inc.,NYSE,3.77
+CBT,Cabot Corporation,NYSE,3.77
+TDS,"Telephone and Data Systems, Inc",NYSE,3.77
+EXTR,"Extreme Networks, Inc.",NasdaqGS,3.77
+NVST,Envista Holdings Corporation,NYSE,3.76
+WSFS,WSFS Financial Corporation,NasdaqGS,3.75
+GEF,Greif Inc.,NYSE,3.75
+JOYY,JOYY Inc.,NasdaqGS,3.75
+LEGN,Legend Biotech Corporation,NasdaqGS,3.74
+PSUS,"Pershing Square USA, Ltd.",NYSE,3.72
+MWA,MUELLER WATER PRODUCTS,NYSE,3.71
+PLSE,"Pulse Biosciences, Inc",NasdaqCM,3.71
+JOE,St. Joe Company (The),NYSE,3.7
+DNLI,Denali Therapeutics Inc.,NasdaqGS,3.7
+TRMD,TORM plc,NasdaqGS,3.69
+FIGS,"FIGS, Inc.",NYSE,3.69
+NATL,NCR Atleos Corporation,NYSE,3.69
+ZGN,Ermenegildo Zegna N.V.,NYSE,3.69
+HG,"Hamilton Insurance Group, Ltd.",NYSE,3.69
+BATRA,"Atlanta Braves Holdings, Inc. -",NasdaqGS,3.69
+CRK,"Comstock Resources, Inc.",NYSE,3.68
+FLY,Firefly Aerospace Inc.,NasdaqGM,3.68
+CELC,Celcuity Inc.,NasdaqCM,3.68
+PJT,PJT Partners Inc.,NYSE,5.74
+VIA,"Via Transportation, Inc.",NYSE,3.67
+FIZZ,National Beverage Corp.,NasdaqGS,3.67
+FRVO,Fervo Energy Company,NasdaqGS,3.67
+UNF,Unifirst Corporation,NYSE,3.66
+OGN,Organon & Co.,NYSE,3.66
+RGTI,"Rigetti Computing, Inc.",NasdaqCM,3.66
+INTA,"Intapp, Inc.",NasdaqGS,3.66
+HNI,HNI Corporation,NYSE,3.64
+AKO-A,Embotelladora Andina S.A.,NYSE,3.63
+CNR,"Core Natural Resources, Inc.",NYSE,3.62
+OLED,Universal Display Corporation,NasdaqGS,3.61
+GEF-B,"Greif, Inc. Corporation",NYSE,3.61
+CVBF,CVB Financial Corporation,NasdaqGS,3.6
+BRC,Brady Corporation,NYSE,3.59
+MANU,Manchester,NYSE,3.58
+INDB,Independent Bank Corp.,NasdaqGS,3.58
+BBWI,"Bath & Body Works, Inc.",NYSE,3.58
+AWR,American States Water Company,NYSE,3.56
+IRT,"Independence Realty Trust, Inc.",NYSE,3.65
+HP,"Helmerich & Payne, Inc.",NYSE,3.56
+AAOI,"Applied Optoelectronics, Inc.",NasdaqGM,3.56
+CURB,Curbline Properties Corp.,NYSE,3.56
+CNS,Cohen & Steers Inc,NYSE,3.56
+HAYW,"Hayward Holdings, Inc.",NYSE,3.56
+ACHC,"Acadia Healthcare Company, Inc.",NasdaqGS,3.56
+CDP,COPT Defense Properties,NYSE,3.63
+DHT,"DHT Holdings, Inc.",NYSE,3.55
+PII,Polaris Inc.,NYSE,3.55
+PRIM,Primoris Services Corporation,NYSE,3.54
+COCO,"The Vita Coco Company, Inc.",NasdaqGS,3.53
+BNL,"Broadstone Net Lease, Inc.",NYSE,3.67
+LRN,"Stride, Inc.",NYSE,3.51
+AEO,"American Eagle Outfitters, Inc.",NYSE,3.51
+LBTYA,Liberty Global Ltd.,NasdaqGS,3.51
+POST,"Post Holdings, Inc.",NYSE,3.51
+CVI,CVR Energy Inc.,NYSE,3.51
+DLO,DLocal Limited,NasdaqGS,3.5
+ABG,Asbury Automotive Group Inc,NYSE,3.5
+GRDN,"Guardian Pharmacy Services, Inc",NYSE,3.49
+SMG,Scotts Miracle-Gro Company (The,NYSE,3.49
+HIMS,"Hims & Hers Health, Inc.",NYSE,3.49
+LBTYK,Liberty Global Ltd.,NasdaqGS,3.48
+DYN,"Dyne Therapeutics, Inc.",NasdaqGS,3.48
+PK,Park Hotels & Resorts Inc.,NYSE,3.48
+SGRY,"Surgery Partners, Inc.",NasdaqGS,3.46
+XERS,"Xeris Biopharma Holdings, Inc.",NasdaqGS,3.46
+REXR-PB,"Rexford Industrial Realty, Inc.",NYSE,0.0
+BATRK,"Atlanta Braves Holdings, Inc. -",NasdaqGS,3.46
+FBP,First BanCorp. New,NYSE,3.45
+OII,"Oceaneering International, Inc.",NYSE,3.45
+SEB,Seaboard Corporation,NYSE American,3.44
+HOG,"Harley-Davidson, Inc.",NYSE,3.44
+RNST,Renasant Corporation,NYSE,3.43
+SLG,SL Green Realty Corp,NYSE,3.71
+DK,"Delek US Holdings, Inc.",NYSE,3.42
+TMDX,"TransMedics Group, Inc.",NasdaqGM,3.42
+PRVA,"Privia Health Group, Inc.",NasdaqGS,3.42
+IRTC,"iRhythm Holdings, Inc.",NasdaqGS,3.4
+KAI,Kadant Inc,NYSE,3.4
+BWLP,BW LPG Limited,NYSE,3.39
+NIC,Nicolet Bankshares Inc.,NYSE,3.38
+WSC,WillScot Holdings Corporation,NasdaqCM,3.37
+CPK,Chesapeake Utilities Corporatio,NYSE,3.37
+KEN,Kenon Holdings Ltd.,NYSE,3.37
+ATRC,"AtriCure, Inc.",NasdaqGM,3.36
+ALRM,"Alarm.com Holdings, Inc.",NasdaqGS,3.36
+MMS,"Maximus, Inc.",NYSE,3.35
+WSBC,"WesBanco, Inc.",NasdaqGS,3.35
+AYA,Aya Gold & Silver Inc.,NasdaqGS,3.35
+GPK,Graphic Packaging Holding Compa,NYSE,3.35
+FRSH,Freshworks Inc.,NasdaqGS,3.34
+PARR,"Par Pacific Holdings, Inc. Comm",NYSE,3.34
+AXS-PE,Axis Capital Holdings Limited D,NYSE,0.0
+PAM,Pampa Energia S.A.,NYSE,3.33
+AGYS,"Agilysys, Inc.",NasdaqGS,3.33
+HWKN,"Hawkins, Inc.",NasdaqGS,3.32
+AVA,Avista Corporation,NYSE,3.32
+ASH,Ashland Inc.,NYSE,3.32
+HGV,Hilton Grand Vacations Inc.,NYSE,3.32
+BMA,Banco Macro S.A.,NYSE,3.32
+USLM,"United States Lime & Minerals, ",NasdaqGS,3.3
+TDC,Teradata Corporation,NYSE,3.29
+VTMX,"Corporacion Inmobiliaria Vesta,",NYSE,3.29
+CXT,"Crane NXT, Co.",NYSE,3.29
+REZI,"Resideo Technologies, Inc.",NYSE,3.29
+OSW,OneSpaWorld Holdings Limited,NasdaqCM,3.29
+FOUR,"Shift4 Payments, Inc.",NYSE,3.28
+CWK,Cushman & Wakefield Ltd.,NYSE,3.27
+SBLK,Star Bulk Carriers Corp.,NasdaqGS,3.27
+MHO,"M/I Homes, Inc.",NYSE,3.27
+LIF,"Life360, Inc.",NasdaqGS,3.26
+ACLS,"Axcelis Technologies, Inc.",NasdaqGS,3.26
+ABM,ABM Industries Incorporated,NYSE,3.26
+OTTR,Otter Tail Corporation,NasdaqGS,3.26
+PPLI,People Incorporated,NasdaqGS,3.25
+BFH,"Bread Financial Holdings, Inc.",NYSE,3.24
+HIW,"Highwoods Properties, Inc.",NYSE,3.29
+PFSI,"PennyMac Financial Services, In",NYSE,3.22
+MZTI,The Marzetti Company,NasdaqGS,3.22
+VCEL,Vericel Corporation,NasdaqGM,3.22
+OSIS,"OSI Systems, Inc.",NasdaqGS,3.21
+VGNT,Versigent PLC,NYSE,3.2
+GBDC,"Golub Capital BDC, Inc.",NasdaqGS,3.2
+AAMI,Acadian Asset Management Inc.,NYSE,3.2
+FSLY,"Fastly, Inc.",NasdaqGS,3.2
+WT,"WisdomTree, Inc.",NYSE,3.2
+BELFB,Bel Fuse Inc.,NasdaqGS,3.19
+KLIC,"Kulicke and Soffa Industries, I",NasdaqGS,3.19
+FIBK,"First Interstate BancSystem, In",NasdaqGS,3.19
+CALY,Callaway Golf Company,NYSE,3.19
+CWT,Watermark Utilities,NYSE,3.19
+FRPT,"Freshpet, Inc.",NasdaqGM,3.18
+CALM,"Cal-Maine Foods, Inc.",NasdaqGS,3.18
+CBU,"Community Financial System, Inc",NYSE,3.15
+AAUC,Allied Gold Corporation,NYSE,3.14
+FSK,FS KKR Capital Corp.,NYSE,3.14
+TGS,Transportadora de Gas del Sur S,NYSE,3.14
+TNK,Teekay Tankers Ltd.,NYSE,3.14
+ECO,Okeanis Eco Tankers Corp.,NYSE,3.13
+WDFC,WD-40 Company,NasdaqGS,3.13
+AGO,Assured Guaranty Ltd.,NYSE,3.12
+TOWN,Towne Bank,NasdaqGS,3.12
+VLYPO,Valley National Bancorp - 5.5% ,NasdaqGS,0.0
+FFBC,First Financial Bancorp.,NasdaqGS,3.12
+PHI,PLDT Inc. Sponsored,NYSE,3.11
+SPNT,SiriusPoint Ltd.,NYSE,3.1
+MGRC,McGrath RentCorp,NasdaqGS,3.1
+ACAD,ACADIA Pharmaceuticals Inc.,NasdaqGS,3.09
+NHI,"National Health Investors, Inc.",NYSE,3.08
+DRH,Diamondrock Hospitality Company,NasdaqGS,3.09
+PRK,Park National Corporation,NYSE American,3.06
+ARIS,Aris Mining Corporation,NYSE,3.06
+UNFI,"United Natural Foods, Inc.",NYSE,3.05
+SKYW,"SkyWest, Inc.",NasdaqGS,3.05
+LMND,"Lemonade, Inc.",NYSE,3.05
+XNCR,"Xencor, Inc.",NasdaqGM,3.04
+CENX,Century Aluminum Company,NasdaqGS,3.04
+KNF,Knife Riv Holding Co.,NYSE,3.04
+ARCB,ArcBest Corporation,NasdaqGS,3.04
+TNET,"TriNet Group, Inc.",NYSE,3.03
+NAMS,NewAmsterdam Pharma Company N.V,NasdaqGM,3.03
+NHC,National HealthCare Corporation,NYSE American,3.03
+VERX,"Vertex, Inc.",NasdaqGM,3.02
+FLYW,Flywire Corporation - Voting,NasdaqGS,3.02
+UTG,53270,NYSE American,3.01
+MBX,"MBX Biosciences, Inc.",NasdaqGS,3.01
+SHAK,"Shake Shack, Inc.",NYSE,3.19
+MGEE,MGE Energy Inc.,NasdaqGS,3.0
+HTGC,"Hercules Capital, Inc.",NYSE,3.0
+WRBY,Warby Parker Inc.,NYSE,3.0
+VLYPP,Valley National Bancorp - 6.25%,NasdaqGS,0.0
+WRB-PE,W.R. Berkley Corporation 5.70% ,NYSE,0.0
+PEB-PE,Pebblebrook Hotel Trust 6.375% ,NYSE,0.0
+CSQ,Calamos Strategic Total Return ,NasdaqGM,2.98
+CLBT,Cellebrite DI Ltd.,NasdaqGS,2.98
+KSS,Kohl's Corporation,NYSE,2.97
+SFNC,Simmons First National Corporat,NasdaqGS,2.97
+MCHB,Mechanics Bancorp,NasdaqGS,2.97
+ADX,Adams Diversified Equity Fund I,NYSE,2.96
+ZLAB,Zai Lab Limited,NasdaqGM,2.95
+PEB-PF,Pebblebrook Hotel Trust 6.3% Se,NYSE,0.0
+GPI,"Group 1 Automotive, Inc.",NYSE,2.94
+SLM,SLM Corporation,NasdaqGS,2.93
+ARLP,"Alliance Resource Partners, L.P",NasdaqGS,2.93
+HURN,Huron Consulting Group Inc.,NasdaqGS,2.93
+DKL,"Delek Logistics Partners, L.P.",NYSE,2.92
+MNDY,monday.com Ltd.,NasdaqGS,2.92
+CARG,"CarGurus, Inc.",NasdaqGS,2.92
+HTO,H2O America,NasdaqGS,2.92
+ACMR,"ACM Research, Inc.",NasdaqGM,2.91
+SBCF,Seacoast Banking Corporation of,NasdaqGS,2.91
+DAVE,Dave Inc.,NasdaqGM,2.91
+ENPH,"Enphase Energy, Inc.",NasdaqGM,2.9
+WOR,"Worthington Enterprises, Inc.",NYSE,2.89
+IPGP,IPG Photonics Corporation,NasdaqGS,2.88
+CLBK,"Columbia Financial, Inc.",NasdaqGS,2.88
+RCUS,"Arcus Biosciences, Inc.",NYSE,2.88
+ADMA,ADMA Biologics Inc,NasdaqGM,2.88
+LOPE,"Grand Canyon Education, Inc.",NasdaqGS,2.88
+SLDE,"Slide Insurance Holdings, Inc.",NasdaqGS,2.87
+BEAM,Beam Therapeutics Inc.,NasdaqGS,2.87
+UTF,Cohen & Steers Infrastructure F,NYSE,2.87
+SF-PB,Stifel Financial Corporation De,NYSE,0.0
+BSM,"Black Stone Minerals, L.P.",NYSE,2.84
+STGW,Stagwell Inc.,NasdaqGS,2.84
+SPSC,"SPS Commerce, Inc.",NasdaqGS,2.84
+CLMT,"Calumet, Inc",NasdaqGS,2.84
+FG,"F&G Annuities & Life, Inc.",NYSE,2.84
+AKR,Acadia Realty Trust,NYSE,3.0
+KBH,KB Home,NYSE,2.83
+IDYA,"IDEAYA Biosciences, Inc.",NasdaqGS,2.83
+NMIH,NMI Holdings Inc,NasdaqGM,2.83
+AB,AllianceBernstein Holding L.P.,NYSE,2.82
+CSTM,Constellium SE,NYSE,2.81
+AVAH,Aveanna Healthcare Holdings Inc,NasdaqGS,2.81
+SKWD,Skyward Specialty Insurance Gro,NasdaqGS,2.8
+KN,Knowles Corporation,NYSE,2.8
+GPOR,Gulfport Energy Corporation,NYSE,2.79
+CXW,"CoreCivic, Inc.",NYSE,2.79
+PGNY,"Progyny, Inc.",NasdaqGS,2.79
+CSQR,"Csquare, Inc.",NYSE,2.79
+BKU,"BankUnited, Inc.",NYSE,2.79
+ATRO,Astronics Corporation,NasdaqGS,2.77
+IMAX,Imax Corporation,NYSE,2.77
+RLJ-PA,RLJ Lodging Trust $1.95 Series ,NYSE,0.0
+AD,"Array Digital Infrastructure, I",NYSE,2.76
+PATK,"Patrick Industries, Inc.",NasdaqGS,2.76
+FHB,"First Hawaiian, Inc.",NasdaqGS,2.75
+TR,"Tootsie Roll Industries, Inc.",NYSE,2.75
+DAC,Danaos Corporation,NYSE,2.75
+WIX,Wix.com Ltd.,NasdaqGS,2.73
+MSGR,MSG Rangers Corp.,NYSE,2.73
+BOBS,"Bob's Discount Furniture, Inc.",NYSE,2.73
+ATEN,"A10 Networks, Inc.",NYSE,2.71
+PFS,"Provident Financial Services, I",NYSE,2.71
+RRR,"Red Rock Resorts, Inc.",NasdaqGS,4.66
+LGN,Legence Corp.,NasdaqGS,5.44
+FUL,H. B. Fuller Company,NYSE,2.7
+PLUS,ePlus inc.,NasdaqGS,2.7
+GRND,Grindr Inc.,NYSE,2.7
+SII,Sprott Inc.,NYSE,2.69
+YETI,"YETI Holdings, Inc.",NYSE,2.69
+SXI,Standex International Corporati,NYSE,2.68
+PENG,"Penguin Solutions, Inc.",NasdaqGS,2.66
+LIND,Lindblad Expeditions Holdings I,NasdaqCM,2.65
+BLSH,Bullish,NYSE,2.65
+UE,Urban Edge Properties,NYSE,2.87
+KWR,Quaker Houghton,NYSE,2.63
+NTCT,"NetScout Systems, Inc.",NasdaqGS,2.62
+AAP,Advance Auto Parts Inc.,NYSE,2.6
+APAM,Artisan Partners Asset Manageme,NYSE,2.58
+BELFA,Bel Fuse Inc.,NasdaqGS,2.58
+HCM,HUTCHMED (China) Limited,NasdaqGS,2.58
+AERO,"Grupo Aeromexico, S.A.B. de C.V",NYSE,2.58
+EEFT,"Euronet Worldwide, Inc.",NasdaqGS,2.58
+PHIN,PHINIA Inc.,NYSE,2.56
+GCT,GigaCloud Technology Inc,NasdaqGM,2.55
+KYIV,Kyivstar Group Ltd.,NasdaqGS,2.55
+LCII,LCI Industries,NYSE,2.55
+FCPT,"Four Corners Property Trust, In",NYSE,2.55
+SDRL,Seadrill Limited,NYSE,2.54
+NBTB,NBT Bancorp Inc.,NasdaqGS,2.54
+ATHM,Autohome Inc.,NYSE,2.54
+VERA,"Vera Therapeutics, Inc.",NasdaqGM,2.53
+SHOO,"Steven Madden, Ltd.",NasdaqGS,2.53
+GDS,GDS Holdings Limited,NasdaqGM,2.53
+VVX,"V2X, Inc.",NYSE,2.53
+ALGT,Allegiant Travel Company,NasdaqGS,2.53
+CHA,Chagee Holdings Limited,NasdaqGS,2.53
+REPL,"Replimune Group, Inc.",NasdaqGS,2.52
+SA,"Seabridge Gold, Inc.",NYSE,2.52
+DNOW,DNOW Inc.,NYSE,2.52
+EFXT,Enerflex Ltd,NYSE,2.52
+BHF,"Brighthouse Financial, Inc.",NasdaqGS,2.52
+DXPE,"DXP Enterprises, Inc.",NasdaqGS,2.52
+IOND,Ionic Digital Inc.,NasdaqGS,2.5
+NMM,Navios Maritime Partners LP,NYSE,2.5
+PENN,"PENN Entertainment, Inc.",NasdaqGS,2.49
+AMPL,"Amplitude, Inc.",NasdaqCM,2.49
+BOH,Bank of Hawaii Corporation,NYSE,2.49
+BANC,"Banc of California, Inc.",NYSE,2.49
+LB,LandBridge Corporation,NYSE,6.46
+CIM-PB,Chimera Investment Corporation ,NYSE,0.0
+TGLS,Tecnoglass Holdings Inc.,NYSE,2.48
+PRCH,"Porch Group, Inc.",NasdaqCM,2.48
+CIM-PD,Chimera Investment Corporation ,NYSE,0.0
+GDV,Gabelli Dividend & Income Trust,NYSE,2.48
+PBH,Prestige Consumer Healthcare In,NYSE,2.48
+MH,"McGraw Hill, Inc.",NYSE,2.48
+LKFT,Lakefront Biotherapeutics,NasdaqGS,2.48
+PEB,Pebblebrook Hotel Trust,NYSE,2.47
+LYCA,"Lycia Therapeutics, Inc.",NasdaqGS,2.46
+BANR,Banner Corporation,NasdaqGS,2.46
+DXC,DXC Technology Company,NYSE,2.45
+IVT,InvenTrust Properties Corp.,NYSE,2.45
+TRMK,Trustmark Corporation,NasdaqGS,2.45
+LIFE,Ethos Technologies Inc.,NasdaqGS,2.44
+LTC,"LTC Properties, Inc.",NYSE,2.43
+VCYT,"Veracyte, Inc.",NasdaqGM,2.43
+BBT,Beacon Financial Corporation,NYSE,2.43
+FBK,FB Financial Corporation,NYSE,2.43
+VECO,Veeco Instruments Inc.,NasdaqGS,2.42
+NEOG,Neogen Corporation,NasdaqGS,2.42
+NTST,NetSTREIT Corp.,NYSE,2.42
+FBNC,First Bancorp,NasdaqGS,2.42
+AXTI,AXT Inc,NasdaqGS,2.41
+TRN,"Trinity Industries, Inc.",NYSE,2.41
+PVLA,"Palvella Therapeutics, Inc.",NasdaqGM,2.41
+PHVS,Pharvaris N.V.,NasdaqGS,2.41
+POWI,"Power Integrations, Inc.",NasdaqGS,2.4
+CUBI,"Customers Bancorp, Inc",NYSE,2.4
+STOK,"Stoke Therapeutics, Inc.",NasdaqGS,2.39
+TALO,"Talos Energy, Inc.",NYSE,2.39
+WLY,"John Wiley & Sons, Inc.",NYSE,2.39
+MD,"Pediatrix Medical Group, Inc.",NYSE,2.39
+WLYB,"John Wiley & Sons, Inc.",NYSE,2.39
+CTOS,"Custom Truck One Source, Inc.",NYSE,2.39
+UFPT,"UFP Technologies, Inc.",NasdaqCM,2.38
+GRBK,"Green Brick Partners, Inc.",NYSE,2.38
+ASB-PE,Associated Banc-Corp Depositary,NYSE,0.0
+SHO,"Sunstone Hotel Investors, Inc. ",NYSE,2.37
+CLDX,"Celldex Therapeutics, Inc.",NasdaqCM,2.36
+KYN,Kayne Anderson MLP/Midstream In,NYSE,2.36
+SMA,"SmartStop Self Storage REIT, In",NYSE,2.36
+NOG,"Northern Oil and Gas, Inc.",NYSE,2.35
+CIM-PC,Chimera Investment Corporation ,NYSE,0.0
+BFAM,Bright Horizons Family Solution,NYSE,2.35
+ERO,Ero Copper Corp.,NYSE,2.35
+QNT,Quantinuum Inc.,NasdaqGM,13.8
+VC,Visteon Corporation,NasdaqGS,2.34
+SEPN,"Septerna, Inc.",NasdaqGM,2.34
+PTY,Pimco Corporate & Income Opport,NYSE,2.33
+TIC,"TIC Solutions, Inc.",NYSE,2.33
+IMNM,"Immunome, Inc.",NasdaqCM,2.33
+LASR,"nLIGHT, Inc.",NasdaqGS,2.32
+ARDT,"Ardent Health, Inc.",NYSE,2.32
+PRGO,Perrigo Company plc,NYSE,2.31
+OUST,"Ouster, Inc.",NasdaqGS,2.3
+LBRT,Liberty Energy Inc.,NYSE,2.3
+HCI,"HCI Group, Inc.",NYSE,2.3
+NEO,"NeoGenomics, Inc.",NasdaqCM,2.29
+FRME,First Merchants Corporation,NasdaqGS,2.29
+WTTR,"Select Water Solutions, Inc.",NYSE,2.52
+ADUS,Addus HomeCare Corporation,NasdaqGS,2.29
+ATEX,Anterix Inc.,NasdaqCM,2.26
+DGII,Digi International Inc.,NasdaqGS,2.26
+NVG,Nuveen AMT-Free Municipal Credi,NYSE,2.26
+SYBT,"Stock Yards Bancorp, Inc.",NasdaqGS,2.25
+DCO,Ducommun Incorporated,NYSE,2.25
+ALMR,"Alamar Biosciences, Inc.",NasdaqGS,2.24
+BCC,"Boise Cascade, L.L.C.",NYSE,2.24
+TRTN-PA,Triton International Limited 8.,NYSE,0.0
+BRVE,"Braveheart Bio, Inc.",NasdaqGM,2.22
+PPTA,Perpetua Resources Corp.,NasdaqCM,2.22
+CENT,Central Garden & Pet Company,NasdaqGS,2.21
+SAM,"Boston Beer Company, Inc. (The)",NYSE,2.21
+CTRI,"Centuri Holdings, Inc.",NYSE,2.21
+NWN,Northwest Natural Holding Compa,NYSE,2.2
+MFP,"Midera Food Processing, Inc.",NasdaqGS,2.19
+ROG,Rogers Corporation,NYSE,2.19
+VSTS,Vestis Corporation,NYSE,2.19
+BHVN,Biohaven Ltd.,NYSE,2.18
+SONO,"Sonos, Inc.",NasdaqGS,2.18
+TRVI,"Trevi Therapeutics, Inc.",NasdaqGM,2.17
+MBIN,Merchants Bancorp,NasdaqCM,2.17
+PLGO,Pelagos Insurance Capital Limit,NYSE,2.17
+BUSE,First Busey Corporation,NasdaqGS,2.15
+MFA-PB,"MFA Financial, Inc. Preferred S",NYSE,0.0
+MAN,ManpowerGroup,NYSE,2.14
+BHE,"Benchmark Electronics, Inc.",NYSE,2.14
+ECPG,Encore Capital Group Inc,NasdaqGS,2.14
+HRMY,"Harmony Biosciences Holdings, I",NasdaqGM,2.14
+FTRE,Fortrea Holdings Inc.,NasdaqGS,2.13
+CIM-PA,Chimera Investment Corporation ,NYSE,0.0
+CNXN,"PC Connection, Inc.",NasdaqGS,2.12
+BGSI,Boyd Group Services Inc.,NYSE,2.11
+BKE,"Buckle, Inc. (The)",NYSE,2.1
+RVT,"Royce Value Trust, Inc.",NYSE,2.1
+CALX,"Calix, Inc",NYSE,2.1
+ESTA,Establishment Labs Holdings Inc,NasdaqCM,2.1
+COHU,"Cohu, Inc.",NasdaqGS,2.1
+COAG,"Hemab Therapeutics Holdings, In",NasdaqGS,2.1
+TRAX,"First Tracks Biotherapeutics, I",NasdaqGS,2.1
+TOP,TOP Financial Group Limited,NasdaqCM,2.1
+NTB,Bank of N.T. Butterfield & Son ,NYSE,2.09
+ETON,"Eton Pharmaceuticals, Inc.",NasdaqGM,2.08
+ETY,Eaton Vance Tax-Managed Diversi,NYSE,2.08
+DAO,"Youdao, Inc.",NYSE,2.08
+AZTA,"Azenta, Inc.",NasdaqGS,2.08
+HGTY,"Hagerty, Inc.",NYSE,5.32
+NCNO,"nCino, Inc.",NasdaqGS,2.07
+NZF,Nuveen Municipal Credit Income ,NYSE,2.07
+XHR,"Xenia Hotels & Resorts, Inc.",NYSE,2.22
+WWW,"Wolverine World Wide, Inc.",NYSE,2.07
+HMN,Horace Mann Educators Corporati,NYSE,2.07
+KRSA,"Korsana Biosciences, Inc.",NasdaqCM,2.05
+SRCE,1st Source Corporation,NasdaqGS,2.05
+GLOB,Globant S.A.,NYSE,2.05
+ZYME,Zymeworks Inc.,NasdaqGS,2.04
+CHRN,ChronoScale Holdings Corporatio,NasdaqCM,2.04
+WS,"Worthington Steel, Inc.",NYSE,2.04
+HSAI,Hesai Group,NasdaqGS,2.04
+PBI,Pitney Bowes Inc.,NYSE,2.04
+NWBI,"Northwest Bancshares, Inc.",NasdaqGS,2.04
+TTAM,Titan America SA,NYSE,2.03
+RLJ,RLJ Lodging Trust,NYSE,2.03
+EFSC,Enterprise Financial Services C,NasdaqGS,2.02
+NESR,National Energy Services Reunit,NasdaqCM,2.01
+EVT,Eaton Vance Tax Advantaged Divi,NYSE,2.01
+DAN,Dana Incorporated,NYSE,2.0
+NGVT,Ingevity Corporation,NYSE,2.0
+SSMR,Sunshine Silver Mining & Refini,NYSE,2.0
+LPG,Dorian LPG Ltd.,NYSE,1.99
+CNXC,Concentrix Corporation,NasdaqGS,1.98
+FORTY,Formula Systems (1985) Ltd.,NasdaqGS,1.98
+AUPH,Aurinia Pharmaceuticals Inc,NasdaqGM,1.98
+AGIO,"Agios Pharmaceuticals, Inc.",NasdaqGS,1.98
+FIVN,"Five9, Inc.",NasdaqGM,1.97
+BHFAP,"Brighthouse Financial, Inc. - D",NasdaqGS,0.0
+NSP,"Insperity, Inc.",NYSE,1.96
+CENTA,Central Garden & Pet Company,NasdaqGS,1.96
+HAWK,"HawkEye 360, Inc.",NYSE,1.96
+HTH,Hilltop Holdings Inc.,NYSE,1.96
+DRD,DRDGOLD Limited,NYSE,1.95
+MAZE,"Maze Therapeutics, Inc.",NasdaqGM,1.95
+BRBR,"BellRing Brands, Inc.",NYSE,1.95
+IOSP,Innospec Inc.,NasdaqGS,1.95
+AIN,Albany International Corporatio,NYSE,1.95
+NYAX,Nayax Ltd.,NasdaqGS,1.95
+NMRK,"Newmark Group, Inc.",NasdaqGS,2.64
+KARO,Karooooo Ltd.,NasdaqCM,1.94
+SRG-PA,Seritage Growth Properties 7.00,NYSE,0.0
+BTU,Peabody Energy Corporation,NYSE,1.94
+OLN,Olin Corporation,NYSE,1.93
+ABSI,Absci Corporation,NasdaqGS,1.93
+BKV,BKV Corporation,NYSE,1.92
+HLF,Herbalife Ltd.,NYSE,1.92
+RARE,Ultragenyx Pharmaceutical Inc.,NasdaqGS,1.92
+GTY,Getty Realty Corporation,NYSE,1.92
+EPAC,Enerpac Tool Group Corp.,NYSE,1.91
+SDGR,"Schrodinger, Inc.",NasdaqGS,1.91
+OFG,OFG Bancorp,NYSE,1.91
+WKC,World Kinect Corporation,NYSE,1.91
+CHCO,City Holding Company,NasdaqGS,1.9
+BLKB,"Blackbaud, Inc.",NasdaqGS,1.89
+VIR,"Vir Biotechnology, Inc.",NasdaqGS,1.89
+FCF,First,NYSE,1.89
+ENR,"Energizer Holdings, Inc.",NYSE,1.89
+WAFD,"WaFd, Inc.",NasdaqGS,1.88
+MCRI,"Monarch Casino & Resort, Inc.",NasdaqGS,1.87
+KLRA,"Kailera Therapeutics, Inc.",NasdaqGS,1.87
+GRC,Gorman-Rupp Company (The),NYSE,1.87
+AGM,Federal Agricultural Mortgage C,NYSE,1.86
+TYRA,"Tyra Biosciences, Inc.",NasdaqGS,1.86
+LUNR,"Intuitive Machines, Inc.",NasdaqGM,1.86
+RH,RH,NYSE,1.85
+EVTC,"Evertec, Inc.",NYSE,1.85
+ADRX,"ADARx Pharmaceuticals, Inc.",NasdaqGS,1.85
+ALG,"Alamo Group, Inc.",NYSE,1.84
+SNDA,"Sonida Senior Living, Inc.",NYSE,1.84
+KMPR,Kemper Corporation,NYSE,1.84
+CC,Chemours Company (The),NYSE,1.84
+MTX,Minerals Technologies Inc.,NYSE,1.84
+TBBK,"The Bancorp, Inc.",NasdaqGS,1.83
+IDT,IDT Corporation,NYSE,1.83
+MGRT,Mega Fortune Company Limited,NasdaqCM,1.83
+NGL-PB,NGL ENERGY PARTNERS LP 9.00%,NYSE,0.0
+SAH,"Sonic Automotive, Inc.",NYSE,1.82
+BXMT,"Blackstone Mortgage Trust, Inc.",NYSE,1.82
+DRVN,Driven Brands Holdings Inc.,NasdaqGS,1.82
+TILE,"Interface, Inc.",NasdaqGS,1.81
+NGL,NGL ENERGY PARTNERS LP,NYSE,1.81
+WMK,"Weis Markets, Inc.",NYSE,1.81
+NGL-PC,NGL ENERGY PARTNERS LP 9.625%,NYSE,0.0
+MHD,"Blackrock MuniHoldings Fund, In",NYSE,1.8
+WGS,GeneDx Holdings Corp.,NasdaqGS,1.8
+STEW,"SRH Total Return Fund, Inc.",NYSE,1.8
+IVR-PC,INVESCO MORTGAGE CAPITAL INC 7.,NYSE,0.0
+NN,NextNav Inc.,NasdaqCM,1.8
+RDWR,Radware Ltd.,NasdaqGS,1.79
+CPRI,Capri Holdings Limited,NYSE,1.79
+BLX,"Bladex, Inc. Class E",NYSE,1.79
+AGL,"agilon health, inc.",NYSE,1.78
+ZBIO,"Zenas BioPharma, Inc.",NasdaqGS,1.78
+GIC,Global Industrial Company,NYSE,1.77
+UCTT,"Ultra Clean Holdings, Inc.",NasdaqGS,1.77
+TY,Tri Continental Corporation,NYSE,1.77
+DBD,Diebold Nixdorf Incorporated,NYSE,1.77
+UPBD,"Upbound Group, Inc.",NasdaqGS,1.77
+AMR,"Alpha Metallurgical Resources, ",NYSE,1.76
+HCSG,"Healthcare Services Group, Inc.",NasdaqGS,1.76
+SPB,"Spectrum Brands Holdings, Inc.",NYSE,1.76
+KMT,Kennametal Inc.,NYSE,1.75
+SIND,Sinda Ltd.,NYSE,1.75
+PRG,"PROG Holdings, Inc.",NYSE,1.75
+INSP,"Inspire Medical Systems, Inc.",NYSE,1.75
+ATS,ATS Corporation,NYSE,1.75
+GABC,"German American Bancorp, Inc.",NasdaqGS,1.74
+ARR,"ARMOUR Residential REIT, Inc.",NYSE,1.74
+JJSF,J & J Snack Foods Corp.,NasdaqGS,1.74
+CTS,CTS Corporation,NYSE,1.74
+RQI,Cohen & Steers Quality Income R,NYSE,1.74
+ZD,"Ziff Davis, Inc.",NasdaqGS,1.73
+RBCAA,"Republic Bancorp, Inc.",NasdaqGS,1.73
+PRDO,Perdoceo Education Corporation,NasdaqGS,1.73
+PRKS,United Parks & Resorts Inc.,NYSE,1.73
+ADEA,Adeia Inc.,NasdaqGS,1.72
+LEU,Centrus Energy Corp.,NYSE,1.72
+BSTZ,BlackRock Science and Technolog,NYSE,1.72
+GENB,"Generate Biomedicines, Inc.",NasdaqGS,1.71
+STBA,"S&T Bancorp, Inc.",NasdaqGS,1.71
+CERT,"Certara, Inc.",NasdaqGS,1.7
+MQ,"Marqeta, Inc.",NasdaqGS,1.7
+TRIN,Trinity Capital Inc.,NYSE,1.7
+ETG,Eaton Vance Tax-Advantaged Glob,NYSE,1.69
+KALU,Kaiser Aluminum Corporation,NasdaqGS,1.69
+AEHR,Aehr Test Systems,NasdaqCM,1.69
+CBRL,Cracker Barrel Old Country Stor,NasdaqGS,1.68
+UPST,"Upstart Holdings, Inc.",NasdaqGS,1.68
+NOMD,Nomad Foods Limited,NYSE,1.68
+PDO,Pimco Dynamic Income Opportunities Fund,NYSE,1.68
+IMCR,Immunocore Holdings plc,NasdaqGS,1.68
+LMAT,"LeMaitre Vascular, Inc.",NasdaqGM,1.68
+SFL,SFL Corporation Ltd,NYSE,1.68
+INVX,"Innovex International, Inc.",NYSE,1.67
+ANIP,"ANI Pharmaceuticals, Inc.",NasdaqGM,1.67
+HAPN,"Happen, Inc.",NasdaqGS,1.67
+NRIX,"Nurix Therapeutics, Inc.",NasdaqGM,1.67
+BPRE,Bluerock Private Real Estate Fund,NYSE,1.66
+DCOM,"Dime Commercial Bancshares, Inc",NYSE,1.66
+ARHS,"Arhaus, Inc.",NasdaqGS,1.66
+HYMC,Hycroft Mining Holding Corporat,NasdaqCM,1.66
+WWB,WINDWARD BIO GROUP AG,NasdaqGS,1.66
+PSNL,"Personalis, Inc.",NasdaqGM,1.66
+TSLX,"Sixth Street Specialty Lending,",NYSE,1.65
+TRUP,"Trupanion, Inc.",NasdaqGM,1.65
+SBH,"Sally Beauty Holdings, Inc. (Na",NYSE,1.65
+SG,"Sweetgreen, Inc.",NYSE,1.65
+SRPT,"Sarepta Therapeutics, Inc.",NasdaqGS,1.63
+KMTS,"Kestra Medical Technologies, Lt",NasdaqGS,1.63
+DMRA,"Damora Therapeutics, Inc.",NasdaqCM,1.63
+PRLB,"Proto Labs, Inc.",NYSE,1.63
+LYNX,Lyntris Inc.,NYSE,1.63
+VET,Vermilion Energy Inc.,NYSE,1.63
+DSGR,"Distribution Solutions Group, I",NasdaqGS,1.63
+ENOV,Enovis Corporation,NYSE,1.63
+QURE,uniQure N.V.,NasdaqGS,1.62
+ASTH,Astrana Health Inc.,NasdaqCM,1.62
+OCFC,OceanFirst Financial Corp.,NasdaqGS,1.62
+THRM,Gentherm Inc,NasdaqGS,1.61
+WERN,"Werner Enterprises, Inc.",NasdaqGS,1.61
+ETV,Eaton Vance Corporation Eaton V,NYSE,1.61
+WLTH,Wealthfront Corporation,NasdaqGS,1.61
+FSUN,FirstSun Capital Bancorp,NasdaqGS,1.61
+BY,"Byline Bancorp, Inc.",NYSE,1.61
+CMRE,Costamare Inc.,NYSE,1.6
+CTY,"City Therapeutics, Inc.",NasdaqGM,1.6
+WHR,Whirlpool Corporation,NYSE,1.6
+NBTX,Nanobiotix S.A.,NasdaqGS,1.59
+EFOR,"Everforth, Inc.",NYSE,1.59
+ESQ,"Esquire Financial Holdings, Inc",NasdaqCM,1.59
+PRCT,PROCEPT BioRobotics Corporation,NasdaqGM,1.59
+AHL-PE,Aspen Insurance Holdings Limite,NYSE,0.0
+CSWC,Capital Southwest Corporation,NasdaqGS,1.59
+CBL,"CBL & Associates Properties, In",NYSE,1.59
+AMBA,"Ambarella, Inc.",NasdaqGS,1.58
+WBI,WaterBridge Infrastructure LLC,NYSE,3.5
+CEPU,Central Puerto S.A.,NYSE,1.57
+OMCL,"Omnicell, Inc.",NasdaqGS,1.57
+NRP,Natural Resource Partners LP Li,NYSE,1.57
+CET,11017,NYSE American,1.57
+DFIN,"Donnelley Financial Solutions, ",NYSE,1.57
+BXDC,Blackstone Digital Infrastructu,NYSE,1.56
+HLIO,"Helios Technologies, Inc.",NYSE,1.56
+NTLA,"Intellia Therapeutics, Inc.",NasdaqGM,1.56
+PRGS,Progress Software Corporation,NasdaqGS,1.55
+PLAB,"Photronics, Inc.",NasdaqGS,1.55
+AVLN,Avalyn Pharma Inc.,NasdaqGS,1.55
+BFC,Bank First Corporation,NasdaqCM,1.55
+MESO,Mesoblast Limited,NasdaqGS,1.54
+ANAB,"AnaptysBio, Inc.",NasdaqGS,1.54
+SCL,Stepan Company,NYSE,1.54
+ICFI,"ICF International, Inc.",NasdaqGS,1.54
+IMOS,ChipMOS TECHNOLOGIES INC.,NasdaqGS,1.54
+RYZ,Ryerson Holding Corporation,NYSE,1.53
+GEL,"Genesis Energy, L.P.",NYSE,1.53
+SAFT,"Safety Insurance Group, Inc.",NasdaqGS,1.53
+MQY,Blackrock MuniYield Quality Fun,NYSE,1.52
+AAPG,Ascentage Pharma Group Internat,NasdaqGM,1.52
+ARLO,"Arlo Technologies, Inc.",NYSE,1.52
+WD,"Walker & Dunlop, Inc",NYSE,1.52
+BST,BlackRock Science and Technolog,NYSE,1.51
+TCBK,TriCo Bancshares,NasdaqGS,1.51
+QCRH,"QCR Holdings, Inc.",NasdaqGM,1.51
+RAPP,"Rapport Therapeutics, Inc.",NasdaqGM,1.51
+KRP,Kimbell Royalty Partners,NYSE,2.1
+PBT,"PBT Land and Minerals, Inc.",NYSE,1.49
+EZPW,"EZCORP, Inc.",NasdaqGS,1.49
+GSL,Global Ship Lease Inc New,NYSE,1.49
+BL,"BlackLine, Inc.",NasdaqGS,1.49
+ANDE,"The Andersons, Inc.",NasdaqGS,1.49
+HOPE,"Hope Bancorp, Inc.",NasdaqGS,1.48
+CNOB,"ConnectOne Bancorp, Inc.",NasdaqGS,1.48
+RSI,"Rush Street Interactive, Inc.",NYSE,3.14
+USPH,"U.S. Physical Therapy, Inc.",NYSE,1.48
+GDV-PH,The Gabelli Dividend & Income T,NYSE,0.0
+CRAI,"CRA International,Inc.",NasdaqGS,1.48
+PDFS,"PDF Solutions, Inc.",NasdaqGS,1.48
+REAL,"The RealReal, Inc.",NasdaqGS,1.48
+LUXE,LuxExperience B.V.,NYSE,1.47
+BLBD,Blue Bird Corporation,NasdaqGM,1.46
+BJRI,"BJ's Restaurants, Inc.",NasdaqGS,1.46
+EYE,"National Vision Holdings, Inc.",NasdaqGS,1.46
+CASH,"Pathward Financial, Inc.",NasdaqGS,1.46
+ETOR,eToro Group Ltd.,NasdaqGS,1.46
+URGN,UroGen Pharma Ltd.,NasdaqGM,1.45
+EFC,Ellington Financial Inc.,NYSE,1.5
+NEXA,Nexa Resources S.A.,NYSE,1.45
+LMRI,"Lumexa Imaging Holdings, Inc.",NasdaqGS,1.44
+SLVM,Sylvamo Corporation,NYSE,1.44
+LOB,"Live Oak Bancshares, Inc.",NYSE,1.43
+GPCR,Structure Therapeutics Inc.,NasdaqGM,1.43
+NBHC,National Bank Holdings Corporat,NYSE,1.43
+LKFN,Lakeland Financial Corporation,NasdaqGS,1.42
+CCS,"Century Communities, Inc.",NYSE,1.42
+CDRE,"Cadre Holdings, Inc.",NYSE,1.42
+LBRX,LB Pharmaceuticals Inc,NasdaqGM,1.42
+TEN,Tsakos Energy Navigation Ltd,NYSE,1.41
+VOR,Vor Biopharma Inc.,NasdaqGS,1.4
+BTT,BlackRock Municipal 2030 Target,NYSE,1.4
+AMN,AMN Healthcare Services Inc,NYSE,1.39
+XPRO,Expro Ltd,NYSE,1.39
+STC,Stewart Information Services Co,NYSE,1.39
+BHRB,Burke & Herbert Financial Servi,NasdaqCM,1.39
+ALNT,Allient Inc.,NasdaqGM,1.39
+HROW,"Harrow, Inc.",NasdaqGM,1.39
+RSKD,Riskified Ltd.,NYSE,1.38
+GHRS,GH Research PLC,NasdaqGM,1.38
+CMPR,Cimpress PLC,NasdaqGS,1.38
+CNMD,CONMED Corporation,NYSE,1.38
+INNV,InnovAge Holding Corp.,NasdaqGS,1.38
+NVCR,NovoCure Limited,NasdaqGS,1.37
+IMKTA,"Ingles Markets, Incorporated",NasdaqGS,1.37
+PAHC,Phibro Animal Health Corporatio,NasdaqGM,1.37
+PRSU,Pursuit Attractions and Hospita,NYSE,1.37
+AMAL,Amalgamated Financial Corp.,NasdaqGM,1.36
+PLPC,Preformed Line Products Company,NasdaqGS,1.36
+INVA,"Innoviva, Inc.",NasdaqGS,1.36
+ACCV,Accelevation Holdings Corp.,NasdaqGS,2.54
+RVLV,"Revolve Group, Inc.",NYSE,1.35
+QQQX,Nuveen NASDAQ 100 Dynamic Overw,NasdaqGM,1.35
+BH,Biglari Holdings Inc.,NYSE,1.35
+TRS,TriMas Corporation,NasdaqGS,1.35
+BH-A,Biglari Holdings Inc.,NYSE,1.34
+IBTA,"Ibotta, Inc.",NYSE,1.34
+ALKT,"Alkami Technology, Inc.",NasdaqGS,1.33
+TMP,Tompkins Financial Corporation,NYSE American,1.33
+BCAT,BlackRock Capital Allocation Term Trust,NYSE,1.33
+VOYG,"Voyager Technologies, Inc.",NYSE,1.33
+INR,"Infinity Natural Resources, Inc",NYSE,1.33
+GLP,Global Partners LP,NYSE,1.33
+EPC,Edgewell Personal Care Company,NYSE,1.33
+GAM,"General American Investors, Inc",NYSE,1.33
+AGM-A,Federal Agricultural Mortgage C,NYSE,1.32
+CRSR,"Corsair Gaming, Inc.",NasdaqGS,1.32
+RHLD,Resolute Holdings Management,NYSE,1.32
+ASST,"Strive, Inc.",NasdaqGM,1.32
+HUBG,"Hub Group, Inc.",NasdaqGS,1.32
+MLKN,"MillerKnoll, Inc.",NasdaqGS,1.32
+XZO,"Exzeo Group, Inc.",NYSE,1.32
+ANRO,"Alto Neuroscience, Inc.",NYSE,1.31
+STAA,STAAR Surgical Company,NasdaqGM,1.31
+JBIO,"Jade Biosciences, Inc.",NasdaqCM,1.31
+SEDG,"SolarEdge Technologies, Inc.",NasdaqGS,1.31
+GNL-PA,"Global Net Lease, Inc. 7.25% Se",NYSE,0.0
+WABC,Westamerica Bancorporation,NasdaqGS,1.31
+MLYS,"Mineralys Therapeutics, Inc.",NasdaqGS,1.31
+UVE,UNIVERSAL INSURANCE HOLDINGS IN,NYSE,1.3
+MLTX,MoonLake Immunotherapeutics,NasdaqCM,1.3
+DMLP,"Dorchester Minerals, L.P.",NasdaqGS,1.3
+TNC,Tennant Company,NYSE,1.3
+LIME,"Neutron Holdings, Inc.",NasdaqGS,1.29
+BFS-PD,"Saul Centers, Inc. Depositary S",NYSE,0.0
+TFIN,"Triumph Financial, Inc.",NYSE,1.29
+DGICB,"Donegal Group, Inc.",NasdaqGS,1.29
+PEBO,Peoples Bancorp Inc.,NasdaqGS,1.29
+GIII,"G-III Apparel Group, LTD.",NasdaqGS,1.29
+CRI,"Carter's, Inc.",NYSE,1.28
+IIPR,Innovative Industrial Propertie,NYSE,1.28
+RPD,"Rapid7, Inc.",NasdaqGM,1.28
+NFJ,"AllianzGI NFJ Dividend, Interes",NYSE,1.27
+PNTG,"The Pennant Group, Inc.",NasdaqGS,1.27
+CBIO,"Crescent Biopharma, Inc.",NasdaqCM,1.27
+ASIC,Ategrity Specialty Insurance Co,NYSE,1.26
+ASBH,"American Savings Bank, N.A.",NYSE,1.26
+HBT,"HBT Financial, Inc.",NasdaqGS,1.26
+HQH,Tekla Healthcare Investors,NYSE,1.26
+HCXY,"Hercules Capital, Inc. 6.25% No",NYSE,0.0
+PGY,Pagaya Technologies Ltd.,NasdaqCM,1.26
+UFCS,"United Fire Group, Inc",NasdaqGS,1.26
+KARD,"Kardigan, Inc.",NasdaqGM,1.25
+SENEB,Seneca Foods Corp.,NasdaqGS,1.25
+FMBH,"First Mid Bancshares, Inc.",NasdaqGM,1.25
+TH,Target Hospitality Corp.,NasdaqCM,1.25
+SLN,Silence Therapeutics Plc - Amer,NasdaqGM,1.24
+SENEA,Seneca Foods Corp.,NasdaqGS,1.24
+FUN,Six Flags Entertainment Corpora,NYSE,1.24
+BAND,Bandwidth Inc.,NasdaqGS,1.24
+AMPH,"Amphastar Pharmaceuticals, Inc.",NasdaqGS,1.24
+UMH,"UMH Properties, Inc.",NYSE,1.23
+AAT,"American Assets Trust, Inc.",NYSE,1.56
+AMRC,"Ameresco, Inc.",NYSE,1.23
+FLNG,FLEX LNG Ltd.,NYSE,1.23
+INBX,"Inhibrx Biosciences, Inc.",NasdaqGS,1.23
+AMSC,American Superconductor Corpora,NasdaqGS,1.22
+PDS,Precision Drilling Corporation,NYSE,1.22
+ECAT,BlackRock ESG Capital Allocation Term Trust,NYSE,1.22
+DXYZ,Destiny Tech100 Inc.,NYSE,1.22
+ALX,"Alexander's, Inc.",NYSE,1.22
+PD,"PagerDuty, Inc.",NYSE,1.21
+PMT-PA,PennyMac Mortgage Investment Tr,NYSE,0.0
+DOLE,Dole plc,NYSE,1.2
+PMT-PB,PennyMac Mortgage Investment Tr,NYSE,0.0
+GOLD,"Gold.com, Inc.",NYSE,1.2
+CCEC,Capital Clean Energy Carriers C,NasdaqGS,1.2
+CTBI,"Community Trust Bancorp, Inc.",NasdaqGS,1.19
+NBR,Nabors Industries Ltd.,NYSE,1.19
+NUTX,Nutex Health Inc.,NasdaqCM,1.19
+GDYN,"Grid Dynamics Holdings, Inc.",NasdaqCM,1.19
+VTOL,"Bristow Group, Inc.",NYSE,1.19
+HZO,"MarineMax, Inc.  (FL)",NYSE,1.19
+RDVT,"Red Violet, Inc.",NasdaqCM,1.18
+EE,"Excelerate Energy, Inc.",NYSE,4.33
+TK,Teekay Corporation Ltd.,NYSE,1.18
+SGP,"SpyGlass Pharma, Inc.",NasdaqGS,1.18
+DMC,Del Monte Corporation,NYSE,1.18
+GAB-PH,"Gabelli Equity Trust, Inc. (The",NYSE,0.0
+NHP,"National Healthcare Properties,",NasdaqGM,1.17
+NVGS,Navigator Gas plc,NYSE,1.17
+SPTX,"Seaport Therapeutics, Inc.",NasdaqGS,1.16
+SPH,"Suburban Propane Partners, L.P.",NYSE,1.16
+GLOP-PA,GasLog Partners LP 8.625% Serie,NYSE,0.0
+SIBN,"SI-BONE, Inc.",NasdaqGM,1.16
+SBGI,"Sinclair, Inc.",NasdaqGS,1.16
+OSBC,"Old Second Bancorp, Inc.",NasdaqGS,1.16
+NPK,"National Presto Industries, Inc",NYSE,1.16
+GBX,"Greenbrier Companies, Inc. (The",NYSE,1.15
+CBLL,"CeriBell, Inc.",NasdaqGS,1.15
+ADNT,Adient plc,NYSE,1.14
+DRTS,Alpha Tau Medical Ltd.,NasdaqCM,1.14
+REX,REX American Resources Corporat,NYSE,1.14
+OPRA,Opera Limited,NasdaqGS,1.14
+NSSC,"NAPCO Security Technologies, In",NasdaqGS,1.13
+ATLC,Atlanticus Holdings Corporation,NasdaqGS,1.13
+HLIT,Harmonic Inc.,NasdaqGS,1.13
+WLDN,"Willdan Group, Inc.",NasdaqGM,1.13
+CSTL,"Castle Biosciences, Inc.",NasdaqGM,1.13
+STRA,"Strategic Education, Inc.",NasdaqGS,1.13
+MSEX,Middlesex Water Company,NasdaqGS,1.13
+FOR,Forestar Group Inc,NYSE,1.12
+RPC,"Ridgepost Capital, Inc.",NYSE,1.28
+QNST,"QuinStreet, Inc.",NasdaqGS,1.12
+NKTR,Nektar Therapeutics,NasdaqCM,1.12
+GLOP-PB,GasLog Partners LP 8.200% Serie,NYSE,0.0
+AVEX,AEVEX Corp.,NYSE,1.11
+AMBQ,"Ambiq Micro, Inc.",NYSE,1.11
+SMPL,The Simply Good Foods Company,NasdaqCM,1.11
+OMER,Omeros Corporation,NasdaqGM,1.11
+JCAP,"Jefferson Capital, Inc.",NasdaqGS,1.11
+PFBC,Preferred Bank,NasdaqGS,1.11
+UTI,Universal Technical Institute I,NYSE,1.1
+OBX,"Obsidian Therapeutics, Inc.",NasdaqCM,1.1
+WOLF,"Wolfspeed, Inc.",NYSE,1.1
+ELE,Elemental Royalty Corporation,NasdaqCM,1.1
+TNDM,"Tandem Diabetes Care, Inc.",NasdaqGM,1.09
+NBXG,Neuberger Berman Income Funds - Neuberger Next Generation Connectivity Fund Inc.,NYSE,1.09
+GO,Grocery Outlet Holding Corp.,NasdaqGS,1.09
+ACEL,"Accel Entertainment, Inc.",NYSE,1.09
+XPEL,"XPEL, Inc.",NasdaqCM,1.08
+CODI,D/B/A Compass Diversified Holdi,NYSE,1.08
+ODTX,"Odyssey Therapeutics, Inc.",NasdaqCM,1.08
+INOD,Innodata Inc.,NasdaqGM,1.08
+MSDL,Morgan Stanley Direct Lending Fund,NYSE,1.08
+REF,Reformation Inc.,NYSE,1.08
+GSHD,"Goosehead Insurance, Inc.",NasdaqGS,1.61
+UAN,"CVR Partners, LP",NYSE,1.07
+LQDT,"Liquidity Services, Inc.",NasdaqGS,1.07
+GLOP-PC,GasLog Partners LP 8.500% Serie,NYSE,0.0
+AMTB,Amerant Bancorp Inc.,NYSE,1.06
+NBN,Northeast Bank,NasdaqGM,1.06
+ANDG,Andersen Group Inc.,NYSE,1.06
+LZB,La-Z-Boy Incorporated,NYSE,1.06
+MCB,Metropolitan Bank Holding Corp.,NYSE,1.05
+YELP,Yelp Inc.,NYSE,1.05
+TPB,"Turning Point Brands, Inc.",NYSE,1.05
+GLIBK,Liberty Capital Corporation - S,NasdaqGS,1.05
+HFWA,Heritage Financial Corporation,NasdaqGS,1.05
+CRVS,"Corvus Pharmaceuticals, Inc.",NasdaqGM,1.05
+IRMD,iRadimed Corporation,NasdaqGM,1.05
+LCLN,"Lincoln International, Inc.",NYSE,3.07
+BMEZ,BlackRock Health Sciences Trust,NYSE,1.04
+GNK,Genco Shipping & Trading Limite,NYSE,1.04
+LNN,Lindsay Corporation,NYSE,1.04
+OCSL,Oaktree Specialty Lending Corpo,NasdaqGS,1.04
+MYE,"Myers Industries, Inc.",NYSE,1.03
+GLIBA,Liberty Capital Corporation - S,NasdaqGS,1.03
+AHL-PD,Aspen Insurance Holdings Limite,NYSE,0.0
+TRNS,"Transcat, Inc.",NasdaqGM,1.03
+MTRI,"Mentari Therapeutics, Inc.",NasdaqCM,1.03
+UTL,UNITIL Corporation,NYSE,1.03
+RJET,Republic Airways Holdings Inc.,NasdaqGS,1.02
+EVER,"EverQuote, Inc.",NasdaqGM,1.02
+CYRX,"CryoPort, Inc.",NasdaqCM,1.02
+EOS,Eaton Vance Enhance Equity Inco,NYSE,1.02
+UVSP,Univest Financial Corporation,NasdaqGS,1.02
+ICHR,Ichor Holdings,NasdaqGS,1.02
+IART,Integra LifeSciences Holdings C,NasdaqGS,1.02
+IGIC,International General Insurance,NasdaqCM,1.02
+DEA,"Easterly Government Properties,",NYSE,1.05
+OIG,Orion180 Insurance Group Inc.,NasdaqGS,1.01
+AKTS,"Aktis Oncology, Inc.",NasdaqGS,1.01
+AVO,"Mission Produce, Inc.",NasdaqGS,1.01
+PAR,PAR Technology Corporation,NYSE,1.01
+LTGO,"Latigo Biotherapeutics, Inc.",NasdaqGS,1.01
+BBTX,"Bambusa Therapeutics, Inc.",NasdaqGS,1.0
+APOG,"Apogee Enterprises, Inc.",NasdaqGS,1.0
