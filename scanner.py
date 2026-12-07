@@ -29,6 +29,20 @@ MAX_DIST = 7.0            # % distance of price from SMA150 (upper bound)
 SLOPE_DAYS = 20           # trading days used to measure SMA slope
 MIN_SLOPE = 0.0           # % change of SMA150 over SLOPE_DAYS (0 = flat or rising)
 EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
+
+# ---- Cup & Handle (ספל וידית) - detected on daily closes ----
+CH_ENABLED = True
+CUP_MIN_DAYS = 35         # cup length: 7 weeks minimum
+CUP_MAX_DAYS = 200        # cup length: ~40 weeks maximum
+CUP_MIN_DEPTH = 12.0      # % drop from left rim to cup bottom
+CUP_MAX_DEPTH = 40.0
+RIGHT_RIM_MIN = 90.0      # right rim must reach at least this % of the left rim
+HANDLE_MIN_DAYS = 5
+HANDLE_MAX_DAYS = 25
+HANDLE_MAX_DEPTH = 15.0   # % pullback in the handle
+PRIOR_UPTREND = 20.0      # % rise into the left rim (within the 120 days before it)
+BREAKOUT_DAYS = 5         # a breakout this many days old still counts
+BREAKOUT_MAX = 5.0        # % above the pivot - higher counts as "extended" and is dropped
 # ====================================================================
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
@@ -102,7 +116,7 @@ def download_closes(tickers, chunk=100):
         batch = tickers[i:i + chunk]
         for attempt in range(3):
             try:
-                data = yf.download(batch, period="14mo", interval="1d", auto_adjust=True,
+                data = yf.download(batch, period="2y", interval="1d", auto_adjust=True,
                                    group_by="ticker", threads=True, progress=False)
                 break
             except Exception as e:
@@ -142,14 +156,86 @@ def analyze(close: pd.Series):
     }
 
 
+def _find_cup_handle(c):
+    """Look for a cup with a handle that is still forming at the end of `c` (numpy array of closes).
+    Returns dict or None."""
+    n = len(c)
+    win = HANDLE_MAX_DAYS + 1
+    if n < CUP_MIN_DAYS + win:
+        return None
+    # right rim = highest close of the last few weeks; everything after it is the handle
+    i_r = n - win + int(c[n - win:].argmax())
+    h_len = n - 1 - i_r
+    if h_len < HANDLE_MIN_DAYS:
+        return None
+    rim_r = c[i_r]
+    h_low = c[i_r:].min()
+    h_depth = (rim_r - h_low) / rim_r * 100
+    if h_depth > HANDLE_MAX_DEPTH or h_depth < 1.0:
+        return None
+    # left rim: walk back from the nearest candidate to the farthest
+    lo = max(0, i_r - CUP_MAX_DAYS)
+    for i_l in range(i_r - CUP_MIN_DAYS, lo - 1, -1):
+        rim_l = c[i_l]
+        if rim_l < c[max(0, i_l - 5):i_l + 6].max():          # must be a local peak
+            continue
+        if c[i_l + 1:i_r].max() > rim_l:                      # nothing inside the cup above the left rim
+            continue
+        if not (RIGHT_RIM_MIN / 100 * rim_l <= rim_r <= 1.05 * rim_l):
+            continue
+        cup = c[i_l:i_r + 1]
+        i_b = int(cup.argmin())
+        bottom = cup[i_b]
+        depth = (rim_l - bottom) / rim_l * 100
+        if not (CUP_MIN_DEPTH <= depth <= CUP_MAX_DEPTH):
+            continue
+        if not (0.2 <= i_b / (len(cup) - 1) <= 0.8):           # rounded, not V at an edge
+            continue
+        if h_low < bottom + 0.5 * (rim_l - bottom):           # handle in the upper half of the cup
+            continue
+        if h_depth > 0.5 * depth + 1:                          # handle shallower than the cup
+            continue
+        pre = c[max(0, i_l - 120):i_l]
+        if len(pre) < 20 or rim_l < pre.min() * (1 + PRIOR_UPTREND / 100):
+            continue
+        return {"pivot": float(rim_r), "depth": depth, "weeks": (i_r - i_l) / 5,
+                "h_depth": h_depth, "h_days": h_len}
+    return None
+
+
+def cup_handle(close: pd.Series):
+    """'handle' = handle still forming (price below pivot); 'breakout' = closed above pivot recently."""
+    c = close.dropna().to_numpy(dtype=float)
+    if len(c) < 120:
+        return None
+    price = c[-1]
+    for k in range(0, BREAKOUT_DAYS + 1):
+        p = _find_cup_handle(c[:len(c) - k] if k else c)
+        if not p:
+            continue
+        dist = (price / p["pivot"] - 1) * 100
+        if k == 0 and price <= p["pivot"]:
+            status = "handle"
+        elif k > 0 and 0 < dist <= BREAKOUT_MAX:
+            status = "breakout"
+        else:
+            continue
+        return {"CH": status, "CH_Pivot": round(p["pivot"], 2), "CH_PivotDist_%": round(dist, 2),
+                "CH_Depth_%": round(p["depth"], 1), "CH_Weeks": round(p["weeks"], 1),
+                "CH_Handle_%": round(p["h_depth"], 1)}
+    return None
+
+
 def scan(uni, closes):
     rows = []
     for t, s in closes.items():
         m = analyze(s)
         if not m or m["Price"] < MIN_PRICE:
             continue
-        if MIN_DIST <= m["Dist_%"] <= MAX_DIST and m["Slope_%"] >= MIN_SLOPE:
-            rows.append({"Ticker": t, **m})
+        sma_ok = MIN_DIST <= m["Dist_%"] <= MAX_DIST and m["Slope_%"] >= MIN_SLOPE
+        ch = cup_handle(s) if CH_ENABLED else None
+        if sma_ok or ch:
+            rows.append({"Ticker": t, **m, "SMA_OK": sma_ok, **(ch or {})})
     res = pd.DataFrame(rows)
     if res.empty:
         return res
@@ -162,6 +248,12 @@ def tv_symbol(t):
     return t.replace("-", ".")
 
 
+def nz(v, default=None):
+    if v is None or (isinstance(v, float) and math.isnan(v)):
+        return default
+    return v if isinstance(v, str) else float(v)
+
+
 def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int) -> str:
     now = dt.datetime.now(ZoneInfo("Asia/Jerusalem"))
     data_date = res["Last_Date"].max() if not res.empty else "-"
@@ -172,12 +264,20 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int) -> 
             "s": r["SMA150"], "d": r["Dist_%"], "sl": r["Slope_%"], "a": int(r["Above_20d"]),
             "m": float(r.get("MarketCap_B", 0) or 0), "x": str(r.get("Exchange", "") or ""),
             "new": r["Ticker"] not in prev, "tv": tv_symbol(r["Ticker"]),
+            "ok": bool(r.get("SMA_OK", True)), "ch": nz(r.get("CH"), ""),
+            "cp": nz(r.get("CH_Pivot")), "cpd": nz(r.get("CH_PivotDist_%")), "cdp": nz(r.get("CH_Depth_%")),
+            "cw": nz(r.get("CH_Weeks")), "chd": nz(r.get("CH_Handle_%")),
         })
+    n_ch = sum(1 for r in records if r["ch"])
+    n_sma = sum(1 for r in records if r["ok"])
     payload = json.dumps(records, ensure_ascii=False)
     ltr = lambda x: f'<bdi dir="ltr">{x}</bdi>'
     params = (f"מחיר מעל {ltr(f'${MIN_PRICE:g}')} · שווי שוק מעל {ltr(f'${MIN_MCAP/1e9:g}B')} · "
               f"מרחק מ-SMA{SMA_LEN}: בין {ltr(f'{MIN_DIST:g}%')} ל-{ltr(f'+{MAX_DIST:g}%')} · "
-              f"שיפוע SMA ב-{SLOPE_DAYS} ימים: לפחות {ltr(f'{MIN_SLOPE:g}%')}")
+              f"שיפוע SMA ב-{SLOPE_DAYS} ימים: לפחות {ltr(f'{MIN_SLOPE:g}%')}<br>"
+              f"ספל וידית: ספל של {CUP_MIN_DAYS // 5}-{CUP_MAX_DAYS // 5} שבועות בעומק {ltr(f'{CUP_MIN_DEPTH:g}%')} עד {ltr(f'{CUP_MAX_DEPTH:g}%')} · "
+              f"ידית של {HANDLE_MIN_DAYS}-{HANDLE_MAX_DAYS} ימים בירידה של עד {ltr(f'{HANDLE_MAX_DEPTH:g}%')} · "
+              f"\"פריצה\" = סגירה מעל נקודת הפריצה ב-{BREAKOUT_DAYS} הימים האחרונים (עד {ltr(f'+{BREAKOUT_MAX:g}%')})")
     return f"""<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -213,6 +313,7 @@ a{{color:var(--acc);text-decoration:none;font-weight:600}}
 .btn:hover{{filter:brightness(1.1)}}
 .cnt{{color:var(--mut);font-size:13px;margin-inline-start:auto}}
 tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
+.ch{{border-radius:6px;padding:1px 7px;font-size:12px;margin-inline-end:6px}}.ch.handle{{background:#422006;color:#fde68a}}.ch.breakout{{background:#14532d;color:#bbf7d0}}
 .ext{{font-size:12px;margin-inline-start:6px;opacity:.7}}
 .btn.sm{{padding:5px 10px;font-size:13px}}.btn.ghost{{background:transparent;border:1px solid var(--line);color:var(--mut)}}
 .btn:disabled{{opacity:.4;cursor:default;filter:none}}.btn.on{{background:#14532d;color:#bbf7d0}}
@@ -228,28 +329,31 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <h1>סורק מניות ליד SMA 150</h1>
 <div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · נתוני סגירה של {html.escape(str(data_date))}<br>{params}</div>
 <div class="stats">
-<div class="stat"><b>{len(res)}</b><span>מניות שעברו</span></div>
+<div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
+<div class="stat"><b>{n_ch}</b><span>ספל וידית</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
 <div class="stat"><b>{n_universe:,}</b><span>מניות נסרקו</span></div>
 </div>
 <div class="bar">
+<label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="ch">ספל וידית</option><option value="both">ספל וידית + ליד SMA150</option></select></label>
+<label id="chl" style="display:none">מצב <select id="chs"><option value="">ידית + פריצה</option><option value="handle">רק ידית (לפני פריצה)</option><option value="breakout">רק פריצה</option></select></label>
 <input id="q" placeholder="חיפוש סימול / שם">
 <label><input type="checkbox" id="onlyNew"> רק חדשות</label>
-<label>שיפוע מינימלי <select id="slope"><option value="-99">הכל</option><option value="1">1%+</option><option value="3">3%+</option><option value="5">5%+</option></select></label>
-<label>טווח מרחק <select id="dist"><option value="0,2" selected>0% עד +2%</option><option value="-2,2">-2% עד +2%</option><option value="-2,4">-2% עד +4%</option><option value="-99,99">הכל</option></select></label>
+<label class="smaf">שיפוע מינימלי <select id="slope"><option value="-99">הכל</option><option value="1">1%+</option><option value="3">3%+</option><option value="5">5%+</option></select></label>
+<label class="smaf">טווח מרחק <select id="dist"><option value="0,2" selected>0% עד +2%</option><option value="-2,2">-2% עד +2%</option><option value="-2,4">-2% עד +4%</option><option value="-99,99">הכל</option></select></label>
 <button class="btn" id="xls" type="button">ייצוא לאקסל</button>
 <span class="cnt" id="cnt"></span>
 </div>
 <div class="layout"><div class="tbl"><table><thead><tr>
 <th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="s">SMA150</th>
-<th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
+<th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="cpd" title="מרחק המחיר מנקודת הפריצה של הידית">ספל וידית</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
 </tr></thead><tbody id="tb"></tbody></table></div>
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
 <div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div>
 <div class="wl"><div class="wl-h"><b>הרשימה שלי (<span id="wlc">0</span>)</b><span><button class="btn sm" id="wlx" type="button">ייצוא ל-TradingView</button> <button class="btn sm ghost" id="wlclr" type="button">נקה</button></span></div>
 <div class="wl-i" id="wli"></div></div></div>
 </div>
-<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
+<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · "סריקה" מחליף בין רשימת SMA150 לתבנית ספל וידית · עמודת "ספל וידית" מציגה ידית (לפני פריצה) או פריצה ואת המרחק מנקודת הפריצה (העבר עכבר לפרטים) · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://s3.tradingview.com/tv.js"></script>
@@ -264,15 +368,23 @@ function render(){{
  const on=document.getElementById("onlyNew").checked;
  const ms=+document.getElementById("slope").value;
  const [lo,hi]=document.getElementById("dist").value.split(",").map(Number);
- let r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&x.sl>=ms&&x.d>=lo&&x.d<=hi);
- r.sort((a,b)=>{{let A=a[sk],B=b[sk];if(sk==="d"){{A=Math.abs(A);B=Math.abs(B)}}return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
+ const mode=document.getElementById("mode").value,chs=document.getElementById("chs").value;
+ document.getElementById("chl").style.display=mode==="sma"?"none":"";
+ document.querySelectorAll(".smaf").forEach(l=>l.style.display=mode==="ch"?"none":"");
+ const smaPass=x=>x.ok&&x.sl>=ms&&x.d>=lo&&x.d<=hi, chPass=x=>x.ch&&(!chs||x.ch===chs);
+ let r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
+  (mode==="sma"?smaPass(x):mode==="ch"?chPass(x):smaPass(x)&&chPass(x)));
+ r.sort((a,b)=>{{let A=a[sk],B=b[sk];if(sk==="d"){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
- if(!r.length){{tb.innerHTML='<tr><td colspan="9" class="empty">אין תוצאות</td></tr>';return}}
+ if(!r.length){{tb.innerHTML='<tr><td colspan="10" class="empty">אין תוצאות</td></tr>';return}}
  tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{inWL(x.t)?'<span class="star" title="ברשימה שלי">★</span>':''}}${{x.new?'<span class="badge">חדש</span>':''}}</td>
  <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
- <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num pos">${{f(x.sl)}}</td><td class="num">${{x.a}}</td>
+ <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num ${{x.sl>=0?'pos':'neg'}}">${{f(x.sl)}}</td><td class="num">${{x.a}}</td><td>${{chCell(x)}}</td>
  <td class="num">${{x.m.toFixed(1)}}</td><td>${{x.x}}</td></tr>`).join("");
 }}
+const CHN={{handle:"ידית",breakout:"פריצה"}};
+function chCell(x){{if(!x.ch)return "";const tip=`נקודת פריצה ${{x.cp.toFixed(2)}} · ספל ${{x.cw}} שבועות, עומק ${{x.cdp}}% · ידית ${{x.chd}}%`;
+ return `<span title="${{tip}}"><span class="ch ${{x.ch}}">${{CHN[x.ch]}}</span><bdi dir="ltr">${{f(x.cpd)}}%</bdi></span>`}}
 function tvSym(x){{const e=x.x||"";const p=e.startsWith("Nasdaq")?"NASDAQ:":e==="NYSE"?"NYSE:":e.includes("American")?"AMEX:":"";return p+x.tv}}
 function show(x){{
  selT=x.t;document.querySelectorAll("#tb tr").forEach(tr=>tr.classList.toggle("sel",tr.dataset.t===x.t));
@@ -314,17 +426,17 @@ document.getElementById("wlx").onclick=()=>{{
 drawWL();
 tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
- const H=["סימול","שם","מחיר","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש"];
- const rows=cur.map(x=>[x.t,x.n,x.p,x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":""]);
+ const H=["סימול","שם","מחיר","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
+ const rows=cur.map(x=>[x.t,x.n,x.p,x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.ch?CHN[x.ch]:"",x.cp??"",x.cpd??"",x.cdp??"",x.cw??"",x.chd??""]);
  const fn="sma150_"+DATA_DATE;
- if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,9,9,11,12,11,12,6].map(w=>({{wch:w}}));
+ if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,9,9,11,12,11,12,6,10,11,13,10,10,10].map(w=>({{wch:w}}));
   const wb=XLSX.utils.book_new();wb.Workbook={{Views:[{{RTL:true}}]}};XLSX.utils.book_append_sheet(wb,ws,"SMA150");XLSX.writeFile(wb,fn+".xlsx");return}}
  const esc=v=>{{v=String(v);return /[",\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}};
  const blob=new Blob(["\\ufeff"+[H,...rows].map(r=>r.map(esc).join(",")).join("\\n")],{{type:"text/csv;charset=utf-8"}});
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fn+".csv";a.click();
 }};
 document.querySelectorAll("th").forEach(th=>th.onclick=()=>{{const k=th.dataset.k;asc=sk===k?!asc:true;sk=k;render()}});
-["q","onlyNew","slope","dist"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+["q","onlyNew","slope","dist","mode","chs"].forEach(id=>document.getElementById(id).addEventListener("input",render));
 render();
 </script></body></html>"""
 
