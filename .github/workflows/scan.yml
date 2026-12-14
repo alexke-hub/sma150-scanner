@@ -2,7 +2,12 @@ name: Daily SMA150 scan
 
 on:
   schedule:
-    - cron: "30 21 * * 1-5"
+    # Runs at 04:05 New York time (~11:05 Israel), right after
+    # US pre-market opens at 04:00 New York (11:00 Israel). GitHub cron is UTC
+    # only, so there is one line for US summer time and one for winter time;
+    # the "Check time" step below lets only the right one through.
+    - cron: "5 8 * * 1-5"   # US summer time (EDT)
+    - cron: "5 9 * * 1-5"   # US winter time (EST)
   workflow_dispatch: {}
 
 permissions:
@@ -17,21 +22,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Check time
+        id: gate
+        run: |
+          off=$(TZ=America/New_York date +%z)
+          sched="${{ github.event.schedule }}"
+          run=yes
+          if [ "$sched" = "5 8 * * 1-5" ] && [ "$off" != "-0400" ]; then run=no; fi
+          if [ "$sched" = "5 9 * * 1-5" ] && [ "$off" != "-0500" ]; then run=no; fi
+          echo "New York offset $off, schedule '$sched' -> run=$run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
       - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'yes'
         with:
           ref: main
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'yes'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
+        if: steps.gate.outputs.run == 'yes'
         run: pip install -r requirements.txt
 
       - name: Run scanner
+        if: steps.gate.outputs.run == 'yes'
         run: python scanner.py
 
       - name: Publish results
+        if: steps.gate.outputs.run == 'yes'
         run: |
           git config user.name "sma150-bot"
           git config user.email "sma150-bot@users.noreply.github.com"
