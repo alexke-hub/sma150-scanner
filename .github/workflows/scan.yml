@@ -2,12 +2,11 @@ name: Daily SMA150 scan
 
 on:
   schedule:
-    # Runs at 04:05 New York time (~11:05 Israel), right after
-    # US pre-market opens at 04:00 New York (11:00 Israel). GitHub cron is UTC
-    # only, so there is one line for US summer time and one for winter time;
-    # the "Check time" step below lets only the right one through.
-    - cron: "5 8 * * 1-5"   # US summer time (EDT)
-    - cron: "5 9 * * 1-5"   # US winter time (EST)
+    # Every 30 minutes on weekdays. GitHub cron is UTC only, so the window is wide
+    # (covers US summer and winter time); the "Check time" step lets a run through
+    # only between 04:00 and 16:30 New York time = US pre-market open (11:00 Israel)
+    # until a little after the US close (23:00 Israel).
+    - cron: "5,35 7-21 * * 1-5"
   workflow_dispatch: {}
 
 permissions:
@@ -20,17 +19,17 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     steps:
       - name: Check time
         id: gate
         run: |
-          off=$(TZ=America/New_York date +%z)
-          sched="${{ github.event.schedule }}"
+          now=$(TZ=America/New_York date +%H%M)
           run=yes
-          if [ "$sched" = "5 8 * * 1-5" ] && [ "$off" != "-0400" ]; then run=no; fi
-          if [ "$sched" = "5 9 * * 1-5" ] && [ "$off" != "-0500" ]; then run=no; fi
-          echo "New York offset $off, schedule '$sched' -> run=$run"
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$((10#$now))" -lt 400 ] || [ "$((10#$now))" -gt 1630 ]; then run=no; fi
+          fi
+          echo "New York time $now -> run=$run"
           echo "run=$run" >> "$GITHUB_OUTPUT"
 
       - uses: actions/checkout@v4
@@ -57,5 +56,6 @@ jobs:
           git config user.name "sma150-bot"
           git config user.email "sma150-bot@users.noreply.github.com"
           git add docs
-          git diff --cached --quiet || git commit -m "Scan results $(date -u +%Y-%m-%d)"
+          git diff --cached --quiet || git commit -m "Scan results $(date -u +%Y-%m-%d) $(TZ=America/New_York date +%H:%M) NY"
+          git pull --rebase -q origin main
           git push
