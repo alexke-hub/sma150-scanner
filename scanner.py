@@ -30,6 +30,8 @@ SLOPE_DAYS = 20           # trading days used to measure SMA slope
 MIN_SLOPE = 0.0           # % change of SMA150 over SLOPE_DAYS (0 = flat or rising)
 EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
 
+USE_PREMARKET = True      # use the latest pre-market price (if traded today) as today's price
+
 # ---- Cup & Handle (ספל וידית) - detected on daily closes ----
 CH_ENABLED = True
 CUP_MIN_DAYS = 35         # cup length: 7 weeks minimum
@@ -137,6 +139,56 @@ def download_closes(tickers, chunk=100):
     return out
 
 
+def apply_premarket(closes, chunk=100):
+    """Add today's latest pre-market trade (New York time, before 09:30) as today's bar.
+    Returns (closes, {ticker: (price, prev_close)}, latest_time_str)."""
+    ny = ZoneInfo("America/New_York")
+    now = dt.datetime.now(ny)
+    today = now.date()
+    pm, latest = {}, None
+    tickers = list(closes)
+    for i in range(0, len(tickers), chunk):
+        batch = tickers[i:i + chunk]
+        try:
+            data = yf.download(batch, period="2d", interval="5m", prepost=True, auto_adjust=True,
+                               group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            log(f"  pre-market batch failed: {e}")
+            continue
+        if data is None or data.empty:
+            continue
+        idx = data.index
+        idx = idx.tz_convert(ny) if idx.tz is not None else idx.tz_localize("UTC").tz_convert(ny)
+        mask = (idx.date == today) & ((idx.hour * 60 + idx.minute) < 9 * 60 + 30)
+        if not mask.any():
+            continue
+        for t in batch:
+            try:
+                s = data[t]["Close"] if len(batch) > 1 else data["Close"]
+            except KeyError:
+                continue
+            s = pd.Series(s.to_numpy(), index=idx)[mask].dropna()
+            if s.empty:
+                continue
+            pm[t] = float(s.iloc[-1])
+            ts = s.index[-1]
+            latest = ts if latest is None or ts > latest else latest
+        log(f"  pre-market: {min(i + chunk, len(tickers))} / {len(tickers)} ({len(pm)} traded)")
+    out, info = {}, {}
+    for t, c in closes.items():
+        c = c.dropna()
+        if len(c) and c.index[-1].date() >= today:      # drop a partial bar for today, if Yahoo sent one
+            c = c[c.index.date < today]
+        if t in pm and len(c):
+            info[t] = (pm[t], float(c.iloc[-1]))
+            ts_today = pd.Timestamp(today)
+            if getattr(c.index, "tz", None) is not None:
+                ts_today = ts_today.tz_localize(c.index.tz)
+            c = pd.concat([c, pd.Series([pm[t]], index=[ts_today])])
+        out[t] = c
+    return out, info, (latest.strftime("%H:%M") if latest is not None else None)
+
+
 # ------------------------------------------------------------ analysis
 def analyze(close: pd.Series):
     close = close.dropna()
@@ -226,7 +278,8 @@ def cup_handle(close: pd.Series):
     return None
 
 
-def scan(uni, closes):
+def scan(uni, closes, pm_info=None):
+    pm_info = pm_info or {}
     rows = []
     for t, s in closes.items():
         m = analyze(s)
@@ -235,7 +288,10 @@ def scan(uni, closes):
         sma_ok = MIN_DIST <= m["Dist_%"] <= MAX_DIST and m["Slope_%"] >= MIN_SLOPE
         ch = cup_handle(s) if CH_ENABLED else None
         if sma_ok or ch:
-            rows.append({"Ticker": t, **m, "SMA_OK": sma_ok, **(ch or {})})
+            pm = {}
+            if t in pm_info:
+                pm = {"PM": True, "PM_Chg_%": round((pm_info[t][0] / pm_info[t][1] - 1) * 100, 2)}
+            rows.append({"Ticker": t, **m, "SMA_OK": sma_ok, **(ch or {}), **pm})
     res = pd.DataFrame(rows)
     if res.empty:
         return res
@@ -254,9 +310,11 @@ def nz(v, default=None):
     return v if isinstance(v, str) else float(v)
 
 
-def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int) -> str:
+def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int,
+               pm_time=None, n_pm=0) -> str:
     now = dt.datetime.now(ZoneInfo("Asia/Jerusalem"))
     data_date = res["Last_Date"].max() if not res.empty else "-"
+    ltr = lambda x: f'<bdi dir="ltr">{x}</bdi>'
     records = []
     for _, r in res.iterrows():
         records.append({
@@ -267,11 +325,16 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int) -> 
             "ok": bool(r.get("SMA_OK", True)), "ch": nz(r.get("CH"), ""),
             "cp": nz(r.get("CH_Pivot")), "cpd": nz(r.get("CH_PivotDist_%")), "cdp": nz(r.get("CH_Depth_%")),
             "cw": nz(r.get("CH_Weeks")), "chd": nz(r.get("CH_Handle_%")),
+            "pm": nz(r.get("PM_Chg_%")) if nz(r.get("PM"), False) else None,
         })
+    if pm_time:
+        price_note = (f"מחירים: טרום מסחר עד {ltr(pm_time)} שעון ניו יורק ל-{n_pm:,} מניות שנסחרו בטרום; "
+                      f"לשאר - מחיר הסגירה האחרון")
+    else:
+        price_note = f"מחירים: סגירה של {html.escape(str(data_date))} (אין עדיין מסחר בטרום)"
     n_ch = sum(1 for r in records if r["ch"])
     n_sma = sum(1 for r in records if r["ok"])
     payload = json.dumps(records, ensure_ascii=False)
-    ltr = lambda x: f'<bdi dir="ltr">{x}</bdi>'
     params = (f"מחיר מעל {ltr(f'${MIN_PRICE:g}')} · שווי שוק מעל {ltr(f'${MIN_MCAP/1e9:g}B')} · "
               f"מרחק מ-SMA{SMA_LEN}: בין {ltr(f'{MIN_DIST:g}%')} ל-{ltr(f'+{MAX_DIST:g}%')} · "
               f"שיפוע SMA ב-{SLOPE_DAYS} ימים: לפחות {ltr(f'{MIN_SLOPE:g}%')}<br>"
@@ -327,12 +390,13 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 @media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}.wl-i{{max-height:64px}}}}
 </style></head><body><div class="wrap">
 <h1>סורק מניות ליד SMA 150</h1>
-<div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · נתוני סגירה של {html.escape(str(data_date))}<br>{params}</div>
+<div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · {price_note}<br>{params}</div>
 <div class="stats">
 <div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
 <div class="stat"><b>{n_ch}</b><span>ספל וידית</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
 <div class="stat"><b>{n_universe:,}</b><span>מניות נסרקו</span></div>
+<div class="stat"><b>{n_pm:,}</b><span>עם מחיר טרום מסחר</span></div>
 </div>
 <div class="bar">
 <label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="ch">ספל וידית</option><option value="both">ספל וידית + ליד SMA150</option></select></label>
@@ -345,7 +409,7 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <span class="cnt" id="cnt"></span>
 </div>
 <div class="layout"><div class="tbl"><table><thead><tr>
-<th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="s">SMA150</th>
+<th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="pm" title="שינוי בטרום מסחר מול הסגירה האחרונה">טרום %</th><th data-k="s">SMA150</th>
 <th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="cpd" title="מרחק המחיר מנקודת הפריצה של הידית">ספל וידית</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
 </tr></thead><tbody id="tb"></tbody></table></div>
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
@@ -376,9 +440,9 @@ function render(){{
   (mode==="sma"?smaPass(x):mode==="ch"?chPass(x):smaPass(x)&&chPass(x)));
  r.sort((a,b)=>{{let A=a[sk],B=b[sk];if(sk==="d"){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
- if(!r.length){{tb.innerHTML='<tr><td colspan="10" class="empty">אין תוצאות</td></tr>';return}}
+ if(!r.length){{tb.innerHTML='<tr><td colspan="11" class="empty">אין תוצאות</td></tr>';return}}
  tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{inWL(x.t)?'<span class="star" title="ברשימה שלי">★</span>':''}}${{x.new?'<span class="badge">חדש</span>':''}}</td>
- <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
+ <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num ${{x.pm==null?'':x.pm>=0?'pos':'neg'}}">${{x.pm==null?'<span style="color:var(--mut)">-</span>':f(x.pm)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
  <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num ${{x.sl>=0?'pos':'neg'}}">${{f(x.sl)}}</td><td class="num">${{x.a}}</td><td>${{chCell(x)}}</td>
  <td class="num">${{x.m.toFixed(1)}}</td><td>${{x.x}}</td></tr>`).join("");
 }}
@@ -426,10 +490,10 @@ document.getElementById("wlx").onclick=()=>{{
 drawWL();
 tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
- const H=["סימול","שם","מחיר","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
- const rows=cur.map(x=>[x.t,x.n,x.p,x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.ch?CHN[x.ch]:"",x.cp??"",x.cpd??"",x.cdp??"",x.cw??"",x.chd??""]);
+ const H=["סימול","שם","מחיר","טרום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
+ const rows=cur.map(x=>[x.t,x.n,x.p,x.pm??"",x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.ch?CHN[x.ch]:"",x.cp??"",x.cpd??"",x.cdp??"",x.cw??"",x.chd??""]);
  const fn="sma150_"+DATA_DATE;
- if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,9,9,11,12,11,12,6,10,11,13,10,10,10].map(w=>({{wch:w}}));
+ if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,8,9,9,11,12,11,12,6,10,11,13,10,10,10].map(w=>({{wch:w}}));
   const wb=XLSX.utils.book_new();wb.Workbook={{Views:[{{RTL:true}}]}};XLSX.utils.book_append_sheet(wb,ws,"SMA150");XLSX.writeFile(wb,fn+".xlsx");return}}
  const esc=v=>{{v=String(v);return /[",\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}};
  const blob=new Blob(["\\ufeff"+[H,...rows].map(r=>r.map(esc).join(",")).join("\\n")],{{type:"text/csv;charset=utf-8"}});
@@ -450,14 +514,21 @@ def main():
     closes = download_closes(uni["Ticker"].tolist())
     if len(closes) < 0.5 * len(uni):
         sys.exit(f"Only {len(closes)} / {len(uni)} price series downloaded - aborting, page left unchanged")
+    pm_info, pm_time = {}, None
+    if USE_PREMARKET:
+        log("2b) Pre-market prices")
+        try:
+            closes, pm_info, pm_time = apply_premarket(closes)
+        except Exception as e:
+            log(f"  pre-market step failed ({e}); using closing prices")
     log("3) Scan")
-    res = scan(uni, closes)
+    res = scan(uni, closes, pm_info)
     prev = set(pd.read_csv(RESULTS_CSV)["Ticker"]) if os.path.exists(RESULTS_CSV) else set()
     if not res.empty:
         res.to_csv(RESULTS_CSV, index=False)
         res.to_csv(os.path.join(HISTORY_DIR, f"{res['Last_Date'].max()}.csv"), index=False)
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as fh:
-        fh.write(build_html(res, prev, len(uni), len(closes)))
+        fh.write(build_html(res, prev, len(uni), len(closes), pm_time, len(pm_info)))
     log(f"Done: {len(res)} matches")
 
 
