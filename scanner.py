@@ -30,7 +30,7 @@ SLOPE_DAYS = 20           # trading days used to measure SMA slope
 MIN_SLOPE = 0.0           # % change of SMA150 over SLOPE_DAYS (0 = flat or rising)
 EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
 
-USE_PREMARKET = True      # use the latest pre-market price (if traded today) as today's price
+USE_PREMARKET = True      # use today's latest price (pre-market or regular session) as today's bar
 
 # ---- Cup & Handle (ספל וידית) - detected on daily closes ----
 CH_ENABLED = True
@@ -98,10 +98,19 @@ def get_universe() -> pd.DataFrame:
 
 
 def load_universe() -> pd.DataFrame:
+    # the list of stocks changes slowly - fetch it once a day, reuse it in later runs the same day
+    today = str(dt.datetime.now(ZoneInfo("America/New_York")).date())
+    stamp = os.path.join(OUT_DIR, "universe_date.txt")
+    if os.path.exists(UNIVERSE_CACHE) and os.path.exists(stamp) and open(stamp).read().strip() == today:
+        uni = pd.read_csv(UNIVERSE_CACHE)
+        log(f"  universe: {len(uni)} stocks (cached today)")
+        return uni
     try:
         uni = get_universe()
         if len(uni) > 200:
             uni.to_csv(UNIVERSE_CACHE, index=False)
+            with open(stamp, "w") as fh:
+                fh.write(today)
             return uni
         raise RuntimeError("universe too small")
     except Exception as e:
@@ -140,7 +149,7 @@ def download_closes(tickers, chunk=100):
 
 
 def apply_premarket(closes, chunk=100):
-    """Add today's latest pre-market trade (New York time, before 09:30) as today's bar.
+    """Add today's latest trade (pre-market or regular session, New York time) as today's bar.
     Returns (closes, {ticker: (price, prev_close)}, latest_time_str)."""
     ny = ZoneInfo("America/New_York")
     now = dt.datetime.now(ny)
@@ -153,13 +162,13 @@ def apply_premarket(closes, chunk=100):
             data = yf.download(batch, period="2d", interval="5m", prepost=True, auto_adjust=True,
                                group_by="ticker", threads=True, progress=False)
         except Exception as e:
-            log(f"  pre-market batch failed: {e}")
+            log(f"  live-price batch failed: {e}")
             continue
         if data is None or data.empty:
             continue
         idx = data.index
         idx = idx.tz_convert(ny) if idx.tz is not None else idx.tz_localize("UTC").tz_convert(ny)
-        mask = (idx.date == today) & ((idx.hour * 60 + idx.minute) < 9 * 60 + 30)
+        mask = (idx.date == today) & ((idx.hour * 60 + idx.minute) < 16 * 60)
         if not mask.any():
             continue
         for t in batch:
@@ -173,7 +182,7 @@ def apply_premarket(closes, chunk=100):
             pm[t] = float(s.iloc[-1])
             ts = s.index[-1]
             latest = ts if latest is None or ts > latest else latest
-        log(f"  pre-market: {min(i + chunk, len(tickers))} / {len(tickers)} ({len(pm)} traded)")
+        log(f"  live prices: {min(i + chunk, len(tickers))} / {len(tickers)} ({len(pm)} traded)")
     out, info = {}, {}
     for t, c in closes.items():
         c = c.dropna()
@@ -328,10 +337,10 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int,
             "pm": nz(r.get("PM_Chg_%")) if nz(r.get("PM"), False) else None,
         })
     if pm_time:
-        price_note = (f"מחירים: טרום מסחר עד {ltr(pm_time)} שעון ניו יורק ל-{n_pm:,} מניות שנסחרו בטרום; "
+        price_note = (f"מחירים עדכניים עד {ltr(pm_time)} שעון ניו יורק ל-{n_pm:,} מניות שנסחרו היום; "
                       f"לשאר - מחיר הסגירה האחרון")
     else:
-        price_note = f"מחירים: סגירה של {html.escape(str(data_date))} (אין עדיין מסחר בטרום)"
+        price_note = f"מחירים: סגירה של {html.escape(str(data_date))} (אין עדיין מסחר היום)"
     n_ch = sum(1 for r in records if r["ch"])
     n_sma = sum(1 for r in records if r["ok"])
     payload = json.dumps(records, ensure_ascii=False)
@@ -390,13 +399,13 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 @media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}.wl-i{{max-height:64px}}}}
 </style></head><body><div class="wrap">
 <h1>סורק מניות ליד SMA 150</h1>
-<div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · {price_note}<br>{params}</div>
+<div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · {price_note} · מתעדכן אוטומטית כל חצי שעה בימי מסחר, מפתיחת הטרום מסחר ועד הסגירה (רענון עם Ctrl+F5)<br>{params}</div>
 <div class="stats">
 <div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
 <div class="stat"><b>{n_ch}</b><span>ספל וידית</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
 <div class="stat"><b>{n_universe:,}</b><span>מניות נסרקו</span></div>
-<div class="stat"><b>{n_pm:,}</b><span>עם מחיר טרום מסחר</span></div>
+<div class="stat"><b>{n_pm:,}</b><span>עם מחיר מהיום</span></div>
 </div>
 <div class="bar">
 <label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="ch">ספל וידית</option><option value="both">ספל וידית + ליד SMA150</option></select></label>
@@ -409,7 +418,7 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <span class="cnt" id="cnt"></span>
 </div>
 <div class="layout"><div class="tbl"><table><thead><tr>
-<th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="pm" title="שינוי בטרום מסחר מול הסגירה האחרונה">טרום %</th><th data-k="s">SMA150</th>
+<th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="pm" title="שינוי היום (כולל טרום מסחר) מול הסגירה האחרונה">היום %</th><th data-k="s">SMA150</th>
 <th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="cpd" title="מרחק המחיר מנקודת הפריצה של הידית">ספל וידית</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
 </tr></thead><tbody id="tb"></tbody></table></div>
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
@@ -490,7 +499,7 @@ document.getElementById("wlx").onclick=()=>{{
 drawWL();
 tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
- const H=["סימול","שם","מחיר","טרום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
+ const H=["סימול","שם","מחיר","היום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
  const rows=cur.map(x=>[x.t,x.n,x.p,x.pm??"",x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.ch?CHN[x.ch]:"",x.cp??"",x.cpd??"",x.cdp??"",x.cw??"",x.chd??""]);
  const fn="sma150_"+DATA_DATE;
  if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,8,9,9,11,12,11,12,6,10,11,13,10,10,10].map(w=>({{wch:w}}));
@@ -523,7 +532,15 @@ def main():
             log(f"  pre-market step failed ({e}); using closing prices")
     log("3) Scan")
     res = scan(uni, closes, pm_info)
-    prev = set(pd.read_csv(RESULTS_CSV)["Ticker"]) if os.path.exists(RESULTS_CSV) else set()
+    # "new" = not in the list of the previous trading day (not the previous run, which may be from today)
+    prev = set()
+    if not res.empty:
+        day = res["Last_Date"].max()
+        older = sorted(f for f in os.listdir(HISTORY_DIR) if f.endswith(".csv") and f[:-4] < day)
+        if older:
+            prev = set(pd.read_csv(os.path.join(HISTORY_DIR, older[-1]))["Ticker"])
+        elif os.path.exists(RESULTS_CSV):
+            prev = set(pd.read_csv(RESULTS_CSV)["Ticker"])
     if not res.empty:
         res.to_csv(RESULTS_CSV, index=False)
         res.to_csv(os.path.join(HISTORY_DIR, f"{res['Last_Date'].max()}.csv"), index=False)
