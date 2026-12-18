@@ -1,445 +1,448 @@
 Ticker,Price,SMA150,Dist_%,Slope_%,Above_20d,Last_Date,SMA_OK,PM,PM_Chg_%,CH,CH_Pivot,CH_PivotDist_%,CH_Depth_%,CH_Weeks,CH_Handle_%,Name,Exchange,MarketCap_B
-CPK,129.98,129.99,-0.01,1.13,18,2026-12-17,True,True,-0.6,,,,,,,Chesapeake Utilities Corporatio,NYSE,3.2
-CTS,60.41,60.4,0.02,0.35,5,2026-12-17,True,True,2.15,,,,,,,CTS Corporation,NYSE,1.69
-RYAAY,57.26,57.27,-0.03,0.07,5,2026-12-17,True,True,2.01,,,,,,,Ryanair Holdings plc,NasdaqGS,29.07
-KARO,59.1,59.07,0.05,2.76,18,2026-12-17,True,True,2.39,,,,,,,Karooooo Ltd.,NasdaqCM,1.78
-AKAM,112.46,112.39,0.06,-1.66,1,2026-12-17,False,True,1.91,handle,113.8,-1.18,34.3,10.8,5.1,"Akamai Technologies, Inc.",NasdaqGS,15.92
-BF-B,27.15,27.18,-0.1,1.22,19,2026-12-17,True,True,-1.67,,,,,,,Brown Forman Inc,NYSE,12.67
-GLBE,37.7,37.66,0.11,1.99,8,2026-12-17,True,True,-0.03,,,,,,,Global-E Online Ltd.,NasdaqGS,6.33
-GD,359.28,358.84,0.12,1.22,16,2026-12-17,True,True,0.08,,,,,,,General Dynamics Corporation,NYSE,97.0
-DAC,142.99,143.16,-0.12,2.27,15,2026-12-17,True,True,0.43,,,,,,,Danaos Corporation,NYSE,2.59
-RL,376.0,376.48,-0.13,1.09,18,2026-12-17,True,True,-1.92,handle,408.98,-8.06,19.4,22.4,8.1,Ralph Lauren Corporation,NYSE,22.66
-STEW,17.94,17.91,0.14,0.74,16,2026-12-17,True,True,1.41,,,,,,,"SRH Total Return Fund, Inc.",NYSE,1.71
-XEL,77.56,77.45,0.14,0.12,16,2026-12-17,True,True,1.11,,,,,,,Xcel Energy Inc.,NasdaqGS,49.23
-GFF,95.86,95.72,0.15,1.96,18,2026-12-17,True,True,1.25,,,,,,,Griffon Corporation,NYSE,4.26
-BZ,14.72,14.74,-0.15,0.8,8,2026-12-17,True,True,-1.6,,,,,,,KANZHUN LIMITED - American Depo,NasdaqGS,6.38
-FMX,122.15,122.35,-0.16,1.16,14,2026-12-17,True,True,0.31,,,,,,,Fomento Economico Mexicano S.A.,NYSE,41.48
-IEX,227.03,226.64,0.17,1.2,14,2026-12-17,True,True,0.95,,,,,,,IDEX Corporation,NYSE,16.52
-JAZZ,238.24,238.66,-0.18,1.93,16,2026-12-17,True,True,0.94,handle,258.61,-7.88,21.2,14.0,8.7,Jazz Pharmaceuticals plc,NasdaqGS,15.15
-SCL,60.35,60.46,-0.18,3.29,19,2026-12-17,True,True,-1.44,,,,,,,Stepan Company,NYSE,1.39
-SLG,50.07,49.98,0.19,1.61,3,2026-12-17,True,True,4.51,,,,,,,SL Green Realty Corp,NYSE,3.68
-CNH,11.47,11.49,-0.2,1.49,12,2026-12-17,True,True,1.68,,,,,,,CNH Industrial N.V.,NYSE,18.11
-ITW,271.22,271.77,-0.2,1.08,16,2026-12-17,True,True,1.37,,,,,,,Illinois Tool Works Inc.,NYSE,76.04
-ALGT,88.1,87.93,0.2,1.91,17,2026-12-17,True,True,1.86,,,,,,,Allegiant Travel Company,NasdaqGS,2.36
-HCI,181.01,180.63,0.21,2.42,18,2026-12-17,True,True,0.96,,,,,,,"HCI Group, Inc.",NYSE,2.23
-NEOG,10.92,10.9,0.23,1.83,9,2026-12-17,True,True,1.58,,,,,,,Neogen Corporation,NasdaqGS,2.35
-CZR,29.53,29.46,0.25,0.82,11,2026-12-17,True,True,0.58,,,,,,,"Caesars Entertainment, Inc.",NasdaqGS,5.98
-EPR,58.07,57.93,0.25,1.2,20,2026-12-17,True,True,-0.6,handle,61.44,-5.49,12.1,16.6,5.5,EPR Properties,NYSE,4.43
-PPG,114.04,113.74,0.26,1.65,19,2026-12-17,True,True,0.74,,,,,,,"PPG Industries, Inc.",NYSE,25.01
-GE,331.96,332.85,-0.27,1.62,11,2026-12-17,True,True,3.67,,,,,,,GE Aerospace,NYSE,330.88
-ACGL,99.74,99.41,0.33,1.33,18,2026-12-17,True,True,0.68,,,,,,,Arch Capital Group Ltd.,NasdaqGS,32.25
-KMI,31.8,31.69,0.34,0.25,12,2026-12-17,True,True,2.85,,,,,,,"Kinder Morgan, Inc.",NYSE,68.88
-ES,69.06,68.81,0.36,0.83,16,2026-12-17,True,True,0.82,,,,,,,Eversource Energy (D/B/A),NYSE,25.8
-RDN,35.85,35.72,0.37,0.37,18,2026-12-17,True,True,-0.01,handle,37.21,-3.64,22.4,16.8,4.3,Radian Group Inc.,NYSE,4.53
-HG,34.62,34.77,-0.42,2.14,18,2026-12-17,True,True,0.14,,,,,,,"Hamilton Insurance Group, Ltd.",NYSE,3.4
-AOS,60.5,60.24,0.43,0.84,19,2026-12-17,True,True,1.32,,,,,,,A.O. Smith Corporation,NYSE,8.02
-AMD,507.27,509.47,-0.43,2.02,0,2026-12-17,True,True,11.62,,,,,,,"Advanced Micro Devices, Inc.",NasdaqGS,752.14
-SLG-PI,20.79,20.88,-0.43,0.12,7,2026-12-17,True,True,-0.36,,,,,,,SL Green Realty Corporation Pre,NYSE,0.0
-WTS,349.02,350.55,-0.44,2.37,15,2026-12-17,True,True,1.31,,,,,,,"Watts Water Technologies, Inc.",NYSE,11.5
-CINF,175.12,174.33,0.45,1.77,18,2026-12-17,True,True,1.45,,,,,,,Cincinnati Financial Corporatio,NasdaqGS,26.5
-WEX,173.4,172.62,0.45,2.15,16,2026-12-17,True,True,3.44,,,,,,,WEX Inc.,NYSE,5.51
-DFTX,36.2,36.04,0.45,3.99,2,2026-12-17,True,True,2.43,,,,,,,"Definium Therapeutics, Inc.",NasdaqGS,4.84
-CNXC,27.31,27.18,0.46,3.22,18,2026-12-17,True,True,4.72,,,,,,,Concentrix Corporation,NasdaqGS,1.59
-AMX,24.33,24.22,0.46,-0.72,18,2026-12-17,False,True,1.88,handle,25.8,-5.7,21.1,16.4,7.4,"America Movil, S.A.B. de C.V.",NYSE,71.27
-CAKE,96.74,96.27,0.49,6.49,18,2026-12-17,True,True,1.7,,,,,,,The Cheesecake Factory Incorpor,NasdaqGS,4.74
-AGNCN,25.19,25.07,0.49,0.26,11,2026-12-17,True,True,0.12,,,,,,,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
-HCXY,24.21,24.33,-0.5,0.14,8,2026-12-17,True,True,-1.46,,,,,,,"Hercules Capital, Inc. 6.25% No",NYSE,0.0
-SPNT,24.43,24.56,-0.5,1.58,17,2026-12-17,True,True,3.23,,,,,,,SiriusPoint Ltd.,NYSE,2.72
-AME,236.63,237.9,-0.53,0.04,4,2026-12-17,True,True,2.5,,,,,,,"AMETEK, Inc.",NYSE,52.94
-URI,1071.75,1066.1,0.53,1.99,10,2026-12-17,True,True,3.51,,,,,,,"United Rentals, Inc.",NYSE,64.11
-SPHR,139.08,138.35,0.53,0.25,12,2026-12-17,True,True,-4.87,,,,,,,Sphere Entertainment Co.,NYSE,5.3
-RACE,387.87,389.98,-0.54,2.0,18,2026-12-17,True,True,0.27,,,,,,,Ferrari N.V.,NYSE,67.71
-TRP,64.52,64.17,0.55,0.38,11,2026-12-17,True,True,1.57,,,,,,,TC Energy Corporation,NYSE,66.17
-HSIC,84.26,84.73,-0.55,1.77,17,2026-12-17,True,True,0.21,,,,,,,"Henry Schein, Inc.",NasdaqGS,9.29
-GO,10.9,10.84,0.56,4.25,19,2026-12-17,True,True,-0.82,,,,,,,Grocery Outlet Holding Corp.,NasdaqGS,1.09
-COMP,10.27,10.33,-0.58,3.41,14,2026-12-17,True,True,-0.1,,,,,,,"Compass, Inc.",NYSE,7.88
-BRX,29.5,29.67,-0.58,0.34,17,2026-12-17,True,True,0.68,,,,,,,Brixmor Property Group Inc.,NYSE,8.99
-EMA,50.72,50.42,0.59,0.16,20,2026-12-17,True,True,-0.45,,,,,,,Emera Incorporated,NYSE,15.71
-RTX,196.61,195.44,0.6,1.63,19,2026-12-17,True,True,0.0,,,,,,,RTX Corporation,NYSE,265.31
-FA,19.96,19.83,0.63,5.6,20,2026-12-17,True,True,-6.23,,,,,,,First Advantage Corporation,NasdaqGS,3.66
-FHI,59.26,58.89,0.63,1.2,17,2026-12-17,True,True,0.3,,,,,,,"Federated Hermes, Inc.",NYSE,4.37
-ALL-PB,25.39,25.23,0.64,0.22,19,2026-12-17,True,True,-0.39,,,,,,,Allstate Corporation (The) 5.10,NYSE,0.0
-IMVT,35.48,35.71,-0.64,2.87,10,2026-12-17,True,True,1.49,,,,,,,"Immunovant, Inc.",NasdaqGS,7.23
-TPG,44.67,44.96,-0.65,1.15,13,2026-12-17,True,True,4.49,,,,,,,TPG Inc.,NasdaqGS,16.45
-BLK,1093.15,1086.07,0.65,0.94,17,2026-12-17,True,True,0.97,,,,,,,"BlackRock, Inc.",NYSE,167.18
-WAB,283.03,281.12,0.68,1.11,16,2026-12-17,True,True,1.87,,,,,,,Westinghouse Air Brake Technolo,NYSE,46.62
-LGND,290.91,288.91,0.69,3.37,16,2026-12-17,True,True,2.45,,,,,,,Ligand Pharmaceuticals Incorpor,NasdaqGM,5.68
-AEE,106.76,107.52,-0.7,0.25,15,2026-12-17,True,True,1.85,,,,,,,Ameren Corporation,NYSE,29.03
-COLD,14.85,14.75,0.7,2.78,20,2026-12-17,True,True,-0.34,,,,,,,"Americold Realty Trust, Inc.",NYSE,4.27
-COP,127.07,126.16,0.72,1.67,17,2026-12-17,True,True,2.86,,,,,,,ConocoPhillips,NYSE,146.07
-MPLX,56.54,56.13,0.73,1.04,18,2026-12-17,True,True,1.13,,,,,,,MPLX LP,NYSE,56.64
-WK,64.25,64.74,-0.76,2.97,15,2026-12-17,True,True,4.08,,,,,,,Workiva Inc.,NYSE,3.36
-RYZ,27.18,26.98,0.76,0.89,14,2026-12-17,True,True,4.76,,,,,,,Ryerson Holding Corporation,NYSE,1.34
-SBUX,102.78,101.99,0.77,0.7,19,2026-12-17,True,True,2.16,,,,,,,Starbucks Corporation,NasdaqGS,114.71
-MDLZ,62.61,62.12,0.79,1.54,20,2026-12-17,True,True,0.03,,,,,,,"Mondelez International, Inc.",NasdaqGS,79.23
-DOC,19.93,20.09,-0.79,2.17,12,2026-12-17,True,True,0.81,,,,,,,"Healthpeak Properties, Inc.",NYSE,14.35
-LNTH,102.42,101.6,0.81,1.99,20,2026-12-17,True,True,0.21,,,,,,,"Lantheus Holdings, Inc.",NasdaqGM,6.68
-GLOB,39.13,38.81,0.82,1.26,20,2026-12-17,True,True,-0.74,,,,,,,Globant S.A.,NYSE,1.7
-CVX,196.75,198.4,-0.83,1.71,16,2026-12-17,True,True,2.04,,,,,,,Chevron Corporation,NYSE,376.22
-SO,91.71,90.94,0.84,0.34,19,2026-12-17,True,True,1.07,,,,,,,Southern Company (The),NYSE,105.65
-PENN,18.44,18.29,0.84,1.43,17,2026-12-17,True,True,3.28,handle,19.36,-4.73,31.6,17.0,7.7,"PENN Entertainment, Inc.",NasdaqGS,2.4
-SENEB,34.63,34.34,0.85,3.25,20,2026-12-17,True,True,-0.03,handle,36.99,-6.38,19.5,7.2,6.4,Seneca Foods Corp.,NasdaqGS,1.17
-TRI,99.25,98.42,0.85,2.4,20,2026-12-17,True,True,0.3,,,,,,,Thomson Reuters Corp,NasdaqGS,42.89
-AGYS,105.04,105.94,-0.85,6.21,18,2026-12-17,True,True,-2.19,,,,,,,"Agilysys, Inc.",NasdaqGS,3.03
-OC,129.24,128.14,0.86,0.26,6,2026-12-17,True,True,0.13,,,,,,,Owens Corning Inc,NYSE,9.95
-PAA,23.42,23.63,-0.87,1.58,15,2026-12-17,True,True,1.76,,,,,,,"Plains All American Pipeline, L",NasdaqGS,16.3
-TRVI,15.66,15.53,0.88,0.22,3,2026-12-17,True,True,2.25,,,,,,,"Trevi Therapeutics, Inc.",NasdaqGM,2.18
-EQH,48.94,49.38,-0.9,2.86,14,2026-12-17,True,True,3.21,,,,,,,"Equitable Holdings, Inc.",NYSE,12.65
-CRSR,11.28,11.38,-0.9,5.88,14,2026-12-17,True,True,5.52,,,,,,,"Corsair Gaming, Inc.",NasdaqGS,1.17
-INFY,11.94,11.83,0.92,0.27,19,2026-12-17,True,True,0.42,,,,,,,Infosys Limited,NYSE,48.16
-KMB,102.33,103.29,-0.93,1.59,18,2026-12-17,True,True,-0.05,,,,,,,Kimberly-Clark Corporation,NasdaqGS,62.83
-NP,29.23,29.51,-0.93,0.21,0,2026-12-17,True,True,4.02,,,,,,,Neptune Insurance Holdings Inc.,NYSE,3.87
-EVRG,81.96,82.73,-0.93,0.9,15,2026-12-17,True,True,1.64,,,,,,,"Evergy, Inc.",NasdaqGS,18.91
-DXCM,79.49,80.24,-0.94,3.21,9,2026-12-17,True,True,2.08,,,,,,,"DexCom, Inc.",NasdaqGS,29.04
-GRAL,90.98,91.85,-0.95,7.43,18,2026-12-17,True,True,-8.41,,,,,,,"GRAIL, Inc.",NasdaqGS,4.47
-SHW,336.47,333.27,0.96,1.2,20,2026-12-17,True,True,0.45,,,,,,,Sherwin-Williams Company (The),NYSE,80.92
-CNMD,43.57,43.99,-0.96,2.64,14,2026-12-17,True,True,-0.53,,,,,,,CONMED Corporation,NYSE,1.31
-BF-A,28.06,27.79,0.97,1.29,20,2026-12-17,True,True,-1.87,,,,,,,Brown Forman Inc,NYSE,13.12
-AKO-A,23.09,22.86,0.99,0.65,7,2026-12-17,True,True,6.21,,,,,,,Embotelladora Andina S.A.,NYSE,3.43
-OKE,88.57,89.46,-1.0,0.5,8,2026-12-17,True,True,3.57,,,,,,,"ONEOK, Inc.",NYSE,53.92
-SAP,196.04,198.04,-1.01,2.28,15,2026-12-17,True,True,1.49,,,,,,,SAP  SE,NYSE,222.96
-VLYPP,23.82,24.06,-1.01,0.05,4,2026-12-17,True,True,0.38,,,,,,,Valley National Bancorp - 6.25%,NasdaqGS,0.0
-ARES,125.72,127.01,-1.02,1.47,14,2026-12-17,True,True,2.7,,,,,,,Ares Management Corporation,NYSE,40.63
-PTRN,20.5,20.71,-1.03,4.27,10,2026-12-17,True,True,4.75,,,,,,,Pattern Group Inc. - Series A,NasdaqGS,3.46
-AKO-B,28.35,28.65,-1.04,0.24,0,2026-12-17,True,True,0.85,,,,,,,Embotelladora Andina S.A.,NYSE,4.43
-LNT,69.49,70.25,-1.08,0.14,15,2026-12-17,True,True,0.91,,,,,,,Alliant Energy Corporation,NasdaqGS,17.86
-RS,395.35,399.77,-1.11,1.81,14,2026-12-17,True,True,1.34,,,,,,,"Reliance, Inc.",NYSE,19.87
-ESTC,76.58,77.45,-1.12,5.72,18,2026-12-17,True,True,-3.81,,,,,,,Elastic N.V.,NYSE,8.41
-GM,83.4,82.47,1.13,0.91,13,2026-12-17,True,True,1.03,,,,,,,General Motors Company,NasdaqGS,69.64
-BALL,61.99,61.29,1.14,1.16,20,2026-12-17,True,True,-1.18,,,,,,,Ball Corporation,NYSE,16.33
-FSK,10.13,10.25,-1.15,1.29,18,2026-12-17,True,True,-0.88,,,,,,,FS KKR Capital Corp.,NYSE,2.8
-ECPG,96.7,95.6,1.15,2.65,20,2026-12-17,True,True,-0.69,,,,,,,Encore Capital Group Inc,NasdaqGS,2.03
-HON,221.12,223.71,-1.16,0.11,14,2026-12-17,True,True,2.4,,,,,,,Honeywell International Inc.,NasdaqGS,68.53
-AAPL,328.7,324.91,1.17,2.79,20,2026-12-17,True,True,0.65,,,,,,,Apple Inc.,NasdaqGS,4745.77
-AVY,172.57,170.55,1.19,1.66,20,2026-12-17,True,True,0.64,,,,,,,Avery Dennison Corporation,NYSE,12.95
-FRPT,62.35,61.62,1.19,0.46,15,2026-12-17,True,True,3.74,,,,,,,"Freshpet, Inc.",NasdaqGM,2.91
-TX,49.79,50.39,-1.2,2.2,11,2026-12-17,True,True,1.12,,,,,,,Ternium S.A. Ternium S.A.,NYSE,9.67
-VMC,277.45,274.12,1.21,-0.19,18,2026-12-17,False,True,-0.36,handle,295.05,-5.97,22.9,21.6,6.2,Vulcan Materials Company (Holdi,NYSE,35.74
-NUE,253.81,250.72,1.23,1.85,16,2026-12-17,True,True,4.17,,,,,,,Nucor Corporation,NYSE,54.81
-GSL,40.31,40.81,-1.23,0.75,6,2026-12-17,True,True,2.49,,,,,,,Global Ship Lease Inc New,NYSE,1.42
-SHEL,92.34,91.21,1.23,1.47,18,2026-12-17,True,True,3.3,,,,,,,Shell PLC,NYSE,250.68
-ELS,61.31,62.09,-1.24,0.05,13,2026-12-17,True,True,-1.12,,,,,,,"Equity Lifestyle Properties, In",NYSE,12.48
-ABG,201.95,199.4,1.28,0.04,11,2026-12-17,True,True,3.14,,,,,,,Asbury Automotive Group Inc,NYSE,3.52
-WCN,169.35,167.19,1.29,1.75,20,2026-12-17,True,True,-1.17,,,,,,,"Waste Connections, Inc.",NYSE,42.78
-CSWC,22.5,22.8,-1.31,0.49,14,2026-12-17,True,True,-0.4,,,,,,,Capital Southwest Corporation,NasdaqGS,1.5
-TK,12.97,12.8,1.32,1.09,17,2026-12-17,True,True,3.35,,,,,,,Teekay Corporation Ltd.,NYSE,1.1
-MPC,353.04,348.42,1.33,5.02,17,2026-12-17,True,True,3.69,,,,,,,Marathon Petroleum Corporation,NYSE,92.7
-DRTS,12.57,12.74,-1.33,4.07,2,2026-12-17,True,True,4.84,,,,,,,Alpha Tau Medical Ltd.,NasdaqCM,1.12
-NLY-PG,24.62,24.29,1.36,0.56,20,2026-12-17,True,True,0.78,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
-SNOW,285.29,289.21,-1.36,6.61,9,2026-12-17,True,True,1.58,,,,,,,Snowflake Inc.,NYSE,100.04
-LIN,492.35,499.2,-1.37,0.42,17,2026-12-17,True,True,0.91,,,,,,,Linde plc,NasdaqGS,223.99
-SPG-PJ,53.26,52.54,1.37,0.26,3,2026-12-17,True,True,0.83,,,,,,,"Simon Property Group, Inc. Simo",NYSE,0.0
-BST,43.56,42.95,1.43,1.21,5,2026-12-17,True,True,4.84,,,,,,,BlackRock Science and Technolog,NYSE,1.44
-REXR,35.58,36.1,-1.43,0.36,11,2026-12-17,True,True,1.93,,,,,,,"Rexford Industrial Realty, Inc.",NYSE,7.6
-APH,77.46,78.59,-1.44,1.01,5,2026-12-17,True,True,5.23,,,,,,,Amphenol Corporation,NYSE,181.76
-W,94.59,95.97,-1.44,3.71,13,2026-12-17,True,True,1.43,,,,,,,Wayfair Inc.,NYSE,12.76
-QTWO,57.9,58.75,-1.44,3.32,15,2026-12-17,True,True,1.51,,,,,,,"Q2 Holdings, Inc.",NYSE,3.52
-BRKR,58.84,57.99,1.47,4.46,14,2026-12-17,True,True,1.75,,,,,,,Bruker Corporation,NasdaqGS,8.83
-PECO,39.03,39.61,-1.49,0.41,16,2026-12-17,True,True,0.01,,,,,,,"Phillips Edison & Company, Inc.",NasdaqGS,5.52
-RUSHB,51.81,52.6,-1.5,2.51,18,2026-12-17,True,True,-0.75,,,,,,,"Rush Enterprises, Inc.",NasdaqGS,6.06
-PAYX,107.8,109.44,-1.5,3.01,17,2026-12-17,True,True,0.63,,,,,,,"Paychex, Inc.",NasdaqGS,38.14
-MAC,23.31,23.67,-1.52,1.32,13,2026-12-17,True,True,3.28,,,,,,,Macerich Company (The),NYSE,6.66
-NVS,149.69,152.01,-1.53,0.49,11,2026-12-17,True,True,0.88,,,,,,,Novartis AG,NYSE,280.23
-SBLK,27.21,26.8,1.53,1.74,12,2026-12-17,True,True,2.1,,,,,,,Star Bulk Carriers Corp.,NasdaqGS,3.09
-JNJ,253.03,256.96,-1.53,2.22,17,2026-12-17,True,True,-0.19,,,,,,,Johnson & Johnson,NYSE,610.25
-OR,34.44,33.92,1.54,-1.63,15,2026-12-17,False,True,1.06,handle,37.66,-8.55,29.4,29.4,9.5,OR Royalties Inc.,NYSE,6.35
-THG,224.23,220.8,1.55,3.49,20,2026-12-17,True,True,0.85,,,,,,,Hanover Insurance Group Inc,NYSE,7.64
-MSGE,79.36,78.14,1.56,3.21,20,2026-12-17,True,True,-4.48,,,,,,,Madison Square Garden Entertain,NYSE,3.94
-HRMY,37.09,36.51,1.58,1.4,2,2026-12-17,True,True,4.8,,,,,,,"Harmony Biosciences Holdings, I",NasdaqGM,2.08
-KHC,23.51,23.89,-1.61,1.86,17,2026-12-17,True,True,0.86,,,,,,,The Kraft Heinz Company,NYSE,27.6
-BXP,62.84,63.89,-1.65,1.13,3,2026-12-17,True,True,2.7,,,,,,,"BXP, Inc.",NYSE,11.05
-RGA,245.64,241.66,1.65,3.16,18,2026-12-17,True,True,1.85,,,,,,,"Reinsurance Group of America, I",NYSE,15.69
-DCI,86.24,87.69,-1.65,0.02,7,2026-12-17,True,True,0.82,,,,,,,"Donaldson Company, Inc.",NYSE,9.9
-D,64.58,65.67,-1.66,1.19,15,2026-12-17,True,True,1.85,,,,,,,"Dominion Energy, Inc.",NYSE,55.77
-CUZ,29.3,28.82,1.67,2.1,20,2026-12-17,True,True,1.31,,,,,,,Cousins Properties Incorporated,NYSE,4.76
-MS-PE,25.24,24.82,1.67,0.26,17,2026-12-17,True,True,0.24,,,,,,,Morgan Stanley DEPOSITARY SHARE,NYSE,0.0
-PH,929.26,945.18,-1.68,0.15,7,2026-12-17,True,True,1.86,,,,,,,Parker-Hannifin Corporation,NYSE,115.04
-PSO,16.66,16.38,1.69,1.79,19,2026-12-17,True,True,-0.39,,,,,,,"Pearson, Plc",NYSE,10.05
-SENEA,34.94,34.36,1.7,3.1,20,2026-12-17,True,True,0.09,,,,,,,Seneca Foods Corp.,NasdaqGS,1.18
-TDC,31.16,31.7,-1.73,2.55,17,2026-12-17,True,True,-2.37,,,,,,,Teradata Corporation,NYSE,2.92
-GRMN,273.27,268.61,1.73,1.72,20,2026-12-17,True,True,0.02,,,,,,,Garmin Ltd.,NYSE,52.65
-FBIN,45.1,44.33,1.74,2.8,20,2026-12-17,True,True,-0.4,,,,,,,"Fortune Brands Innovations, Inc",NYSE,5.36
-HRI,142.52,145.13,-1.8,1.78,10,2026-12-17,True,True,4.14,,,,,,,Herc Holdings Inc.,NYSE,4.58
-RVMD,181.65,184.99,-1.81,2.5,6,2026-12-17,True,True,3.5,,,,,,,"Revolution Medicines, Inc.",NasdaqGS,37.96
-PNW,98.79,100.61,-1.81,0.3,14,2026-12-17,True,True,0.08,,,,,,,Pinnacle West Capital Corporati,NYSE,11.96
-SLS,11.46,11.67,-1.82,12.53,17,2026-12-17,True,True,6.9,,,,,,,"SELLAS Life Sciences Group, Inc",NasdaqCM,2.33
-HD,330.19,324.25,1.83,1.14,20,2026-12-17,True,True,0.5,,,,,,,"Home Depot, Inc. (The)",NYSE,327.83
-WKC,35.48,34.84,1.83,4.07,19,2026-12-17,True,True,1.98,,,,,,,World Kinect Corporation,NYSE,1.78
-VTR,89.64,88.03,1.83,0.47,12,2026-12-17,True,True,1.51,,,,,,,"Ventas, Inc.",NYSE,46.7
-SYNA,117.92,115.78,1.85,1.8,16,2026-12-17,True,True,0.79,handle,118.14,-0.19,31.1,18.0,2.4,Synaptics Incorporated,NasdaqGS,4.65
-HWKN,143.48,140.87,1.85,-1.13,20,2026-12-17,False,True,0.62,handle,159.85,-10.24,28.8,22.6,10.8,"Hawkins, Inc.",NasdaqGS,2.96
-ZBRA,323.12,317.24,1.85,3.88,14,2026-12-17,True,True,4.01,,,,,,,Zebra Technologies Corporation,NasdaqGS,14.63
-JCAP,19.0,19.36,-1.86,0.26,12,2026-12-17,True,True,1.33,,,,,,,"Jefferson Capital, Inc.",NasdaqGS,1.06
+DAC,143.17,143.16,0.01,2.27,16,2026-12-17,True,,,,,,,,,Danaos Corporation,NYSE,2.61
+AKAM,112.42,112.39,0.02,-1.66,1,2026-12-17,False,,,handle,113.8,-1.21,34.3,10.8,5.1,"Akamai Technologies, Inc.",NasdaqGS,16.21
+RYAAY,57.26,57.27,-0.03,0.07,5,2026-12-17,True,,,,,,,,,Ryanair Holdings plc,NasdaqGS,29.66
+ARES,125.67,125.62,0.04,1.48,15,2026-12-17,True,,,,,,,,,Ares Management Corporation,NYSE,41.72
+CTS,60.37,60.4,-0.05,0.35,4,2026-12-17,True,,,,,,,,,CTS Corporation,NYSE,1.72
+CPK,129.91,129.99,-0.06,1.13,18,2026-12-17,True,,,,,,,,,Chesapeake Utilities Corporatio,NYSE,3.18
+HCI,180.83,180.63,0.11,2.42,18,2026-12-17,True,,,,,,,,,"HCI Group, Inc.",NYSE,2.25
+GLBE,37.7,37.66,0.11,1.99,8,2026-12-17,True,,,,,,,,,Global-E Online Ltd.,NasdaqGS,6.33
+GD,359.28,358.84,0.12,1.22,16,2026-12-17,True,,,,,,,,,General Dynamics Corporation,NYSE,97.09
+ALGT,88.03,87.93,0.12,1.91,17,2026-12-17,True,,,,,,,,,Allegiant Travel Company,NasdaqGS,2.4
+RL,375.99,376.48,-0.13,1.09,18,2026-12-17,True,,,handle,408.98,-8.07,19.4,22.4,8.1,Ralph Lauren Corporation,NYSE,22.22
+GFF,95.85,95.72,0.14,1.96,18,2026-12-17,True,,,,,,,,,Griffon Corporation,NYSE,4.31
+STEW,17.94,17.91,0.14,0.74,16,2026-12-17,True,,,,,,,,,"SRH Total Return Fund, Inc.",NYSE,1.73
+BF-B,27.14,27.18,-0.14,1.22,19,2026-12-17,True,,,,,,,,,Brown Forman Inc,NYSE,12.45
+XEL,77.56,77.45,0.15,0.12,16,2026-12-17,True,,,,,,,,,Xcel Energy Inc.,NasdaqGS,49.78
+BZ,14.72,14.74,-0.15,0.8,8,2026-12-17,True,,,,,,,,,KANZHUN LIMITED - American Depo,NasdaqGS,6.28
+JAZZ,238.27,238.66,-0.16,1.93,16,2026-12-17,True,,,handle,258.61,-7.87,21.2,14.0,8.7,Jazz Pharmaceuticals plc,NasdaqGS,15.29
+IEX,227.03,226.64,0.17,1.2,14,2026-12-17,True,,,,,,,,,IDEX Corporation,NYSE,16.68
+FMX,122.13,122.35,-0.18,1.16,14,2026-12-17,True,,,,,,,,,Fomento Economico Mexicano S.A.,NYSE,41.61
+SLG,50.07,49.98,0.19,1.61,3,2026-12-17,True,,,,,,,,,SL Green Realty Corp,NYSE,3.85
+EPR,58.04,57.93,0.2,1.2,20,2026-12-17,True,,,handle,61.44,-5.53,12.1,16.6,5.5,EPR Properties,NYSE,4.4
+ITW,271.24,271.77,-0.2,1.08,16,2026-12-17,True,,,,,,,,,Illinois Tool Works Inc.,NYSE,77.09
+SCL,60.34,60.46,-0.2,3.29,19,2026-12-17,True,,,,,,,,,Stepan Company,NYSE,1.37
+PPG,113.99,113.74,0.22,1.65,19,2026-12-17,True,,,,,,,,,"PPG Industries, Inc.",NYSE,25.18
+CZR,29.53,29.46,0.25,0.82,11,2026-12-17,True,,,,,,,,,"Caesars Entertainment, Inc.",NasdaqGS,6.02
+RDN,35.82,35.72,0.28,0.36,18,2026-12-17,True,,,handle,37.21,-3.74,22.4,16.8,4.3,Radian Group Inc.,NYSE,4.53
+CNH,11.46,11.49,-0.29,1.49,12,2026-12-17,True,,,,,,,,,CNH Industrial N.V.,NYSE,18.4
+ACGL,99.71,99.41,0.3,1.33,18,2026-12-17,True,,,,,,,,,Arch Capital Group Ltd.,NasdaqGS,32.46
+GE,331.85,332.85,-0.3,1.62,11,2026-12-17,True,,,,,,,,,GE Aerospace,NYSE,342.92
+KMI,31.79,31.69,0.31,0.25,12,2026-12-17,True,,,,,,,,,"Kinder Morgan, Inc.",NYSE,70.82
+NEOG,10.93,10.9,0.32,1.83,9,2026-12-17,True,,,,,,,,,Neogen Corporation,NasdaqGS,2.39
+ES,69.04,68.81,0.33,0.83,16,2026-12-17,True,,,,,,,,,Eversource Energy (D/B/A),NYSE,26.01
+HG,34.64,34.77,-0.37,2.14,18,2026-12-17,True,,,,,,,,,"Hamilton Insurance Group, Ltd.",NYSE,3.41
+AMX,24.32,24.22,0.42,-0.72,18,2026-12-17,False,,,handle,25.8,-5.74,21.1,16.4,7.4,"America Movil, S.A.B. de C.V.",NYSE,72.58
+SLG-PI,20.79,20.88,-0.43,0.12,7,2026-12-17,True,,,,,,,,,SL Green Realty Corporation Pre,NYSE,0.0
+CAKE,96.7,96.27,0.45,6.49,18,2026-12-17,True,,,,,,,,,The Cheesecake Factory Incorpor,NasdaqGS,4.82
+CINF,175.12,174.33,0.45,1.77,18,2026-12-17,True,,,,,,,,,Cincinnati Financial Corporatio,NasdaqGS,26.88
+DFTX,36.2,36.04,0.45,3.99,2,2026-12-17,True,,,,,,,,,"Definium Therapeutics, Inc.",NasdaqGS,4.96
+AOS,60.52,60.24,0.46,0.84,19,2026-12-17,True,,,,,,,,,A.O. Smith Corporation,NYSE,8.13
+CNXC,27.31,27.18,0.46,3.22,18,2026-12-17,True,,,,,,,,,Concentrix Corporation,NasdaqGS,1.67
+SPNT,24.44,24.56,-0.48,1.58,17,2026-12-17,True,,,,,,,,,SiriusPoint Ltd.,NYSE,2.81
+WTS,348.88,350.55,-0.48,2.37,15,2026-12-17,True,,,,,,,,,"Watts Water Technologies, Inc.",NYSE,11.64
+WEX,173.47,172.62,0.49,2.15,16,2026-12-17,True,,,,,,,,,WEX Inc.,NYSE,5.7
+SPHR,139.03,138.35,0.49,0.25,12,2026-12-17,True,,,,,,,,,Sphere Entertainment Co.,NYSE,5.04
+AGNCN,25.19,25.07,0.49,0.26,11,2026-12-17,True,,,,,,,,,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
+HCXY,24.21,24.33,-0.5,0.14,8,2026-12-17,True,,,,,,,,,"Hercules Capital, Inc. 6.25% No",NYSE,0.0
+AME,236.65,237.9,-0.52,0.04,4,2026-12-17,True,,,,,,,,,"AMETEK, Inc.",NYSE,54.27
+TRP,64.51,64.17,0.53,0.38,11,2026-12-17,True,,,,,,,,,TC Energy Corporation,NYSE,67.2
+KARO,58.74,59.07,-0.55,2.76,17,2026-12-17,True,,,,,,,,,Karooooo Ltd.,NasdaqCM,1.81
+URI,1071.95,1066.11,0.55,1.99,10,2026-12-17,True,,,,,,,,,"United Rentals, Inc.",NYSE,66.37
+GO,10.9,10.84,0.56,4.25,19,2026-12-17,True,,,,,,,,,Grocery Outlet Holding Corp.,NasdaqGS,1.08
+HSIC,84.25,84.73,-0.56,1.77,17,2026-12-17,True,,,,,,,,,"Henry Schein, Inc.",NasdaqGS,9.31
+EMA,50.71,50.42,0.57,0.16,20,2026-12-17,True,,,,,,,,,Emera Incorporated,NYSE,15.63
+FHI,59.23,58.89,0.58,1.2,17,2026-12-17,True,,,,,,,,,"Federated Hermes, Inc.",NYSE,4.38
+BRX,29.5,29.67,-0.58,0.34,17,2026-12-17,True,,,,,,,,,Brixmor Property Group Inc.,NYSE,9.05
+COMP,10.27,10.33,-0.58,3.41,14,2026-12-17,True,,,,,,,,,"Compass, Inc.",NYSE,7.88
+RTX,196.59,195.44,0.59,1.63,19,2026-12-17,True,,,,,,,,,RTX Corporation,NYSE,265.29
+RACE,387.62,389.98,-0.61,2.0,18,2026-12-17,True,,,,,,,,,Ferrari N.V.,NYSE,67.85
+COLD,14.84,14.75,0.63,2.78,20,2026-12-17,True,,,,,,,,,"Americold Realty Trust, Inc.",NYSE,4.26
+BLK,1093.04,1086.07,0.64,0.94,17,2026-12-17,True,,,,,,,,,"BlackRock, Inc.",NYSE,168.79
+WAB,282.92,281.12,0.64,1.11,16,2026-12-17,True,,,,,,,,,Westinghouse Air Brake Technolo,NYSE,47.47
+FA,19.97,19.83,0.69,5.6,20,2026-12-17,True,,,,,,,,,First Advantage Corporation,NasdaqGS,3.43
+AGYS,105.2,105.94,-0.7,6.22,18,2026-12-17,True,,,,,,,,,"Agilysys, Inc.",NasdaqGS,2.97
+AEE,106.76,107.52,-0.7,0.25,15,2026-12-17,True,,,,,,,,,Ameren Corporation,NYSE,29.57
+MPLX,56.53,56.13,0.71,1.04,18,2026-12-17,True,,,,,,,,,MPLX LP,NYSE,57.27
+TPG,44.64,44.96,-0.71,1.15,13,2026-12-17,True,,,,,,,,,TPG Inc.,NasdaqGS,17.18
+IMVT,35.45,35.71,-0.72,2.87,10,2026-12-17,True,,,,,,,,,"Immunovant, Inc.",NasdaqGS,7.34
+ALL-PB,25.41,25.23,0.72,0.22,19,2026-12-17,True,,,,,,,,,Allstate Corporation (The) 5.10,NYSE,0.0
+COP,127.07,126.16,0.72,1.67,17,2026-12-17,True,,,,,,,,,ConocoPhillips,NYSE,150.24
+RYZ,27.18,26.98,0.75,0.89,14,2026-12-17,True,,,,,,,,,Ryerson Holding Corporation,NYSE,1.41
+LGND,291.08,288.91,0.75,3.37,16,2026-12-17,True,,,,,,,,,Ligand Pharmaceuticals Incorpor,NasdaqGM,5.82
+WK,64.24,64.74,-0.77,2.97,15,2026-12-17,True,,,,,,,,,Workiva Inc.,NYSE,3.5
+SBUX,102.78,101.99,0.77,0.7,19,2026-12-17,True,,,,,,,,,Starbucks Corporation,NasdaqGS,117.18
+MDLZ,62.62,62.12,0.8,1.54,20,2026-12-17,True,,,,,,,,,"Mondelez International, Inc.",NasdaqGS,79.27
+CRSR,11.29,11.38,-0.81,5.88,14,2026-12-17,True,,,,,,,,,"Corsair Gaming, Inc.",NasdaqGS,1.23
+LNTH,102.42,101.6,0.81,1.99,20,2026-12-17,True,,,,,,,,,"Lantheus Holdings, Inc.",NasdaqGM,6.7
+PENN,18.44,18.29,0.82,1.43,17,2026-12-17,True,,,handle,19.36,-4.75,31.6,17.0,7.7,"PENN Entertainment, Inc.",NasdaqGS,2.48
+SO,91.7,90.94,0.83,0.34,19,2026-12-17,True,,,,,,,,,Southern Company (The),NYSE,106.76
+INFY,11.93,11.83,0.83,0.27,19,2026-12-17,True,,,,,,,,,Infosys Limited,NYSE,48.32
+GLOB,39.14,38.81,0.84,1.26,20,2026-12-17,True,,,,,,,,,Globant S.A.,NYSE,1.69
+TRI,99.24,98.42,0.84,2.4,20,2026-12-17,True,,,,,,,,,Thomson Reuters Corp,NasdaqGS,43.02
+CVX,196.74,198.4,-0.84,1.71,16,2026-12-17,True,,,,,,,,,Chevron Corporation,NYSE,383.89
+DOC,19.92,20.09,-0.84,2.17,12,2026-12-17,True,,,,,,,,,"Healthpeak Properties, Inc.",NYSE,14.46
+OC,129.26,128.14,0.87,0.26,6,2026-12-17,True,,,,,,,,,Owens Corning Inc,NYSE,9.97
+PAA,23.42,23.63,-0.89,1.58,15,2026-12-17,True,,,,,,,,,"Plains All American Pipeline, L",NasdaqGS,16.58
+NP,29.24,29.51,-0.9,0.21,0,2026-12-17,True,,,,,,,,,Neptune Insurance Holdings Inc.,NYSE,4.02
+TRVI,15.67,15.53,0.91,0.22,3,2026-12-17,True,,,,,,,,,"Trevi Therapeutics, Inc.",NasdaqGM,2.23
+EQH,48.93,49.38,-0.92,2.86,14,2026-12-17,True,,,,,,,,,"Equitable Holdings, Inc.",NYSE,13.05
+EVRG,81.97,82.73,-0.92,0.9,15,2026-12-17,True,,,,,,,,,"Evergy, Inc.",NasdaqGS,19.22
+DXCM,79.5,80.24,-0.93,3.21,9,2026-12-17,True,,,,,,,,,"DexCom, Inc.",NasdaqGS,29.65
+PTRN,20.52,20.71,-0.93,4.27,10,2026-12-17,True,,,,,,,,,Pattern Group Inc. - Series A,NasdaqGS,3.63
+CNMD,43.58,43.99,-0.94,2.64,14,2026-12-17,True,,,,,,,,,CONMED Corporation,NYSE,1.3
+KMB,102.29,103.29,-0.97,1.59,18,2026-12-17,True,,,,,,,,,Kimberly-Clark Corporation,NasdaqGS,62.77
+SHW,336.5,333.27,0.97,1.2,20,2026-12-17,True,,,,,,,,,Sherwin-Williams Company (The),NYSE,81.29
+BF-A,28.06,27.79,0.98,1.29,20,2026-12-17,True,,,,,,,,,Brown Forman Inc,NYSE,12.88
+AKO-A,23.09,22.86,0.99,0.65,7,2026-12-17,True,,,,,,,,,Embotelladora Andina S.A.,NYSE,3.64
+NLY-PG,24.53,24.29,0.99,0.56,20,2026-12-17,True,,,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
+VLYPP,23.82,24.06,-1.01,0.05,4,2026-12-17,True,,,,,,,,,Valley National Bancorp - 6.25%,NasdaqGS,0.0
+SAP,196.03,198.04,-1.02,2.28,15,2026-12-17,True,,,,,,,,,SAP  SE,NYSE,226.26
+OKE,88.55,89.46,-1.02,0.5,8,2026-12-17,True,,,,,,,,,"ONEOK, Inc.",NYSE,55.83
+AKO-B,28.35,28.65,-1.04,0.24,0,2026-12-17,True,,,,,,,,,Embotelladora Andina S.A.,NYSE,4.47
+GRAL,90.87,91.85,-1.07,7.43,18,2026-12-17,True,,,,,,,,,"GRAIL, Inc.",NasdaqGS,4.09
+ECPG,96.62,95.6,1.07,2.65,20,2026-12-17,True,,,,,,,,,Encore Capital Group Inc,NasdaqGS,2.02
+ESTC,76.61,77.45,-1.08,5.72,18,2026-12-17,True,,,,,,,,,Elastic N.V.,NYSE,8.1
+LNT,69.49,70.25,-1.08,0.14,15,2026-12-17,True,,,,,,,,,Alliant Energy Corporation,NasdaqGS,18.02
+DRTS,12.6,12.74,-1.1,4.07,2,2026-12-17,True,,,,,,,,,Alpha Tau Medical Ltd.,NasdaqCM,1.17
+GM,83.37,82.47,1.1,0.9,13,2026-12-17,True,,,,,,,,,General Motors Company,NasdaqGS,70.33
+TX,49.83,50.39,-1.12,2.2,11,2026-12-17,True,,,,,,,,,Ternium S.A. Ternium S.A.,NYSE,9.78
+BALL,61.98,61.29,1.13,1.16,20,2026-12-17,True,,,,,,,,,Ball Corporation,NYSE,16.13
+RS,395.2,399.77,-1.14,1.81,14,2026-12-17,True,,,,,,,,,"Reliance, Inc.",NYSE,20.13
+FSK,10.13,10.25,-1.16,1.29,18,2026-12-17,True,,,,,,,,,FS KKR Capital Corp.,NYSE,2.77
+AHL-PD,20.9,20.66,1.16,0.45,20,2026-12-17,True,,,,,,,,,Aspen Insurance Holdings Limite,NYSE,0.0
+HON,221.11,223.71,-1.16,0.11,14,2026-12-17,True,,,,,,,,,Honeywell International Inc.,NasdaqGS,70.17
+AVY,172.52,170.55,1.16,1.66,20,2026-12-17,True,,,,,,,,,Avery Dennison Corporation,NYSE,13.03
+VMC,277.35,274.12,1.18,-0.19,18,2026-12-17,False,,,handle,295.05,-6.0,22.9,21.6,6.2,Vulcan Materials Company (Holdi,NYSE,35.6
+NUE,253.73,250.72,1.2,1.85,16,2026-12-17,True,,,,,,,,,Nucor Corporation,NYSE,57.08
+FRPT,62.36,61.62,1.21,0.46,15,2026-12-17,True,,,,,,,,,"Freshpet, Inc.",NasdaqGM,3.01
+TK,12.96,12.8,1.24,1.09,17,2026-12-17,True,,,,,,,,,Teekay Corporation Ltd.,NYSE,1.14
+ABG,201.88,199.4,1.24,0.04,11,2026-12-17,True,,,,,,,,,Asbury Automotive Group Inc,NYSE,3.62
+ELS,61.31,62.09,-1.25,0.05,13,2026-12-17,True,,,,,,,,,"Equity Lifestyle Properties, In",NYSE,12.34
+GSL,40.29,40.81,-1.28,0.75,6,2026-12-17,True,,,,,,,,,Global Ship Lease Inc New,NYSE,1.45
+SLS,11.55,11.7,-1.3,12.12,16,2026-12-18,True,True,0.79,,,,,,,"SELLAS Life Sciences Group, Inc",NasdaqCM,2.49
+MPC,353.0,348.42,1.31,5.02,17,2026-12-17,True,,,,,,,,,Marathon Petroleum Corporation,NYSE,96.12
+WCN,169.4,167.19,1.32,1.75,20,2026-12-17,True,,,,,,,,,"Waste Connections, Inc.",NYSE,42.29
+SPG-PJ,53.26,52.54,1.37,0.26,3,2026-12-17,True,,,,,,,,,"Simon Property Group, Inc. Simo",NYSE,0.0
+LIN,492.24,499.2,-1.39,0.42,17,2026-12-17,True,,,,,,,,,Linde plc,NasdaqGS,225.98
+CSWC,22.48,22.8,-1.4,0.49,14,2026-12-17,True,,,,,,,,,Capital Southwest Corporation,NasdaqGS,1.49
+SNOW,285.05,289.21,-1.44,6.61,9,2026-12-17,True,,,,,,,,,Snowflake Inc.,NYSE,101.53
+REXR,35.58,36.1,-1.44,0.36,11,2026-12-17,True,,,,,,,,,"Rexford Industrial Realty, Inc.",NYSE,7.75
+PAYX,107.84,109.44,-1.46,3.01,17,2026-12-17,True,,,,,,,,,"Paychex, Inc.",NasdaqGS,38.39
+BRKR,58.84,57.99,1.47,4.46,14,2026-12-17,True,,,,,,,,,Bruker Corporation,NasdaqGS,8.99
+BST,43.58,42.95,1.47,1.21,5,2026-12-17,True,,,,,,,,,BlackRock Science and Technolog,NYSE,1.51
+MS-PE,25.19,24.82,1.47,0.26,17,2026-12-17,True,,,,,,,,,Morgan Stanley DEPOSITARY SHARE,NYSE,0.0
+QTWO,57.88,58.75,-1.48,3.32,15,2026-12-17,True,,,,,,,,,"Q2 Holdings, Inc.",NYSE,3.58
+THG,224.09,220.8,1.49,3.49,20,2026-12-17,True,,,,,,,,,Hanover Insurance Group Inc,NYSE,7.7
+AAPL,330.03,325.11,1.51,2.68,20,2026-12-18,True,True,0.4,,,,,,,Apple Inc.,NasdaqGS,4777.16
+APH,77.4,78.59,-1.51,1.01,5,2026-12-17,True,,,,,,,,,Amphenol Corporation,NYSE,191.12
+NVS,149.7,152.01,-1.52,0.49,11,2026-12-17,True,,,,,,,,,Novartis AG,NYSE,282.73
+PECO,39.01,39.61,-1.52,0.41,16,2026-12-17,True,,,,,,,,,"Phillips Edison & Company, Inc.",NasdaqGS,5.52
+W,94.51,95.97,-1.52,3.71,13,2026-12-17,True,,,,,,,,,Wayfair Inc.,NYSE,12.93
+CRBG,31.39,31.88,-1.53,2.89,14,2026-12-17,True,,,,,,,,,Corebridge Financial Inc.,NYSE,13.76
+SBLK,27.21,26.8,1.53,1.74,12,2026-12-17,True,,,,,,,,,Star Bulk Carriers Corp.,NasdaqGS,3.16
+HRMY,37.08,36.51,1.55,1.4,2,2026-12-17,True,,,,,,,,,"Harmony Biosciences Holdings, I",NasdaqGM,2.18
+MSGE,79.36,78.14,1.56,3.21,20,2026-12-17,True,,,,,,,,,Madison Square Garden Entertain,NYSE,3.76
+MAC,23.3,23.67,-1.56,1.32,13,2026-12-17,True,,,,,,,,,Macerich Company (The),NYSE,6.87
+JNJ,252.92,256.96,-1.57,2.22,17,2026-12-17,True,,,,,,,,,Johnson & Johnson,NYSE,608.86
+RGA,245.47,241.66,1.58,3.16,18,2026-12-17,True,,,,,,,,,"Reinsurance Group of America, I",NYSE,15.97
+SENEA,34.91,34.36,1.61,3.1,20,2026-12-17,True,,,,,,,,,Seneca Foods Corp.,NasdaqGS,1.18
+CUZ,29.29,28.82,1.64,2.1,20,2026-12-17,True,,,,,,,,,Cousins Properties Incorporated,NYSE,4.82
+MEOH,57.72,58.69,-1.65,0.07,15,2026-12-17,True,,,,,,,,,Methanex Corporation,NasdaqGS,4.47
+KHC,23.5,23.89,-1.65,1.86,17,2026-12-17,True,,,,,,,,,The Kraft Heinz Company,NYSE,27.82
+OR,34.48,33.92,1.66,-1.63,15,2026-12-17,False,,,handle,37.66,-8.44,29.4,29.4,9.5,OR Royalties Inc.,NYSE,6.43
+D,64.58,65.67,-1.66,1.19,15,2026-12-17,True,,,,,,,,,"Dominion Energy, Inc.",NYSE,56.8
+BXP,62.83,63.89,-1.67,1.13,3,2026-12-17,True,,,,,,,,,"BXP, Inc.",NYSE,11.35
+GNK,23.62,24.02,-1.68,0.43,4,2026-12-17,True,,,,,,,,,Genco Shipping & Trading Limite,NYSE,1.03
+GRMN,273.16,268.61,1.69,1.72,20,2026-12-17,True,,,,,,,,,Garmin Ltd.,NYSE,52.64
+RUSHB,51.7,52.6,-1.7,2.51,18,2026-12-17,True,,,,,,,,,"Rush Enterprises, Inc.",NasdaqGS,6.01
+HRI,142.67,145.13,-1.7,1.78,10,2026-12-17,True,,,,,,,,,Herc Holdings Inc.,NYSE,4.77
+DCI,86.19,87.69,-1.71,0.02,7,2026-12-17,True,,,,,,,,,"Donaldson Company, Inc.",NYSE,9.98
+FBIN,45.09,44.33,1.72,2.8,20,2026-12-17,True,,,,,,,,,"Fortune Brands Innovations, Inc",NYSE,5.34
+PSO,16.66,16.38,1.72,1.79,19,2026-12-17,True,,,,,,,,,"Pearson, Plc",NYSE,10.01
+PH,928.69,945.17,-1.74,0.15,7,2026-12-17,True,,,,,,,,,Parker-Hannifin Corporation,NYSE,117.1
+TDC,31.15,31.7,-1.75,2.55,17,2026-12-17,True,,,,,,,,,Teradata Corporation,NYSE,2.85
+SHEL,92.89,91.28,1.76,1.48,18,2026-12-18,True,True,0.58,,,,,,,Shell PLC,NYSE,258.89
+HWKN,143.38,140.87,1.78,-1.13,20,2026-12-17,False,,,handle,159.85,-10.3,28.8,22.6,10.8,"Hawkins, Inc.",NasdaqGS,2.98
+JCAP,19.01,19.36,-1.81,0.26,12,2026-12-17,True,,,,,,,,,"Jefferson Capital, Inc.",NasdaqGS,1.07
+HD,330.11,324.25,1.81,1.14,20,2026-12-17,True,,,,,,,,,"Home Depot, Inc. (The)",NYSE,329.4
+WKC,35.48,34.84,1.83,4.07,19,2026-12-17,True,,,,,,,,,World Kinect Corporation,NYSE,1.81
+VTR,89.64,88.03,1.83,0.47,12,2026-12-17,True,,,,,,,,,"Ventas, Inc.",NYSE,47.4
+PNW,98.76,100.61,-1.84,0.3,14,2026-12-17,True,,,,,,,,,Pinnacle West Capital Corporati,NYSE,11.97
+SYNA,117.92,115.78,1.85,1.8,16,2026-12-17,True,,,handle,118.14,-0.19,31.1,18.0,2.4,Synaptics Incorporated,NasdaqGS,4.68
+ZBRA,323.18,317.25,1.87,3.88,14,2026-12-17,True,,,,,,,,,Zebra Technologies Corporation,NasdaqGS,15.22
 KEY-PI,25.0,24.54,1.87,0.54,20,2026-12-14,True,,,,,,,,,KeyCorp Depositary Shares Each ,NYSE,0.0
-TTEK,34.37,33.73,1.91,2.57,20,2026-12-17,True,True,-0.32,,,,,,,"Tetra Tech, Inc.",NasdaqGS,8.73
-BJ,94.14,95.97,-1.91,1.04,18,2026-12-17,True,True,-1.91,,,,,,,"BJ's Wholesale Club Holdings, I",NYSE,12.12
-TTC,95.4,97.28,-1.93,1.4,18,2026-12-17,True,True,-0.43,,,,,,,Toro Company (The),NYSE,9.07
-KSPI,86.61,88.31,-1.93,0.79,4,2026-12-17,True,True,1.25,,,,,,,Joint Stock Company Kaspi.kz - ,NasdaqGS,16.25
-WRB,71.68,70.31,1.94,2.03,20,2026-12-17,True,True,0.04,,,,,,,W.R. Berkley Corporation,NYSE,26.62
-TEN,44.36,43.51,1.95,1.61,16,2026-12-17,True,True,4.25,,,,,,,Tsakos Energy Navigation Ltd,NYSE,1.28
-NBIX,162.01,158.89,1.97,2.22,19,2026-12-17,True,True,1.22,,,,,,,"Neurocrine Biosciences, Inc.",NasdaqGS,16.2
-VGNT,43.03,43.91,-1.98,1.87,10,2026-12-17,True,True,2.39,,,,,,,Versigent PLC,NYSE,2.98
-UNP,278.76,284.42,-1.99,1.5,17,2026-12-17,True,True,1.09,,,,,,,Union Pacific Corporation,NYSE,163.86
-MCO,466.02,475.53,-2.0,0.83,14,2026-12-17,True,True,0.43,,,,,,,Moody's Corporation,NYSE,80.01
-SXT,126.31,123.8,2.03,1.29,13,2026-12-17,True,True,-0.53,,,,,,,Sensient Technologies Corporati,NYSE,5.4
-GLOP-PA,25.07,24.57,2.03,0.4,20,2026-12-17,True,True,-0.75,,,,,,,GasLog Partners LP 8.625% Serie,NYSE,0.0
-INCY,118.42,116.05,2.04,2.5,20,2026-12-17,True,True,1.84,,,,,,,Incyte Corporation,NasdaqGS,23.7
-VOYA-PB,23.42,22.95,2.06,0.09,14,2026-12-17,True,True,0.82,,,,,,,"Voya Financial, Inc. Depositary",NYSE,0.0
-HZN,76.05,74.52,2.06,1.16,20,2026-12-17,True,True,0.24,,,,,,,BRIGHT HORIZON ENERGY CORPORATI,NYSE,10.37
-HII,297.17,291.13,2.07,-2.06,16,2026-12-17,False,True,1.39,handle,315.12,-5.7,21.9,16.4,7.0,"Huntington Ingalls Industries, ",NYSE,11.55
-CB,352.97,345.71,2.1,1.82,20,2026-12-17,True,True,1.29,,,,,,,Chubb Limited,NYSE,133.15
-CURB,29.81,29.19,2.1,0.75,9,2026-12-17,True,True,1.45,,,,,,,Curbline Properties Corp.,NYSE,3.57
-KDP,32.78,32.11,2.1,2.67,20,2026-12-17,True,True,1.39,,,,,,,Keurig Dr Pepper Inc.,NasdaqGS,46.15
-HST,24.01,23.52,2.11,2.71,20,2026-12-17,True,True,1.46,,,,,,,"Host Hotels & Resorts, Inc.",NasdaqGS,16.44
-UDR,37.22,36.44,2.12,0.41,11,2026-12-17,True,True,0.42,handle,37.22,-0.02,15.6,18.0,2.7,"UDR, Inc.",NYSE,13.45
-GLOP-PC,25.15,24.62,2.15,0.68,20,2026-12-17,True,True,0.36,,,,,,,GasLog Partners LP 8.500% Serie,NYSE,0.0
-DUK,125.29,122.66,2.15,0.68,20,2026-12-17,True,True,1.11,,,,,,,Duke Energy Corporation (Holdin,NYSE,96.62
-PRMB,21.91,22.39,-2.15,1.42,16,2026-12-17,False,True,0.37,handle,24.13,-9.19,23.8,13.4,9.5,Primo Brands Corporation,NYSE,7.89
-TNET,62.5,61.13,2.24,5.08,17,2026-12-17,True,True,5.33,,,,,,,"TriNet Group, Inc.",NYSE,2.72
-PYPL,54.23,53.04,2.25,2.1,20,2026-12-17,True,True,1.04,,,,,,,"PayPal Holdings, Inc.",NasdaqGS,44.58
-CMG,34.6,33.84,2.25,1.67,20,2026-12-17,True,True,-2.41,,,,,,,"Chipotle Mexican Grill, Inc.",NYSE,44.86
-CHE,515.97,504.41,2.29,3.53,20,2026-12-17,True,True,0.94,,,,,,,Chemed Corp,NYSE,6.62
-GDDY,98.85,96.61,2.32,2.05,20,2026-12-17,True,True,-2.72,,,,,,,GoDaddy Inc.,NYSE,11.56
-TXN,291.11,284.5,2.32,0.33,5,2026-12-17,True,True,6.53,,,,,,,Texas Instruments Incorporated,NasdaqGS,249.7
-LCII,94.33,96.61,-2.36,-1.6,15,2026-12-17,False,True,0.04,handle,105.94,-10.96,26.6,14.0,11.0,LCI Industries,NYSE,2.29
-TXNM,59.1,57.74,2.36,0.23,20,2026-12-17,True,True,-0.07,,,,,,,"TXNM Energy, Inc.",NYSE,6.51
-ALSN,121.35,118.53,2.38,-0.37,18,2026-12-17,False,True,-0.22,handle,132.19,-8.2,19.0,12.4,10.1,"Allison Transmission Holdings, ",NYSE,9.99
-AFG,143.99,140.62,2.4,2.59,20,2026-12-17,True,True,0.78,,,,,,,"American Financial Group, Inc.",NYSE,11.82
-RDVT,70.33,68.67,2.42,5.76,16,2026-12-17,True,True,3.99,,,,,,,"Red Violet, Inc.",NasdaqCM,1.09
-KIM,24.54,23.96,2.43,1.27,20,2026-12-17,True,True,0.86,handle,25.76,-4.75,16.2,17.2,5.6,Kimco Realty Corporation (HC),NYSE,16.17
-TNK,87.04,84.97,2.43,1.91,17,2026-12-17,True,True,2.93,,,,,,,Teekay Tankers Ltd.,NYSE,2.93
-MRK,137.94,134.61,2.47,2.89,19,2026-12-17,True,True,2.73,,,,,,,"Merck & Company, Inc.",NYSE,331.01
-NLY-PF,25.31,24.69,2.5,0.43,20,2026-12-17,True,True,0.72,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
-EFX,166.43,170.69,-2.5,0.32,17,2026-12-17,False,True,-0.6,handle,188.92,-11.9,29.3,11.8,11.9,"Equifax, Inc.",NYSE,19.59
-CET,52.94,51.63,2.53,0.72,19,2026-12-17,True,True,3.01,,,,,,,11017,NYSE American,1.52
-BIO,352.33,343.58,2.55,3.62,19,2026-12-17,True,True,0.34,,,,,,,"Bio-Rad Laboratories, Inc.",NYSE,9.44
-HAYW,15.0,14.63,2.55,1.31,20,2026-12-17,True,True,-0.92,handle,17.07,-12.13,34.4,22.0,12.1,"Hayward Holdings, Inc.",NYSE,3.16
-JLL,343.51,334.79,2.6,1.21,20,2026-12-17,True,True,1.71,,,,,,,Jones Lang LaSalle Incorporated,NYSE,15.43
-PLGO,25.34,24.69,2.61,3.62,20,2026-12-17,True,True,-2.2,,,,,,,Pelagos Insurance Capital Limit,NYSE,2.06
-MAS,77.09,75.12,2.62,2.53,20,2026-12-17,True,True,-0.04,,,,,,,Masco Corporation,NYSE,14.87
-ALL,252.06,245.53,2.66,2.73,19,2026-12-17,True,True,2.93,,,,,,,Allstate Corporation (The),NYSE,60.6
-HEI-A,252.16,245.63,2.66,2.27,19,2026-12-17,True,True,2.45,,,,,,,Heico Corporation,NYSE,34.4
-VMRK,66.26,64.53,2.68,0.45,16,2026-12-17,True,True,0.39,handle,66.39,-0.19,12.3,14.4,1.3,Vivmark Residential,NYSE,51.14
-R,266.46,259.42,2.71,2.56,20,2026-12-17,True,True,0.95,,,,,,,"Ryder System, Inc.",NYSE,10.09
-SLAB,225.96,219.98,2.72,0.41,20,2026-12-17,True,True,0.2,,,,,,,"Silicon Laboratories, Inc.",NasdaqGS,7.53
-HQY,98.32,95.71,2.73,2.14,19,2026-12-17,True,True,0.39,,,,,,,"HealthEquity, Inc.",NasdaqGS,8.01
-MSEX,56.92,55.4,2.75,1.69,20,2026-12-17,True,True,-0.33,,,,,,,Middlesex Water Company,NasdaqGS,1.09
-CNXN,82.66,80.43,2.78,3.12,20,2026-12-17,True,True,1.3,,,,,,,"PC Connection, Inc.",NasdaqGS,2.06
-NDSN,318.61,309.96,2.79,1.94,20,2026-12-17,True,True,-2.15,,,,,,,Nordson Corporation,NasdaqGS,18.14
-KOF,111.99,108.92,2.81,1.82,20,2026-12-17,True,True,0.64,,,,,,,Coca Cola Femsa S.A.B. de C.V.,NYSE,23.38
-LPG,47.46,46.15,2.82,3.26,16,2026-12-17,True,True,3.48,,,,,,,Dorian LPG Ltd.,NYSE,1.97
-PEB-PF,20.12,19.57,2.84,0.5,20,2026-12-17,True,True,0.37,,,,,,,Pebblebrook Hotel Trust 6.3% Se,NYSE,0.0
-LTH,42.91,41.71,2.88,5.89,20,2026-12-17,True,True,-0.74,,,,,,,"Life Time Group Holdings, Inc.",NYSE,10.08
-MSA,182.04,176.95,2.88,0.98,17,2026-12-17,True,True,0.19,handle,190.07,-4.22,12.2,17.2,4.5,MSA Safety Incorporated,NYSE,7.0
-VNO,37.26,36.22,2.89,1.92,8,2026-12-17,True,True,2.07,,,,,,,Vornado Realty Trust,NYSE,7.44
-DT,50.48,49.06,2.89,2.97,7,2026-12-17,True,True,0.74,,,,,,,"Dynatrace, Inc.",NYSE,14.38
-AVTR,13.63,13.24,2.91,6.73,18,2026-12-17,True,True,2.02,,,,,,,"Avantor, Inc.",NYSE,9.05
-SOLV,86.62,84.16,2.92,2.58,19,2026-12-17,True,True,-0.28,,,,,,,Solventum Corporation,NYSE,14.76
-ABT,103.69,100.73,2.94,2.26,20,2026-12-17,True,True,-1.05,,,,,,,Abbott Laboratories,NYSE,181.49
-H,184.94,179.61,2.96,1.72,20,2026-12-17,True,True,2.02,handle,196.36,-5.82,23.3,24.0,7.7,Hyatt Hotels Corporation,NYSE,16.93
-CL,94.26,91.55,2.96,1.94,20,2026-12-17,True,True,0.01,,,,,,,Colgate-Palmolive Company,NYSE,74.92
-EPC,27.03,26.24,2.99,3.38,19,2026-12-17,True,True,2.78,,,,,,,Edgewell Personal Care Company,NYSE,1.21
-AMH,33.01,32.04,3.01,0.92,17,2026-12-17,True,True,-0.21,handle,33.19,-0.54,12.9,14.4,1.8,American Homes 4 Rent,NYSE,13.48
-CWST,94.34,91.58,3.01,2.31,20,2026-12-17,True,True,-1.44,,,,,,,"Casella Waste Systems, Inc.",NasdaqGS,6.09
-ELVN,50.47,48.97,3.07,2.09,18,2026-12-17,True,True,0.32,,,,,,,"Enliven Therapeutics, Inc.",NasdaqGS,3.7
-WDFC,225.17,218.43,3.09,0.98,20,2026-12-17,True,True,1.19,handle,233.41,-3.53,19.8,17.2,4.7,WD-40 Company,NasdaqGS,2.98
-TREX,48.36,46.89,3.14,3.54,20,2026-12-17,True,True,-0.56,,,,,,,"Trex Company, Inc.",NYSE,4.86
-NGL-PC,25.9,25.11,3.15,0.84,20,2026-12-17,True,True,0.54,,,,,,,NGL ENERGY PARTNERS LP 9.625%,NYSE,0.0
-FTS,57.85,56.08,3.16,0.97,20,2026-12-17,True,True,-0.09,,,,,,,Fortis Inc.,NYSE,29.86
-EG,386.66,374.81,3.16,2.49,20,2026-12-17,True,True,0.55,,,,,,,"Everest Group, Ltd.",NYSE,14.24
-NGL-PB,25.75,24.95,3.2,0.85,20,2026-12-17,True,True,0.36,,,,,,,NGL ENERGY PARTNERS LP 9.00%,NYSE,0.0
-GPN,85.66,83.0,3.21,3.62,20,2026-12-17,True,True,0.73,,,,,,,Global Payments Inc.,NYSE,22.5
-OMER,15.16,14.69,3.22,0.3,13,2026-12-17,True,True,2.57,,,,,,,Omeros Corporation,NasdaqGM,1.1
-CTSH,58.17,56.35,3.22,2.22,20,2026-12-17,True,True,0.81,,,,,,,Cognizant Technology Solutions ,NasdaqGS,25.79
-HTFL,42.19,40.87,3.23,4.86,20,2026-12-17,True,True,1.22,,,,,,,"Heartflow, Inc.",NasdaqGS,3.66
-ASIC,25.26,24.47,3.24,3.17,20,2026-12-17,True,True,1.12,,,,,,,Ategrity Specialty Insurance Co,NYSE,1.19
-UVE,44.51,43.07,3.33,2.7,20,2026-12-17,True,True,2.02,,,,,,,UNIVERSAL INSURANCE HOLDINGS IN,NYSE,1.21
-CXT,51.65,49.98,3.36,2.86,20,2026-12-17,True,True,2.57,,,,,,,"Crane NXT, Co.",NYSE,2.9
-PEB-PE,20.28,19.62,3.36,0.62,20,2026-12-17,True,True,0.2,,,,,,,Pebblebrook Hotel Trust 6.375% ,NYSE,0.0
-HEI,344.31,333.06,3.38,2.87,19,2026-12-17,True,True,2.31,handle,366.71,-6.11,21.1,15.4,8.2,Heico Corporation,NYSE,47.04
-SSNC,77.87,75.31,3.4,1.52,16,2026-12-17,True,True,4.22,,,,,,,"SS&C Technologies Holdings, Inc",NasdaqGS,17.55
-UL,64.04,61.93,3.4,1.95,20,2026-12-17,True,True,-0.68,,,,,,,Unilever PLC,NYSE,138.85
-CWT,49.52,47.89,3.4,1.82,20,2026-12-17,True,True,0.24,,,,,,,Watermark Utilities,NYSE,3.11
-LQDA,65.55,63.39,3.41,4.06,8,2026-12-17,True,True,-0.97,,,,,,,Liquidia Corporation,NasdaqCM,5.96
-CBC,33.44,32.32,3.44,3.9,20,2026-12-17,True,True,-0.04,,,,,,,"Central Bancompany, Inc.",NasdaqGS,8.01
-SPSC,75.71,73.19,3.44,4.43,20,2026-12-17,True,True,1.6,,,,,,,"SPS Commerce, Inc.",NasdaqGS,2.64
-OHI,48.01,46.41,3.46,0.68,16,2026-12-17,True,True,0.66,handle,48.87,-1.75,14.3,18.8,2.4,"Omega Healthcare Investors, Inc",NYSE,15.18
-NOMD,11.5,11.11,3.48,3.2,20,2026-12-17,True,True,-0.52,handle,12.37,-7.03,29.0,40.0,7.0,Nomad Foods Limited,NYSE,1.62
-ATR,132.98,128.45,3.52,2.01,20,2026-12-17,True,True,-2.03,,,,,,,"AptarGroup, Inc.",NYSE,8.6
-WMT,120.12,115.97,3.57,-0.34,20,2026-12-17,False,True,0.58,handle,132.87,-9.59,23.3,26.6,10.1,Walmart Inc.,NasdaqGS,945.7
-ICUI,166.65,160.9,3.57,4.12,20,2026-12-17,True,True,-0.19,,,,,,,"ICU Medical, Inc.",NasdaqGS,4.18
-LW,50.74,48.97,3.61,2.6,20,2026-12-17,True,True,-0.76,,,,,,,"Lamb Weston Holdings, Inc.",NYSE,7.04
-XHR,20.25,19.54,3.61,3.94,20,2026-12-17,True,True,2.2,,,,,,,"Xenia Hotels & Resorts, Inc.",NYSE,1.96
-HPQ,28.99,27.97,3.62,4.75,18,2026-12-17,True,True,2.2,,,,,,,HP Inc.,NYSE,25.12
-BHVN,14.12,13.63,3.63,4.38,14,2026-12-17,True,True,5.69,,,,,,,Biohaven Ltd.,NYSE,2.02
-WEC,114.18,110.16,3.65,0.68,20,2026-12-17,True,True,1.06,,,,,,,"WEC Energy Group, Inc.",NYSE,37.17
-SJM,123.8,119.37,3.71,4.18,20,2026-12-17,True,True,-0.43,,,,,,,The J.M. Smucker Company,NYSE,13.3
-NCLH,18.24,17.58,3.73,0.07,14,2026-12-17,True,True,2.07,handle,19.15,-4.75,27.8,15.4,7.3,Norwegian Cruise Line Holdings ,NYSE,8.21
-HHH,72.52,69.87,3.79,2.28,18,2026-12-17,True,True,6.49,,,,,,,Howard Hughes Holdings Inc.,NYSE,4.07
-IRDM,48.46,46.69,3.79,1.45,3,2026-12-16,True,,,,,,,,,Iridium Communications Inc,NasdaqGS,5.14
-BEAM,28.64,27.59,3.81,-2.11,5,2026-12-17,False,True,6.35,handle,29.49,-2.88,30.4,13.2,8.7,Beam Therapeutics Inc.,NasdaqGS,2.79
-BAM,49.92,48.07,3.84,1.4,20,2026-12-17,True,True,1.9,,,,,,,Brookfield Asset Management Inc,NYSE,78.28
-OGE,49.56,47.72,3.85,1.21,20,2026-12-17,True,True,0.84,,,,,,,OGE Energy Corp,NYSE,10.16
-ERIE,252.97,243.54,3.87,2.59,20,2026-12-17,True,True,1.22,,,,,,,Erie Indemnity Company,NasdaqGS,13.07
-ED,113.88,109.6,3.9,1.54,20,2026-12-17,True,True,0.31,,,,,,,"Consolidated Edison, Inc.",NYSE,42.14
-SUPN,30.17,29.03,3.92,0.82,17,2026-12-17,True,True,0.25,,,,,,,"Supernus, Inc.",NasdaqGS,6.25
-SPG,221.98,213.52,3.96,1.93,20,2026-12-17,True,True,1.46,,,,,,,"Simon Property Group, Inc.",NYSE,82.82
-PGR,225.83,217.22,3.96,1.83,20,2026-12-17,True,True,1.19,,,,,,,Progressive Corporation (The),NYSE,128.93
-LBTYB,13.2,12.7,3.98,-3.13,5,2026-12-17,False,True,0.0,handle,13.45,-1.86,19.5,13.4,8.3,Liberty Global Ltd.,NasdaqGS,4.39
-ASH,71.45,68.71,3.99,3.45,20,2026-12-17,True,True,0.14,,,,,,,Ashland Inc.,NYSE,3.28
-KVYO,18.75,18.04,3.99,2.77,20,2026-12-17,True,True,1.21,,,,,,,"Klaviyo, Inc. Series A",NYSE,5.22
-PBA,49.69,47.77,4.01,1.73,19,2026-12-17,True,True,2.13,,,,,,,Pembina Pipeline Corp.,NYSE,28.29
-ULS,77.99,81.28,-4.04,-2.41,3,2026-12-17,False,True,-0.43,handle,83.41,-6.5,30.6,18.4,6.5,UL Solutions Inc.,NYSE,15.82
-TDY,658.51,632.88,4.05,0.16,15,2026-12-17,True,True,2.23,,,,,,,Teledyne Technologies Incorpora,NYSE,29.65
-APPF,203.46,195.46,4.09,3.23,20,2026-12-17,True,True,1.0,,,,,,,"AppFolio, Inc.",NasdaqGM,7.14
-ANAB,51.62,53.83,-4.11,-2.74,0,2026-12-17,False,True,1.1,handle,52.59,-1.84,17.7,10.4,3.8,"AnaptysBio, Inc.",NasdaqGS,1.52
-AVNT,41.68,40.03,4.13,2.77,20,2026-12-17,True,True,1.83,,,,,,,Avient Corporation,NYSE,3.76
-TXR,47.63,45.74,4.13,0.63,15,2026-12-17,True,True,2.7,,,,,,,Torex Resources Inc.,NYSE,4.16
-TDG,1252.36,1202.35,4.16,0.16,11,2026-12-17,True,True,1.32,,,,,,,Transdigm Group Incorporated,NYSE,67.47
-VLO,347.56,333.64,4.17,4.24,17,2026-12-17,True,True,4.22,,,,,,,Valero Energy Corporation,NYSE,93.0
-HLT,350.62,336.46,4.21,1.66,20,2026-12-17,True,True,0.09,,,,,,,Hilton Worldwide Holdings Inc.,NasdaqGS,77.94
-J,144.46,138.63,4.21,2.57,20,2026-12-17,True,True,1.58,,,,,,,Jacobs Solutions Inc.,NYSE,16.52
-YOU,52.26,50.15,4.22,-0.34,20,2026-12-17,False,True,-0.51,handle,58.4,-10.52,38.5,26.2,11.5,"Clear Secure, Inc.",NYSE,7.93
-POOL,199.35,191.13,4.3,0.7,20,2026-12-17,True,True,-0.97,,,,,,,Pool Corporation,NasdaqGS,7.19
-PSA,323.37,309.73,4.4,1.38,20,2026-12-17,True,True,0.1,,,,,,,Public Storage,NYSE,60.36
-VIK,96.6,92.51,4.42,2.5,20,2026-12-17,True,True,1.56,handle,103.11,-6.31,27.8,17.6,9.5,Viking Holdings Ltd,NYSE,42.08
-SWK,97.69,93.54,4.44,4.52,20,2026-12-17,True,True,1.09,,,,,,,"Stanley Black & Decker, Inc.",NYSE,14.37
-WST,375.13,358.99,4.5,2.8,20,2026-12-17,True,True,-1.69,,,,,,,"West Pharmaceutical Services, I",NYSE,26.58
-SWKS,78.73,75.34,4.5,2.71,20,2026-12-17,True,True,-0.24,,,,,,,"Skyworks Solutions, Inc.",NasdaqGS,18.53
-MANU,22.72,21.74,4.51,2.31,10,2026-12-17,True,True,-0.53,,,,,,,Manchester,NYSE,3.94
-IR,82.75,79.17,4.53,0.92,19,2026-12-17,True,True,0.29,handle,88.47,-6.47,20.6,16.8,8.6,Ingersoll Rand Inc.,NYSE,31.69
-TOST,32.33,30.93,4.53,2.65,20,2026-12-17,True,True,2.86,,,,,,,"Toast, Inc.",NYSE,18.26
-MGRC,122.09,116.79,4.54,1.09,19,2026-12-17,True,True,2.63,,,,,,,McGrath RentCorp,NasdaqGS,2.9
-IMAX,49.42,47.27,4.56,3.71,19,2026-12-17,True,True,0.1,,,,,,,Imax Corporation,NYSE,2.73
-SUNB,80.14,76.63,4.57,1.0,16,2026-12-17,True,True,3.25,handle,85.19,-5.93,22.5,24.0,10.3,"Sunbelt Rentals Holdings, Inc.",NYSE,31.81
-VRTX,528.1,505.04,4.57,2.69,20,2026-12-17,True,True,2.16,,,,,,,Vertex Pharmaceuticals Incorpor,NasdaqGS,131.06
-TRV,377.56,361.02,4.58,3.68,20,2026-12-17,True,True,1.5,,,,,,,"The Travelers Companies, Inc.",NYSE,76.23
-FTV,63.64,60.85,4.59,1.15,20,2026-12-17,True,True,1.4,,,,,,,Fortive Corporation,NYSE,18.68
-CCK,117.77,112.6,4.59,2.66,20,2026-12-17,True,True,-0.75,,,,,,,"Crown Holdings, Inc.",NYSE,12.82
-WM,235.2,224.81,4.62,1.21,20,2026-12-17,True,True,0.38,,,,,,,"Waste Management, Inc.",NYSE,93.17
-RLI,61.06,58.36,4.63,4.35,20,2026-12-17,True,True,0.41,,,,,,,RLI Corp.,NYSE,5.58
-GWW,1401.4,1338.52,4.7,2.55,20,2026-12-17,True,True,0.56,,,,,,,"W.W. Grainger, Inc.",NYSE,65.24
-EMR,159.35,152.17,4.72,1.83,19,2026-12-17,True,True,1.55,,,,,,,Emerson Electric Company,NYSE,86.15
-CHDN,91.31,87.15,4.76,0.12,20,2026-12-17,True,True,2.01,,,,,,,"Churchill Downs, Incorporated",NasdaqGS,6.14
-KMX,56.22,53.67,4.76,3.06,2,2026-12-17,True,True,13.76,,,,,,,CarMax Inc,NYSE,7.01
-PHG,28.2,26.89,4.87,1.47,20,2026-12-17,True,True,0.84,,,,,,,Koninklijke Philips N.V. NY Reg,NYSE,27.34
-RLJ,12.02,11.46,4.92,5.49,20,2026-12-17,True,True,3.93,,,,,,,RLJ Lodging Trust,NYSE,1.77
-CDRE,31.29,29.81,4.98,0.86,19,2026-12-17,True,True,-0.13,,,,,,,"Cadre Holdings, Inc.",NYSE,1.34
-RCL,307.14,292.18,5.12,2.57,20,2026-12-17,True,True,0.32,,,,,,,Royal Caribbean Cruises Ltd.,NYSE,81.89
-TWST,122.39,116.4,5.15,6.28,8,2026-12-17,True,True,5.59,,,,,,,Twist Bioscience Corporation,NasdaqGS,7.9
-GLOP-PB,26.16,24.87,5.17,0.97,20,2026-12-17,True,True,0.62,,,,,,,GasLog Partners LP 8.200% Serie,NYSE,0.0
-HR,20.22,19.22,5.18,1.16,20,2026-12-17,True,True,0.55,handle,20.74,-2.51,21.9,18.2,3.0,Healthcare Realty Trust Incorpo,NYSE,6.98
-NTRA,324.41,308.43,5.18,4.44,12,2026-12-17,True,True,-0.52,,,,,,,"Natera, Inc.",NasdaqGS,47.28
-FAST,51.83,49.27,5.2,2.35,20,2026-12-17,True,True,1.16,,,,,,,Fastenal Company,NasdaqGS,58.79
-CHH,115.79,110.05,5.21,1.36,20,2026-12-17,True,True,0.57,,,,,,,"Choice Hotels International, In",NYSE,5.12
-IHG,173.07,164.48,5.22,2.7,20,2026-12-17,True,True,0.12,,,,,,,Intercontinental Hotels Group,NYSE,25.01
-HQH,21.3,20.24,5.23,1.84,16,2026-12-17,True,True,2.55,,,,,,,Tekla Healthcare Investors,NYSE,1.22
-CXW,32.05,30.44,5.28,4.84,18,2026-12-17,True,True,3.62,,,,,,,"CoreCivic, Inc.",NYSE,2.68
-MTCH,41.69,39.58,5.33,1.83,20,2026-12-17,True,True,-0.33,,,,,,,"Match Group, Inc.",NasdaqGS,9.52
-CAR,131.99,139.49,-5.37,-9.76,6,2026-12-17,False,True,-3.8,handle,144.94,-8.93,33.3,13.4,8.9,"Avis Budget Group, Inc.",NasdaqGS,4.85
-MH,12.73,12.09,5.37,0.29,19,2026-12-17,True,True,1.23,,,,,,,"McGraw Hill, Inc.",NYSE,2.41
-MAR,398.22,377.84,5.39,2.13,20,2026-12-17,True,True,0.62,,,,,,,Marriott International,NasdaqGS,101.91
-VVV,36.61,34.73,5.4,1.8,20,2026-12-17,True,True,-0.27,handle,39.52,-7.36,33.8,18.4,7.4,Valvoline Inc.,NYSE,4.63
-FIZZ,34.81,33.02,5.42,2.63,20,2026-12-17,True,True,1.28,,,,,,,National Beverage Corp.,NasdaqGS,3.22
-UPS,109.2,103.56,5.44,1.76,20,2026-12-17,True,True,1.4,,,,,,,"United Parcel Service, Inc.",NYSE,91.69
-NTAP,190.82,180.97,5.44,4.65,3,2026-12-17,True,True,7.43,,,,,,,"NetApp, Inc.",NasdaqGS,34.72
-ARMK,58.97,55.92,5.45,3.04,19,2026-12-17,True,True,2.9,handle,60.54,-2.59,19.2,16.0,5.3,Aramark,NYSE,15.1
-AIZ,296.31,280.99,5.45,3.91,20,2026-12-17,True,True,-0.02,,,,,,,"Assurant, Inc.",NYSE,14.54
-OUT,32.43,30.73,5.52,0.95,20,2026-12-17,True,True,1.6,,,,,,,OUTFRONT Media Inc.,NYSE,5.62
-COLM,66.57,63.08,5.53,2.85,20,2026-12-17,True,True,-1.01,,,,,,,Columbia Sportswear Company,NasdaqGS,3.39
-CNK,37.27,35.31,5.55,4.26,20,2026-12-17,True,True,1.8,,,,,,,Cinemark Holdings Inc Cinemark ,NYSE,4.24
-BJRI,62.81,59.49,5.58,5.49,20,2026-12-17,True,True,0.71,handle,66.7,-5.83,18.4,14.4,7.4,"BJ's Restaurants, Inc.",NasdaqGS,1.37
-VZ,48.47,45.9,5.59,0.6,20,2026-12-17,True,True,1.34,handle,49.03,-1.14,17.8,11.8,2.5,Verizon Communications Inc.,NYSE,198.24
-CALY,17.28,16.36,5.62,1.45,18,2026-12-17,True,True,1.29,handle,18.22,-5.16,30.8,17.2,6.4,Callaway Golf Company,NYSE,2.99
-SNN,31.26,29.6,5.64,0.08,20,2026-12-17,True,True,-0.59,,,,,,,"Smith & Nephew SNATS, Inc.",NYSE,13.05
-GSAT,87.49,82.81,5.65,0.79,20,2026-12-17,True,True,0.88,,,,,,,"Globalstar, Inc.",NasdaqGS,11.24
-ADUS,118.86,112.49,5.66,2.93,20,2026-12-17,True,True,2.55,,,,,,,Addus HomeCare Corporation,NasdaqGS,2.16
-FDS,295.35,279.51,5.67,4.75,20,2026-12-17,True,True,-2.37,,,,,,,FactSet Research Systems Inc.,NYSE,10.67
-MAIN,56.79,53.72,5.71,1.22,20,2026-12-17,True,True,1.68,,,,,,,Main Street Capital Corporation,NYSE,5.24
-BEKE,18.08,17.1,5.71,0.93,20,2026-12-17,True,True,-1.79,,,,,,,KE Holdings Inc,NYSE,20.16
-PSX,241.49,228.37,5.75,4.7,20,2026-12-17,True,True,2.77,,,,,,,Phillips 66,NYSE,91.66
-MIDD,130.62,123.51,5.76,1.67,20,2026-12-17,True,True,2.86,handle,137.5,-5.0,26.0,15.0,9.7,The Middleby Corporation,NasdaqGS,5.53
-MDT,93.42,88.34,5.76,2.49,20,2026-12-17,True,True,-1.09,,,,,,,Medtronic plc.,NYSE,115.83
-SONY,25.01,23.65,5.77,3.4,20,2026-12-17,True,True,1.52,,,,,,,Sony Group Corporation,NYSE,143.36
-TM,202.43,191.35,5.79,1.2,20,2026-12-17,True,True,-0.08,,,,,,,Toyota Motor Corporation,NYSE,237.7
-PAG,212.45,200.73,5.84,3.46,20,2026-12-17,True,True,0.21,,,,,,,"Penske Automotive Group, Inc.",NYSE,13.92
-LMT,582.85,550.5,5.88,2.03,20,2026-12-17,True,True,0.79,handle,627.11,-7.06,26.9,38.6,7.8,Lockheed Martin Corporation,NYSE,133.59
-EAT,206.59,195.09,5.89,4.54,19,2026-12-17,True,True,2.44,,,,,,,"Brinker International, Inc.",NYSE,8.38
-MHK,133.01,125.53,5.96,4.5,20,2026-12-17,True,True,0.22,,,,,,,"Mohawk Industries, Inc.",NYSE,7.72
-LTC,42.91,40.48,6.01,1.86,20,2026-12-17,True,True,1.59,,,,,,,"LTC Properties, Inc.",NYSE,2.37
-EHC,126.59,119.37,6.05,3.36,20,2026-12-17,True,True,1.47,,,,,,,Encompass Health Corporation,NYSE,12.24
-TEVA,39.34,37.09,6.08,1.92,20,2026-12-17,True,True,0.67,,,,,,,Teva Pharmaceutical Industries ,NYSE,45.6
-AWI,176.86,166.7,6.1,0.8,20,2026-12-17,True,True,1.19,handle,185.68,-4.75,16.8,15.2,7.6,Armstrong World Industries Inc,NYSE,7.31
-BRO,71.37,67.25,6.12,2.82,20,2026-12-17,True,True,-0.34,,,,,,,"Brown & Brown, Inc.",NYSE,23.75
-SIGI,99.28,93.55,6.13,3.0,20,2026-12-17,True,True,-0.13,,,,,,,"Selective Insurance Group, Inc.",NasdaqGS,5.86
-OMC,85.7,80.74,6.15,2.59,20,2026-12-17,True,True,0.72,,,,,,,Omnicom Group Inc.,NYSE,23.22
-FNV,251.02,236.4,6.18,0.89,18,2026-12-17,True,True,0.51,handle,271.67,-7.6,29.2,39.6,9.2,Franco-Nevada Corporation,NYSE,48.18
-BWLP,22.23,20.93,6.2,3.18,19,2026-12-17,True,True,2.8,,,,,,,BW LPG Limited,NYSE,3.28
-HRB,46.86,44.12,6.21,4.99,20,2026-12-17,True,True,-3.3,,,,,,,"H&R Block, Inc.",NYSE,5.89
-AMG,385.7,363.14,6.21,3.33,20,2026-12-17,True,True,3.72,,,,,,,"Affiliated Managers Group, Inc.",NYSE,9.18
-RHP,133.73,125.88,6.24,3.66,20,2026-12-17,True,True,4.17,,,,,,,"Ryman Hospitality Properties, I",NYSE,8.86
-KO,92.81,87.31,6.31,2.96,20,2026-12-17,True,True,-0.35,,,,,,,Coca-Cola Company (The),NYSE,400.68
-LYV,188.12,176.93,6.32,2.2,20,2026-12-17,True,True,-2.28,,,,,,,"Live Nation Entertainment, Inc.",NYSE,45.37
-SIG,102.55,96.45,6.32,2.49,20,2026-12-17,True,True,1.9,,,,,,,Signet Jewelers Limited,NYSE,3.74
-AWR,89.55,84.19,6.36,2.18,20,2026-12-17,True,True,0.08,,,,,,,American States Water Company,NYSE,3.55
-MO,75.77,71.21,6.41,1.82,20,2026-12-17,True,True,1.41,,,,,,,"Altria Group, Inc.",NYSE,124.29
-RCI,36.38,34.19,6.43,0.28,19,2026-12-17,True,True,0.93,,,,,,,"Rogers Communication, Inc.",NYSE,19.48
-ECL,298.82,280.65,6.48,2.18,20,2026-12-17,True,True,0.64,,,,,,,Ecolab Inc.,NYSE,83.28
-CUBE,43.24,40.6,6.5,1.83,20,2026-12-17,True,True,0.09,,,,,,,CubeSmart,NYSE,9.69
-TRGP,298.94,280.66,6.51,2.4,20,2026-12-17,True,True,2.91,,,,,,,"Targa Resources, Inc.",NYSE,62.3
-SHO,12.41,11.66,6.51,3.82,20,2026-12-17,True,True,2.27,,,,,,,"Sunstone Hotel Investors, Inc. ",NYSE,2.14
-BTSG,67.88,63.7,6.56,3.39,20,2026-12-17,True,True,0.15,,,,,,,"BrightSpring Health Services, I",NasdaqGS,13.49
-RRC,44.91,42.14,6.57,2.3,20,2026-12-17,True,True,0.81,,,,,,,Range Resources Corporation,NYSE,10.41
-MSCI,630.39,591.39,6.59,1.41,20,2026-12-17,True,True,-0.31,,,,,,,MSCI Inc.,NYSE,45.21
-SMPL,12.24,11.48,6.62,-0.06,20,2026-12-17,False,True,3.29,handle,13.22,-7.41,29.2,20.6,10.4,The Simply Good Foods Company,NasdaqCM,1.03
-HMC,33.04,30.98,6.64,4.15,20,2026-12-17,True,True,-0.27,,,,,,,"Honda Motor Company, Ltd.",NYSE,42.99
-NATL,49.37,46.3,6.64,1.32,20,2026-12-17,True,True,0.28,,,,,,,NCR Atleos Corporation,NYSE,3.64
-COST,1019.4,955.88,6.65,1.29,20,2026-12-17,True,True,0.58,,,,,,,Costco Wholesale Corporation,NasdaqGS,449.8
-GILD,154.55,144.86,6.69,3.62,20,2026-12-17,True,True,-0.44,,,,,,,"Gilead Sciences, Inc.",NasdaqGS,192.55
-HALO,101.97,95.55,6.71,4.54,19,2026-12-17,True,True,1.54,,,,,,,"Halozyme Therapeutics, Inc.",NasdaqGS,11.45
-SBH,17.0,15.92,6.78,3.36,20,2026-12-17,True,True,-1.16,,,,,,,"Sally Beauty Holdings, Inc. (Na",NYSE,1.58
-MMSI,86.93,81.4,6.8,3.64,20,2026-12-17,True,True,-1.2,,,,,,,"Merit Medical Systems, Inc.",NasdaqGS,5.27
-DNLI,23.26,21.77,6.84,1.42,13,2026-12-17,True,True,-0.73,,,,,,,Denali Therapeutics Inc.,NasdaqGS,3.76
-HOG,29.2,27.31,6.92,4.16,19,2026-12-17,True,True,3.36,,,,,,,"Harley-Davidson, Inc.",NYSE,2.85
-KRYS,357.55,334.31,6.95,2.58,17,2026-12-17,True,True,5.38,,,,,,,"Krystal Biotech, Inc.",NasdaqGS,10.05
-BAX,25.52,23.86,6.96,4.87,20,2026-12-17,True,True,0.04,,,,,,,Baxter International Inc.,NYSE,13.2
-SPGI,454.13,424.47,6.99,1.74,20,2026-12-17,True,True,1.32,,,,,,,S&P Global Inc.,NYSE,129.94
-CMCSA,25.54,23.86,7.02,-0.46,20,2026-12-17,False,True,-0.2,handle,27.31,-6.48,22.9,14.4,6.5,Comcast Corporation,NasdaqGS,90.87
-SKWD,61.74,57.56,7.26,4.21,20,2026-12-17,False,True,3.45,handle,65.04,-5.07,19.5,15.2,8.2,Skyward Specialty Insurance Gro,NasdaqGS,2.65
-LDOS,134.73,125.26,7.56,-0.65,17,2026-12-17,False,True,0.99,handle,142.84,-5.68,22.1,15.8,6.6,"Leidos Holdings, Inc.",NYSE,16.28
-CR,222.88,206.95,7.7,2.53,19,2026-12-17,False,True,1.93,handle,229.53,-2.9,19.1,18.2,6.5,Crane Company,NYSE,12.65
-APG,44.98,41.51,8.35,-0.46,20,2026-12-17,False,True,1.15,handle,48.24,-6.76,25.6,30.6,10.6,APi Group Corporation,NYSE,18.91
-FOXA,68.51,63.14,8.51,0.83,20,2026-12-17,False,True,-0.8,handle,71.03,-3.55,12.5,14.6,3.5,Fox Corporation,NasdaqGS,39.22
-BMRN,65.36,60.19,8.59,2.69,20,2026-12-17,False,True,0.25,handle,68.86,-5.08,18.8,11.8,6.0,BioMarin Pharmaceutical Inc.,NasdaqGS,12.63
-TSN,62.35,57.16,9.07,-0.25,20,2026-12-17,False,True,-1.56,handle,64.58,-3.46,25.3,28.0,4.5,"Tyson Foods, Inc.",NYSE,21.82
-AERO,17.54,16.03,9.39,1.18,17,2026-12-17,False,True,0.17,handle,17.91,-2.07,27.6,21.4,11.2,"Grupo Aeromexico, S.A.B. de C.V",NYSE,2.72
-KR,67.39,61.6,9.41,0.5,20,2026-12-17,False,True,0.06,handle,70.88,-4.92,24.3,32.2,6.6,Kroger Company (The),NYSE,39.26
-VRSK,204.94,187.28,9.43,2.22,20,2026-12-17,False,True,-0.93,handle,212.26,-3.45,23.2,15.4,7.5,"Verisk Analytics, Inc.",NasdaqGS,26.54
-SARO,28.5,26.02,9.53,1.59,20,2026-12-17,False,True,-0.54,handle,29.71,-4.09,36.3,16.8,4.1,"StandardAero, Inc.",NYSE,9.4
-ITRI,100.52,91.64,9.69,2.21,20,2026-12-17,False,True,1.76,handle,105.98,-5.15,23.2,18.0,7.5,"Itron, Inc.",NasdaqGS,4.33
-BEP,34.73,31.63,9.81,0.06,14,2026-12-17,False,True,0.75,breakout,34.45,0.8,21.0,23.0,2.9,Brookfield Renewable Partners L,NYSE,23.56
-NRP,116.99,106.35,10.01,0.78,20,2026-12-17,False,True,1.55,handle,121.89,-4.02,22.9,32.4,6.5,Natural Resource Partners LP Li,NYSE,1.53
-ATI,209.75,190.67,10.01,2.53,13,2026-12-17,False,True,2.73,handle,210.19,-0.21,32.3,16.0,5.0,ATI Inc.,NYSE,27.73
-GXO,55.19,50.11,10.14,0.59,20,2026-12-17,False,True,2.18,handle,59.83,-7.75,25.5,31.6,9.7,"GXO Logistics, Inc.",NYSE,6.11
-TLN,389.53,351.91,10.69,0.06,17,2026-12-17,False,True,3.79,handle,398.27,-2.19,29.5,19.8,10.1,Talen Energy Corporation,NasdaqGS,16.33
-COR,349.35,315.05,10.89,2.66,20,2026-12-17,False,True,-0.02,handle,363.36,-3.86,32.2,39.0,3.9,"Cencora, Inc.",NYSE,66.52
-WMG,32.54,29.25,11.25,1.57,20,2026-12-17,False,True,-1.78,handle,33.8,-3.73,28.3,27.0,3.7,Warner Music Group Corp.,NasdaqGS,17.43
-CAE,28.69,25.72,11.54,1.27,20,2026-12-17,False,True,1.06,handle,30.03,-4.46,25.1,38.8,5.5,CAE Inc,NasdaqGS,9.07
-DPZ,361.47,322.53,12.07,1.01,20,2026-12-17,False,True,-0.16,handle,367.91,-1.75,20.0,17.8,2.1,Domino's Pizza Inc,NasdaqGS,11.91
-CSCO,125.26,111.66,12.18,1.85,9,2026-12-17,False,True,4.25,breakout,120.57,3.89,23.4,8.4,3.7,"Cisco Systems, Inc.",NasdaqGS,473.69
-AMTM,24.2,21.57,12.2,-0.9,17,2026-12-17,False,True,-0.08,handle,25.7,-5.84,34.8,31.4,5.8,"Amentum Holdings, Inc.",NYSE,5.93
-EE,40.89,36.22,12.88,1.17,15,2026-12-17,False,True,2.51,breakout,39.18,4.36,21.6,12.6,5.4,"Excelerate Energy, Inc.",NYSE,4.5
-BCO,123.7,109.5,12.97,1.96,20,2026-12-17,False,True,0.45,handle,128.53,-3.76,31.9,39.2,4.2,Brinks Company (The),NYSE,5.07
-ULTA,620.39,548.75,13.05,2.58,20,2026-12-17,False,True,0.31,handle,673.89,-7.94,35.2,39.0,11.1,"Ulta Beauty, Inc.",NasdaqGS,25.97
-PRG,43.59,38.5,13.22,3.36,20,2026-12-17,False,True,0.74,handle,44.83,-2.77,35.5,17.2,4.7,"PROG Holdings, Inc.",NYSE,1.69
-HCA,483.7,426.62,13.38,1.1,20,2026-12-17,False,True,0.99,handle,510.95,-5.33,33.6,35.0,10.7,"HCA Healthcare, Inc.",NYSE,100.05
-DG,140.44,123.58,13.64,2.44,20,2026-12-17,False,True,2.31,breakout,139.56,0.63,34.6,39.0,3.5,Dollar General Corporation,NYSE,29.98
-MDLN,41.96,36.91,13.67,-1.35,19,2026-12-17,False,True,0.91,handle,42.16,-0.47,24.7,14.0,12.1,Medline Inc.,NasdaqGS,54.45
-YUMC,51.48,45.08,14.19,1.35,20,2026-12-17,False,True,0.02,handle,52.94,-2.76,25.2,36.8,2.8,"Yum China Holdings, Inc.",NYSE,17.17
-CLX,108.78,95.25,14.21,2.72,20,2026-12-17,False,True,-0.45,handle,114.94,-5.36,35.2,39.4,5.4,Clorox Company (The),NYSE,13.24
-HTHT,51.81,45.28,14.42,1.23,20,2026-12-17,False,True,-3.9,handle,54.88,-5.59,26.8,29.2,7.1,H World Group Limited,NasdaqGS,17.0
-FTNT,179.51,156.33,14.82,5.63,11,2026-12-17,False,True,3.09,handle,184.56,-2.74,39.0,8.2,8.8,"Fortinet, Inc.",NasdaqGS,127.94
-ERAS,19.21,15.99,20.14,2.81,17,2026-12-17,False,True,3.84,breakout,19.1,0.58,31.9,13.8,9.8,"Erasca, Inc.",NasdaqGS,6.49
-VSTS,17.06,14.05,21.41,5.74,20,2026-12-17,False,True,6.89,breakout,16.53,3.21,26.5,19.6,4.3,Vestis Corporation,NYSE,2.11
-BBIO,92.1,75.52,21.94,3.12,20,2026-12-17,False,True,0.94,breakout,91.12,1.07,29.8,19.8,5.7,"BridgeBio Pharma, Inc.",NasdaqGS,17.77
-GPGI,16.93,13.57,24.83,0.37,18,2026-12-17,False,True,4.8,breakout,16.18,4.67,31.7,16.6,3.2,"GPGI, Inc.",NYSE,4.68
+RVMD,181.52,184.99,-1.88,2.5,6,2026-12-17,True,,,,,,,,,"Revolution Medicines, Inc.",NasdaqGS,39.26
+SENEB,35.0,34.34,1.92,3.26,20,2026-12-17,True,,,handle,36.99,-5.38,19.5,7.2,6.4,Seneca Foods Corp.,NasdaqGS,1.18
+KSPI,86.61,88.31,-1.93,0.79,4,2026-12-17,True,,,,,,,,,Joint Stock Company Kaspi.kz - ,NasdaqGS,16.46
+TEN,44.35,43.51,1.93,1.61,16,2026-12-17,True,,,,,,,,,Tsakos Energy Navigation Ltd,NYSE,1.34
+TTEK,34.38,33.73,1.94,2.57,20,2026-12-17,True,,,,,,,,,"Tetra Tech, Inc.",NasdaqGS,8.71
+WRB,71.68,70.31,1.94,2.03,20,2026-12-17,True,,,,,,,,,W.R. Berkley Corporation,NYSE,26.63
+BJ,94.11,95.97,-1.94,1.04,18,2026-12-17,True,,,,,,,,,"BJ's Wholesale Club Holdings, I",NYSE,11.88
+TTC,95.37,97.28,-1.96,1.4,18,2026-12-17,True,,,,,,,,,Toro Company (The),NYSE,8.91
+NBIX,162.0,158.89,1.96,2.22,19,2026-12-17,True,,,,,,,,,"Neurocrine Biosciences, Inc.",NasdaqGS,16.4
+UNP,278.78,284.42,-1.98,1.5,17,2026-12-17,True,,,,,,,,,Union Pacific Corporation,NYSE,165.67
+INCY,118.36,116.05,1.99,2.5,20,2026-12-17,True,,,,,,,,,Incyte Corporation,NasdaqGS,24.13
+SXT,126.26,123.8,1.99,1.29,13,2026-12-17,True,,,,,,,,,Sensient Technologies Corporati,NYSE,5.37
+VGNT,43.03,43.91,-2.0,1.87,10,2026-12-17,True,,,,,,,,,Versigent PLC,NYSE,3.05
+HZN,76.02,74.52,2.02,1.16,20,2026-12-17,True,,,,,,,,,BRIGHT HORIZON ENERGY CORPORATI,NYSE,10.39
+GLOP-PA,25.07,24.57,2.03,0.4,20,2026-12-17,True,,,,,,,,,GasLog Partners LP 8.625% Serie,NYSE,0.0
+CB,352.82,345.7,2.06,1.82,20,2026-12-17,True,,,,,,,,,Chubb Limited,NYSE,134.81
+VOYA-PB,23.42,22.95,2.06,0.09,14,2026-12-17,True,,,,,,,,,"Voya Financial, Inc. Depositary",NYSE,0.0
+HII,297.17,291.13,2.07,-2.06,16,2026-12-17,False,,,handle,315.12,-5.7,21.9,16.4,7.0,"Huntington Ingalls Industries, ",NYSE,11.71
+CURB,29.8,29.19,2.08,0.75,9,2026-12-17,True,,,,,,,,,Curbline Properties Corp.,NYSE,3.62
+UDR,37.2,36.44,2.08,0.41,11,2026-12-17,True,,,handle,37.22,-0.06,15.6,18.0,2.7,"UDR, Inc.",NYSE,13.5
+HST,24.01,23.52,2.09,2.71,20,2026-12-17,True,,,,,,,,,"Host Hotels & Resorts, Inc.",NasdaqGS,16.68
+KDP,32.78,32.11,2.1,2.67,20,2026-12-17,True,,,,,,,,,Keurig Dr Pepper Inc.,NasdaqGS,46.8
+TNET,62.41,61.13,2.1,5.08,17,2026-12-17,True,,,,,,,,,"TriNet Group, Inc.",NYSE,2.86
+DUK,125.28,122.66,2.13,0.68,20,2026-12-17,True,,,,,,,,,Duke Energy Corporation (Holdin,NYSE,97.68
+GLOP-PC,25.15,24.62,2.15,0.68,20,2026-12-17,True,,,,,,,,,GasLog Partners LP 8.500% Serie,NYSE,0.0
+CHE,515.33,504.41,2.17,3.53,20,2026-12-17,True,,,,,,,,,Chemed Corp,NYSE,6.68
+PRMB,21.9,22.39,-2.19,1.42,16,2026-12-17,False,,,handle,24.13,-9.23,23.8,13.4,9.5,Primo Brands Corporation,NYSE,7.92
+CMG,34.59,33.84,2.21,1.67,20,2026-12-17,True,,,,,,,,,"Chipotle Mexican Grill, Inc.",NYSE,43.76
+TXN,290.88,284.5,2.24,0.32,5,2026-12-17,True,,,,,,,,,Texas Instruments Incorporated,NasdaqGS,265.8
+RDVT,70.22,68.67,2.26,5.76,16,2026-12-17,True,,,,,,,,,"Red Violet, Inc.",NasdaqCM,1.13
+UTL,53.94,52.75,2.26,1.08,19,2026-12-17,True,,,,,,,,,UNITIL Corporation,NYSE,1.0
+PYPL,54.24,53.04,2.27,2.1,20,2026-12-17,True,,,,,,,,,"PayPal Holdings, Inc.",NasdaqGS,45.05
+GDDY,98.83,96.61,2.3,2.05,20,2026-12-17,True,,,,,,,,,GoDaddy Inc.,NYSE,11.25
+TXNM,59.08,57.74,2.32,0.23,20,2026-12-17,True,,,,,,,,,"TXNM Energy, Inc.",NYSE,6.51
+LCII,94.36,96.61,-2.33,-1.6,15,2026-12-17,False,,,handle,105.94,-10.93,26.6,14.0,11.0,LCI Industries,NYSE,2.29
+KIM,24.52,23.96,2.34,1.27,20,2026-12-17,True,,,handle,25.76,-4.82,16.2,17.2,5.6,Kimco Realty Corporation (HC),NYSE,16.29
+AFG,143.93,140.62,2.35,2.59,20,2026-12-17,True,,,,,,,,,"American Financial Group, Inc.",NYSE,11.91
+ALSN,121.37,118.53,2.4,-0.37,18,2026-12-17,False,,,handle,132.19,-8.19,19.0,12.4,10.1,"Allison Transmission Holdings, ",NYSE,9.97
+MRK,137.89,134.61,2.44,2.89,19,2026-12-17,True,,,,,,,,,"Merck & Company, Inc.",NYSE,339.93
+BIO,351.94,343.57,2.44,3.62,19,2026-12-17,True,,,,,,,,,"Bio-Rad Laboratories, Inc.",NYSE,9.46
+TNK,87.06,84.97,2.46,1.91,17,2026-12-17,True,,,,,,,,,Teekay Tankers Ltd.,NYSE,3.02
+HAYW,14.99,14.63,2.48,1.31,20,2026-12-17,True,,,handle,17.07,-12.19,34.4,22.0,12.2,"Hayward Holdings, Inc.",NYSE,3.12
+EFX,166.37,170.69,-2.53,0.32,17,2026-12-17,False,,,handle,188.92,-11.94,29.3,11.8,11.9,"Equifax, Inc.",NYSE,19.47
+NLY-PF,25.32,24.69,2.54,0.43,20,2026-12-17,True,,,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
+JLL,343.39,334.79,2.57,1.21,20,2026-12-17,True,,,,,,,,,Jones Lang LaSalle Incorporated,NYSE,15.69
+HEI-A,252.04,245.63,2.61,2.27,19,2026-12-17,True,,,,,,,,,Heico Corporation,NYSE,35.24
+ALL,251.97,245.53,2.62,2.73,19,2026-12-17,True,,,,,,,,,Allstate Corporation (The),NYSE,62.35
+MAS,77.1,75.12,2.63,2.53,20,2026-12-17,True,,,,,,,,,Masco Corporation,NYSE,14.86
+CET,53.0,51.63,2.65,0.72,19,2026-12-17,True,,,,,,,,,11017,NYSE American,1.57
+PLGO,25.35,24.69,2.65,3.62,20,2026-12-17,True,,,,,,,,,Pelagos Insurance Capital Limit,NYSE,2.01
+VMRK,66.26,64.53,2.68,0.45,16,2026-12-17,True,,,handle,66.39,-0.2,12.3,14.4,1.3,Vivmark Residential,NYSE,51.34
+HQY,98.29,95.71,2.69,2.14,19,2026-12-17,True,,,,,,,,,"HealthEquity, Inc.",NasdaqGS,8.04
+R,266.42,259.42,2.7,2.56,20,2026-12-17,True,,,,,,,,,"Ryder System, Inc.",NYSE,10.18
+SLAB,226.0,219.98,2.74,0.41,20,2026-12-17,True,,,,,,,,,"Silicon Laboratories, Inc.",NasdaqGS,7.54
+CNXN,82.64,80.43,2.75,3.12,20,2026-12-17,True,,,,,,,,,"PC Connection, Inc.",NasdaqGS,2.09
+MSA,181.83,176.95,2.76,0.98,17,2026-12-17,True,,,handle,190.07,-4.34,12.2,17.2,4.5,MSA Safety Incorporated,NYSE,7.0
+LPG,47.43,46.15,2.77,3.26,16,2026-12-17,True,,,,,,,,,Dorian LPG Ltd.,NYSE,2.04
+KOF,111.98,108.92,2.81,1.82,20,2026-12-17,True,,,,,,,,,Coca Cola Femsa S.A.B. de C.V.,NYSE,23.53
+PEB-PF,20.12,19.57,2.84,0.5,20,2026-12-17,True,,,,,,,,,Pebblebrook Hotel Trust 6.3% Se,NYSE,0.0
+AVTR,13.62,13.24,2.84,6.73,18,2026-12-17,True,,,,,,,,,"Avantor, Inc.",NYSE,9.23
+LTH,42.9,41.71,2.86,5.89,20,2026-12-17,True,,,,,,,,,"Life Time Group Holdings, Inc.",NYSE,10.0
+DT,50.47,49.06,2.87,2.97,7,2026-12-17,True,,,,,,,,,"Dynatrace, Inc.",NYSE,14.48
+VNO,37.26,36.22,2.88,1.92,8,2026-12-17,True,,,,,,,,,Vornado Realty Trust,NYSE,7.59
+SOLV,86.62,84.16,2.92,2.58,19,2026-12-17,True,,,,,,,,,Solventum Corporation,NYSE,14.72
+ABT,103.69,100.73,2.94,2.26,20,2026-12-17,True,,,,,,,,,Abbott Laboratories,NYSE,179.59
+CL,94.25,91.55,2.95,1.94,20,2026-12-17,True,,,,,,,,,Colgate-Palmolive Company,NYSE,74.92
+WDFC,224.93,218.43,2.98,0.98,20,2026-12-17,True,,,handle,233.41,-3.63,19.8,17.2,4.7,WD-40 Company,NasdaqGS,3.01
+H,184.97,179.61,2.98,1.72,20,2026-12-17,True,,,handle,196.36,-5.8,23.3,24.0,7.7,Hyatt Hotels Corporation,NYSE,17.27
+EPC,27.03,26.24,2.99,3.38,19,2026-12-17,True,,,,,,,,,Edgewell Personal Care Company,NYSE,1.25
+CWST,94.33,91.58,3.0,2.31,20,2026-12-17,True,,,,,,,,,"Casella Waste Systems, Inc.",NasdaqGS,6.0
+AMH,33.01,32.04,3.01,0.92,17,2026-12-17,True,,,handle,33.19,-0.54,12.9,14.4,1.8,American Homes 4 Rent,NYSE,13.46
+MSEX,57.07,55.4,3.02,1.69,20,2026-12-17,True,,,,,,,,,Middlesex Water Company,NasdaqGS,1.09
+UL,63.88,61.99,3.05,1.98,20,2026-12-18,True,True,-0.25,,,,,,,Unilever PLC,NYSE,137.9
+TREX,48.33,46.89,3.08,3.54,20,2026-12-17,True,,,,,,,,,"Trex Company, Inc.",NYSE,4.83
+NDSN,318.6,309.07,3.08,1.94,20,2026-12-17,True,,,,,,,,,Nordson Corporation,NasdaqGS,17.75
+ELVN,50.49,48.97,3.11,2.09,18,2026-12-17,True,,,,,,,,,"Enliven Therapeutics, Inc.",NasdaqGS,3.72
+FTS,57.84,56.08,3.14,0.97,20,2026-12-17,True,,,,,,,,,Fortis Inc.,NYSE,29.83
+NGL-PC,25.9,25.11,3.15,0.84,20,2026-12-17,True,,,,,,,,,NGL ENERGY PARTNERS LP 9.625%,NYSE,0.0
+OMER,15.15,14.69,3.15,0.3,13,2026-12-17,True,,,,,,,,,Omeros Corporation,NasdaqGM,1.13
+EG,386.66,374.81,3.16,2.49,20,2026-12-17,True,,,,,,,,,"Everest Group, Ltd.",NYSE,14.32
+UVE,44.44,43.07,3.17,2.7,20,2026-12-17,True,,,,,,,,,UNIVERSAL INSURANCE HOLDINGS IN,NYSE,1.23
+CTSH,58.14,56.35,3.17,2.22,20,2026-12-17,True,,,,,,,,,Cognizant Technology Solutions ,NasdaqGS,25.99
+NGL-PB,25.75,24.95,3.2,0.85,20,2026-12-17,True,,,,,,,,,NGL ENERGY PARTNERS LP 9.00%,NYSE,0.0
+GPN,85.68,83.0,3.23,3.62,20,2026-12-17,True,,,,,,,,,Global Payments Inc.,NYSE,22.67
+HTFL,42.2,40.87,3.25,4.86,20,2026-12-17,True,,,,,,,,,"Heartflow, Inc.",NasdaqGS,3.71
+LQDA,65.5,63.39,3.33,4.06,8,2026-12-17,True,,,,,,,,,Liquidia Corporation,NasdaqCM,5.9
+CXT,51.65,49.98,3.35,2.86,20,2026-12-17,True,,,,,,,,,"Crane NXT, Co.",NYSE,2.97
+SSNC,77.83,75.31,3.35,1.52,16,2026-12-17,True,,,,,,,,,"SS&C Technologies Holdings, Inc",NasdaqGS,18.28
+PEB-PE,20.28,19.62,3.36,0.62,20,2026-12-17,True,,,,,,,,,Pebblebrook Hotel Trust 6.375% ,NYSE,0.0
+HEI,344.27,333.06,3.36,2.86,19,2026-12-17,True,,,handle,366.71,-6.12,21.1,15.4,8.2,Heico Corporation,NYSE,48.13
+CBC,33.42,32.32,3.4,3.9,20,2026-12-17,True,,,,,,,,,"Central Bancompany, Inc.",NasdaqGS,8.0
+CWT,49.52,47.89,3.4,1.82,20,2026-12-17,True,,,,,,,,,Watermark Utilities,NYSE,3.11
+OHI,48.0,46.41,3.42,0.68,16,2026-12-17,True,,,handle,48.87,-1.78,14.3,18.8,2.4,"Omega Healthcare Investors, Inc",NYSE,15.28
+NOMD,11.5,11.11,3.48,3.2,20,2026-12-17,True,,,handle,12.37,-7.03,29.0,40.0,7.0,Nomad Foods Limited,NYSE,1.61
+ATR,132.97,128.45,3.52,2.01,20,2026-12-17,True,,,,,,,,,"AptarGroup, Inc.",NYSE,8.43
+SPSC,75.78,73.19,3.53,4.43,20,2026-12-17,True,,,,,,,,,"SPS Commerce, Inc.",NasdaqGS,2.69
+ASIC,25.34,24.47,3.56,3.18,20,2026-12-17,True,,,,,,,,,Ategrity Specialty Insurance Co,NYSE,1.21
+BHVN,14.11,13.63,3.56,4.38,14,2026-12-17,True,,,,,,,,,Biohaven Ltd.,NYSE,2.13
+WMT,120.12,115.97,3.57,-0.34,20,2026-12-17,False,,,handle,132.87,-9.59,23.3,26.6,10.1,Walmart Inc.,NasdaqGS,951.17
+ICUI,166.65,160.9,3.57,4.12,20,2026-12-17,True,,,,,,,,,"ICU Medical, Inc.",NasdaqGS,4.17
+LW,50.73,48.97,3.59,2.6,20,2026-12-17,True,,,,,,,,,"Lamb Weston Holdings, Inc.",NYSE,6.99
+HPQ,28.98,27.97,3.6,4.75,18,2026-12-17,True,,,,,,,,,HP Inc.,NYSE,25.67
+WEC,114.16,110.16,3.63,0.68,20,2026-12-17,True,,,,,,,,,"WEC Energy Group, Inc.",NYSE,37.56
+XHR,20.25,19.54,3.64,3.94,20,2026-12-17,True,,,,,,,,,"Xenia Hotels & Resorts, Inc.",NYSE,2.0
+IRDM,48.46,46.73,3.71,1.51,4,2026-12-17,True,,,,,,,,,Iridium Communications Inc,NasdaqGS,5.14
+SJM,123.8,119.37,3.71,4.18,20,2026-12-17,True,,,,,,,,,The J.M. Smucker Company,NYSE,13.24
+NCLH,18.24,17.58,3.73,0.07,14,2026-12-17,True,,,handle,19.15,-4.75,27.8,15.4,7.3,Norwegian Cruise Line Holdings ,NYSE,8.38
+BEAM,28.62,27.59,3.74,-2.11,5,2026-12-17,False,,,handle,29.49,-2.95,30.4,13.2,8.7,Beam Therapeutics Inc.,NasdaqGS,2.96
+HHH,72.51,69.87,3.78,2.28,18,2026-12-17,True,,,,,,,,,Howard Hughes Holdings Inc.,NYSE,4.33
+BAM,49.91,48.07,3.82,1.4,20,2026-12-17,True,,,,,,,,,Brookfield Asset Management Inc,NYSE,79.75
+ERIE,252.87,243.54,3.83,2.59,20,2026-12-17,True,,,,,,,,,Erie Indemnity Company,NasdaqGS,13.22
+OGE,49.55,47.72,3.84,1.21,20,2026-12-17,True,,,,,,,,,OGE Energy Corp,NYSE,10.24
+ED,113.86,109.6,3.88,1.54,20,2026-12-17,True,,,,,,,,,"Consolidated Edison, Inc.",NYSE,42.26
+SPG,221.94,213.52,3.94,1.93,20,2026-12-17,True,,,,,,,,,"Simon Property Group, Inc.",NYSE,84.01
+SUPN,30.17,29.03,3.94,0.82,17,2026-12-17,True,,,,,,,,,"Supernus, Inc.",NasdaqGS,6.27
+PGR,225.81,217.22,3.95,1.83,20,2026-12-17,True,,,,,,,,,Progressive Corporation (The),NYSE,130.36
+KVYO,18.75,18.04,3.96,2.77,20,2026-12-17,True,,,,,,,,,"Klaviyo, Inc. Series A",NYSE,5.28
+ASH,71.44,68.71,3.98,3.45,20,2026-12-17,True,,,,,,,,,Ashland Inc.,NYSE,3.28
+AVNT,41.64,40.03,4.03,2.77,20,2026-12-17,True,,,,,,,,,Avient Corporation,NYSE,3.82
+PBA,49.7,47.77,4.04,1.73,19,2026-12-17,True,,,,,,,,,Pembina Pipeline Corp.,NYSE,28.9
+TDY,658.51,632.88,4.05,0.16,15,2026-12-17,True,,,,,,,,,Teledyne Technologies Incorpora,NYSE,30.32
+APPF,203.38,195.46,4.05,3.23,20,2026-12-17,True,,,,,,,,,"AppFolio, Inc.",NasdaqGM,7.21
+ULS,77.97,81.28,-4.07,-2.41,3,2026-12-17,False,,,handle,83.41,-6.52,30.6,18.4,6.5,UL Solutions Inc.,NYSE,15.74
+TDG,1251.89,1202.35,4.12,0.16,11,2026-12-17,True,,,,,,,,,Transdigm Group Incorporated,NYSE,68.34
+YOU,52.22,50.15,4.14,-0.34,20,2026-12-17,False,,,handle,58.4,-10.58,38.5,26.2,11.5,"Clear Secure, Inc.",NYSE,7.88
+VLO,347.49,333.64,4.15,4.24,17,2026-12-17,True,,,,,,,,,Valero Energy Corporation,NYSE,96.91
+J,144.41,138.63,4.17,2.57,20,2026-12-17,True,,,,,,,,,Jacobs Solutions Inc.,NYSE,16.77
+HLT,350.51,336.46,4.18,1.66,20,2026-12-17,True,,,,,,,,,Hilton Worldwide Holdings Inc.,NasdaqGS,77.99
+POOL,199.25,191.13,4.25,0.7,20,2026-12-17,True,,,,,,,,,Pool Corporation,NasdaqGS,7.12
+ANAB,51.51,53.83,-4.31,-2.74,0,2026-12-17,False,,,handle,52.59,-2.05,17.7,10.4,3.8,"AnaptysBio, Inc.",NasdaqGS,1.53
+MANU,22.68,21.74,4.33,2.31,10,2026-12-17,True,,,,,,,,,Manchester,NYSE,3.91
+TXR,47.73,45.74,4.35,0.64,15,2026-12-17,True,,,,,,,,,Torex Resources Inc.,NYSE,4.28
+PSA,323.3,309.73,4.38,1.38,20,2026-12-17,True,,,,,,,,,Public Storage,NYSE,60.41
+VIK,96.57,92.51,4.39,2.5,20,2026-12-17,True,,,handle,103.11,-6.34,27.8,17.6,9.5,Viking Holdings Ltd,NYSE,42.72
+SWK,97.67,93.54,4.42,4.52,20,2026-12-17,True,,,,,,,,,"Stanley Black & Decker, Inc.",NYSE,14.52
+WST,374.91,358.99,4.43,2.79,20,2026-12-17,True,,,,,,,,,"West Pharmaceutical Services, I",NYSE,26.12
+SWKS,78.69,75.34,4.45,2.71,20,2026-12-17,True,,,,,,,,,"Skyworks Solutions, Inc.",NasdaqGS,18.48
+TOST,32.31,30.93,4.46,2.65,20,2026-12-17,True,,,,,,,,,"Toast, Inc.",NYSE,18.77
+MGRC,122.02,116.79,4.48,1.09,19,2026-12-17,True,,,,,,,,,McGrath RentCorp,NasdaqGS,2.97
+IR,82.73,79.17,4.5,0.92,19,2026-12-17,True,,,handle,88.47,-6.49,20.6,16.8,8.6,Ingersoll Rand Inc.,NYSE,31.77
+IMAX,49.41,47.27,4.54,3.71,19,2026-12-17,True,,,,,,,,,Imax Corporation,NYSE,2.73
+SUNB,80.13,76.63,4.56,1.0,16,2026-12-17,True,,,handle,85.19,-5.94,22.5,24.0,10.3,"Sunbelt Rentals Holdings, Inc.",NYSE,32.83
+RLI,61.02,58.36,4.56,4.35,20,2026-12-17,True,,,,,,,,,RLI Corp.,NYSE,5.6
+FTV,63.63,60.85,4.57,1.15,20,2026-12-17,True,,,,,,,,,Fortive Corporation,NYSE,18.94
+TRV,377.51,361.02,4.57,3.68,20,2026-12-17,True,,,,,,,,,"The Travelers Companies, Inc.",NYSE,77.37
+CCK,117.75,112.6,4.57,2.66,20,2026-12-17,True,,,,,,,,,"Crown Holdings, Inc.",NYSE,12.72
+VRTX,528.35,505.04,4.62,2.69,20,2026-12-17,True,,,,,,,,,Vertex Pharmaceuticals Incorpor,NasdaqGS,133.96
+WM,235.2,224.81,4.62,1.21,20,2026-12-17,True,,,,,,,,,"Waste Management, Inc.",NYSE,93.52
+EMR,159.3,152.17,4.68,1.83,19,2026-12-17,True,,,,,,,,,Emerson Electric Company,NYSE,87.46
+GWW,1401.25,1338.52,4.69,2.55,20,2026-12-17,True,,,,,,,,,"W.W. Grainger, Inc.",NYSE,65.6
+CHDN,91.29,87.15,4.75,0.12,20,2026-12-17,True,,,,,,,,,"Churchill Downs, Incorporated",NasdaqGS,6.26
+HQH,21.21,20.24,4.79,1.84,16,2026-12-17,True,,,,,,,,,Tekla Healthcare Investors,NYSE,1.25
+PHG,28.2,26.89,4.86,1.47,20,2026-12-17,True,,,,,,,,,Koninklijke Philips N.V. NY Reg,NYSE,27.57
+KMX,56.29,53.67,4.89,3.06,2,2026-12-17,True,,,,,,,,,CarMax Inc,NYSE,7.99
+RLJ,12.03,11.46,4.96,5.49,20,2026-12-17,True,,,,,,,,,RLJ Lodging Trust,NYSE,1.84
+CDRE,31.29,29.81,4.98,0.86,19,2026-12-17,True,,,,,,,,,"Cadre Holdings, Inc.",NYSE,1.34
+TWST,122.3,116.4,5.07,6.28,8,2026-12-17,True,,,,,,,,,Twist Bioscience Corporation,NasdaqGS,8.34
+RCL,307.08,292.18,5.1,2.57,20,2026-12-17,True,,,,,,,,,Royal Caribbean Cruises Ltd.,NYSE,82.13
+NTRA,324.29,308.43,5.14,4.44,12,2026-12-17,True,,,,,,,,,"Natera, Inc.",NasdaqGS,47.02
+GLOP-PB,26.16,24.87,5.17,0.97,20,2026-12-17,True,,,,,,,,,GasLog Partners LP 8.200% Serie,NYSE,0.0
+HR,20.22,19.22,5.18,1.16,20,2026-12-17,True,,,handle,20.74,-2.51,21.9,18.2,3.0,Healthcare Realty Trust Incorpo,NYSE,7.02
+CHH,115.77,110.05,5.19,1.36,20,2026-12-17,True,,,,,,,,,"Choice Hotels International, In",NYSE,5.15
+IHG,173.04,164.48,5.2,2.7,20,2026-12-17,True,,,,,,,,,Intercontinental Hotels Group,NYSE,25.04
+FAST,51.84,49.27,5.21,2.35,20,2026-12-17,True,,,,,,,,,Fastenal Company,NasdaqGS,59.48
+CXW,32.04,30.44,5.25,4.84,18,2026-12-17,True,,,,,,,,,"CoreCivic, Inc.",NYSE,2.77
+MH,12.72,12.09,5.25,0.29,19,2026-12-17,True,,,,,,,,,"McGraw Hill, Inc.",NYSE,2.43
+MTCH,41.69,39.58,5.33,1.83,20,2026-12-17,True,,,,,,,,,"Match Group, Inc.",NasdaqGS,9.49
+VVV,36.6,34.73,5.37,1.8,20,2026-12-17,True,,,handle,39.52,-7.39,33.8,18.4,7.4,Valvoline Inc.,NYSE,4.62
+ARMK,58.94,55.92,5.39,3.04,19,2026-12-17,True,,,handle,60.54,-2.64,19.2,16.0,5.3,Aramark,NYSE,15.53
+MAR,398.22,377.84,5.39,2.13,20,2026-12-17,True,,,,,,,,,Marriott International,NasdaqGS,102.54
+NTAP,190.74,180.97,5.4,4.65,3,2026-12-17,True,,,,,,,,,"NetApp, Inc.",NasdaqGS,37.28
+UPS,109.16,103.56,5.41,1.76,20,2026-12-17,True,,,,,,,,,"United Parcel Service, Inc.",NYSE,92.95
+FIZZ,34.82,33.02,5.45,2.63,20,2026-12-17,True,,,,,,,,,National Beverage Corp.,NasdaqGS,3.26
+AIZ,296.31,280.99,5.45,3.91,20,2026-12-17,True,,,,,,,,,"Assurant, Inc.",NYSE,14.54
+COLM,66.54,63.08,5.48,2.85,20,2026-12-17,True,,,,,,,,,Columbia Sportswear Company,NasdaqGS,3.35
+OUT,32.42,30.73,5.49,0.95,20,2026-12-17,True,,,,,,,,,OUTFRONT Media Inc.,NYSE,5.71
+ADUS,118.69,112.49,5.51,2.93,20,2026-12-17,True,,,,,,,,,Addus HomeCare Corporation,NasdaqGS,2.21
+SNN,31.23,29.6,5.52,0.08,20,2026-12-17,True,,,,,,,,,"Smith & Nephew SNATS, Inc.",NYSE,12.96
+CNK,37.26,35.31,5.52,4.26,20,2026-12-17,True,,,,,,,,,Cinemark Holdings Inc Cinemark ,NYSE,4.32
+CALY,17.27,16.36,5.56,1.45,18,2026-12-17,True,,,handle,18.22,-5.21,30.8,17.2,6.4,Callaway Golf Company,NYSE,3.03
+VZ,48.47,45.9,5.59,0.6,20,2026-12-17,True,,,handle,49.03,-1.14,17.8,11.8,2.5,Verizon Communications Inc.,NYSE,200.89
+BJRI,62.82,59.49,5.6,5.49,20,2026-12-17,True,,,handle,66.7,-5.82,18.4,14.4,7.4,"BJ's Restaurants, Inc.",NasdaqGS,1.38
+GSAT,87.49,82.81,5.65,0.79,20,2026-12-17,True,,,,,,,,,"Globalstar, Inc.",NasdaqGS,11.34
+FDS,295.31,279.51,5.65,4.75,20,2026-12-17,True,,,,,,,,,FactSet Research Systems Inc.,NYSE,10.41
+CAR,131.56,139.48,-5.68,-9.77,6,2026-12-17,False,,,handle,144.94,-9.23,33.3,13.4,9.2,"Avis Budget Group, Inc.",NasdaqGS,4.65
+MIDD,130.55,123.51,5.7,1.67,20,2026-12-17,True,,,handle,137.5,-5.05,26.0,15.0,9.7,The Middleby Corporation,NasdaqGS,5.69
+MAIN,56.8,53.72,5.72,1.22,20,2026-12-17,True,,,,,,,,,Main Street Capital Corporation,NYSE,5.33
+PSX,241.44,228.37,5.72,4.7,20,2026-12-17,True,,,,,,,,,Phillips 66,NYSE,94.18
+MDT,93.39,88.34,5.72,2.49,20,2026-12-17,True,,,,,,,,,Medtronic plc.,NYSE,114.53
+TM,202.36,191.35,5.75,1.2,20,2026-12-17,True,,,,,,,,,Toyota Motor Corporation,NYSE,237.43
+BEKE,18.09,17.1,5.77,0.93,20,2026-12-17,True,,,,,,,,,KE Holdings Inc,NYSE,19.81
+SONY,25.02,23.65,5.79,3.4,20,2026-12-17,True,,,,,,,,,Sony Group Corporation,NYSE,145.58
+PAG,212.37,200.73,5.8,3.46,20,2026-12-17,True,,,,,,,,,"Penske Automotive Group, Inc.",NYSE,13.94
+EAT,206.44,195.09,5.82,4.54,19,2026-12-17,True,,,,,,,,,"Brinker International, Inc.",NYSE,8.58
+LMT,582.65,550.5,5.84,2.03,20,2026-12-17,True,,,handle,627.11,-7.09,26.9,38.6,7.8,Lockheed Martin Corporation,NYSE,134.59
+MHK,133.01,125.53,5.96,4.5,20,2026-12-17,True,,,,,,,,,"Mohawk Industries, Inc.",NYSE,7.73
+EHC,126.56,119.37,6.03,3.36,20,2026-12-17,True,,,,,,,,,Encompass Health Corporation,NYSE,12.42
+LTC,42.92,40.48,6.04,1.86,20,2026-12-17,True,,,,,,,,,"LTC Properties, Inc.",NYSE,2.41
+AWI,176.81,166.7,6.07,0.8,20,2026-12-17,True,,,handle,185.68,-4.78,16.8,15.2,7.6,Armstrong World Industries Inc,NYSE,7.4
+TEVA,39.34,37.09,6.08,1.92,20,2026-12-17,True,,,,,,,,,Teva Pharmaceutical Industries ,NYSE,45.9
+BRO,71.37,67.25,6.12,2.82,20,2026-12-17,True,,,,,,,,,"Brown & Brown, Inc.",NYSE,23.67
+SIGI,99.29,93.55,6.14,3.0,20,2026-12-17,True,,,,,,,,,"Selective Insurance Group, Inc.",NasdaqGS,5.86
+AMG,385.46,363.14,6.15,3.33,20,2026-12-17,True,,,,,,,,,"Affiliated Managers Group, Inc.",NYSE,9.52
+OMC,85.7,80.74,6.15,2.59,20,2026-12-17,True,,,,,,,,,Omnicom Group Inc.,NYSE,23.38
+HRB,46.86,44.12,6.21,4.99,20,2026-12-17,True,,,,,,,,,"H&R Block, Inc.",NYSE,5.7
+FNV,251.14,236.4,6.23,0.89,18,2026-12-17,True,,,handle,271.67,-7.56,29.2,39.6,9.2,Franco-Nevada Corporation,NYSE,48.45
+RHP,133.74,125.88,6.24,3.66,20,2026-12-17,True,,,,,,,,,"Ryman Hospitality Properties, I",NYSE,9.23
+SIG,102.49,96.45,6.26,2.49,20,2026-12-17,True,,,,,,,,,Signet Jewelers Limited,NYSE,3.8
+KO,92.79,87.31,6.28,2.96,20,2026-12-17,True,,,,,,,,,Coca-Cola Company (The),NYSE,399.17
+LYV,188.12,176.93,6.32,2.2,20,2026-12-17,True,,,,,,,,,"Live Nation Entertainment, Inc.",NYSE,44.34
+AWR,89.52,84.19,6.33,2.18,20,2026-12-17,True,,,,,,,,,American States Water Company,NYSE,3.55
+MO,75.76,71.21,6.39,1.82,20,2026-12-17,True,,,,,,,,,"Altria Group, Inc.",NYSE,126.02
+SHO,12.41,11.66,6.46,3.82,20,2026-12-17,True,,,,,,,,,"Sunstone Hotel Investors, Inc. ",NYSE,2.19
+CUBE,43.23,40.6,6.47,1.83,20,2026-12-17,True,,,,,,,,,CubeSmart,NYSE,9.7
+ECL,298.8,280.65,6.47,2.18,20,2026-12-17,True,,,,,,,,,Ecolab Inc.,NYSE,83.8
+RCI,36.4,34.19,6.47,0.28,19,2026-12-17,True,,,,,,,,,"Rogers Communication, Inc.",NYSE,19.66
+BTSG,67.84,63.7,6.5,3.39,20,2026-12-17,True,,,,,,,,,"BrightSpring Health Services, I",NasdaqGS,13.5
+TRGP,298.92,280.66,6.51,2.4,20,2026-12-17,True,,,,,,,,,"Targa Resources, Inc.",NYSE,64.11
+RRC,44.9,42.14,6.55,2.3,20,2026-12-17,True,,,,,,,,,Range Resources Corporation,NYSE,10.49
+NATL,49.34,46.3,6.57,1.32,20,2026-12-17,True,,,,,,,,,NCR Atleos Corporation,NYSE,3.65
+HMC,33.02,30.98,6.58,4.15,20,2026-12-17,True,,,,,,,,,"Honda Motor Company, Ltd.",NYSE,42.85
+MSCI,630.51,591.39,6.61,1.41,20,2026-12-17,True,,,,,,,,,MSCI Inc.,NYSE,45.08
+DNLI,23.22,21.77,6.66,1.42,13,2026-12-17,True,,,,,,,,,Denali Therapeutics Inc.,NasdaqGS,3.72
+COST,1019.7,955.88,6.68,1.29,20,2026-12-17,True,,,,,,,,,Costco Wholesale Corporation,NasdaqGS,452.54
+GILD,154.56,144.86,6.69,3.62,20,2026-12-17,True,,,,,,,,,"Gilead Sciences, Inc.",NasdaqGS,191.71
+HALO,101.96,95.55,6.7,4.54,19,2026-12-17,True,,,,,,,,,"Halozyme Therapeutics, Inc.",NasdaqGS,11.62
+SMPL,12.25,11.48,6.71,-0.06,20,2026-12-17,False,,,handle,13.22,-7.34,29.2,20.6,10.4,The Simply Good Foods Company,NasdaqCM,1.07
+SBH,16.99,15.92,6.72,3.36,20,2026-12-17,True,,,,,,,,,"Sally Beauty Holdings, Inc. (Na",NYSE,1.56
+MMSI,86.97,81.4,6.85,3.64,20,2026-12-17,True,,,,,,,,,"Merit Medical Systems, Inc.",NasdaqGS,5.21
+KRYS,357.25,334.31,6.86,2.58,17,2026-12-17,True,,,,,,,,,"Krystal Biotech, Inc.",NasdaqGS,10.59
+BAX,25.5,23.86,6.87,4.87,20,2026-12-17,True,,,,,,,,,Baxter International Inc.,NYSE,13.19
+HOG,29.19,27.31,6.89,4.16,19,2026-12-17,True,,,,,,,,,"Harley-Davidson, Inc.",NYSE,2.95
+SPGI,453.98,424.47,6.95,1.74,20,2026-12-17,True,,,,,,,,,S&P Global Inc.,NYSE,131.61
+MD,28.6,26.73,6.98,3.54,20,2026-12-17,True,,,,,,,,,"Pediatrix Medical Group, Inc.",NYSE,2.23
+CMCSA,25.54,23.86,7.02,-0.46,20,2026-12-17,False,,,handle,27.31,-6.48,22.9,14.4,6.5,Comcast Corporation,NasdaqGS,90.69
+SKWD,61.7,57.56,7.19,4.21,20,2026-12-17,False,,,handle,65.04,-5.14,19.5,15.2,8.2,Skyward Specialty Insurance Gro,NasdaqGS,2.74
+LDOS,134.74,125.26,7.57,-0.65,17,2026-12-17,False,,,handle,142.84,-5.67,22.1,15.8,6.6,"Leidos Holdings, Inc.",NYSE,16.44
+CR,222.64,206.95,7.58,2.53,19,2026-12-17,False,,,handle,229.53,-3.0,19.1,18.2,6.5,Crane Company,NYSE,12.88
+APG,44.97,41.51,8.33,-0.46,20,2026-12-17,False,,,handle,48.24,-6.78,25.6,30.6,10.6,APi Group Corporation,NYSE,19.12
+FOXA,68.48,63.14,8.47,0.83,20,2026-12-17,False,,,handle,71.03,-3.59,12.5,14.6,3.6,Fox Corporation,NasdaqGS,38.89
+BMRN,65.34,60.19,8.56,2.69,20,2026-12-17,False,,,handle,68.86,-5.11,18.8,11.8,6.0,BioMarin Pharmaceutical Inc.,NasdaqGS,12.66
+TSN,62.32,57.16,9.03,-0.25,20,2026-12-17,False,,,handle,64.58,-3.5,25.3,28.0,4.5,"Tyson Foods, Inc.",NYSE,21.47
+AERO,17.54,16.03,9.39,1.18,17,2026-12-17,False,,,handle,17.91,-2.07,27.6,21.4,11.2,"Grupo Aeromexico, S.A.B. de C.V",NYSE,2.73
+KR,67.38,61.6,9.39,0.5,20,2026-12-17,False,,,handle,70.88,-4.94,24.3,32.2,6.6,Kroger Company (The),NYSE,39.28
+VRSK,204.88,187.28,9.4,2.22,20,2026-12-17,False,,,handle,212.26,-3.48,23.2,15.4,7.5,"Verisk Analytics, Inc.",NasdaqGS,26.28
+LBTYB,13.9,12.7,9.45,-3.09,5,2026-12-17,False,,,breakout,13.45,3.35,19.5,13.4,8.3,Liberty Global Ltd.,NasdaqGS,4.62
+SARO,28.49,26.02,9.51,1.59,20,2026-12-17,False,,,handle,29.71,-4.11,36.3,16.8,4.1,"StandardAero, Inc.",NYSE,9.35
+ITRI,100.49,91.64,9.66,2.21,20,2026-12-17,False,,,handle,105.98,-5.18,23.2,18.0,7.5,"Itron, Inc.",NasdaqGS,4.41
+BEP,34.73,31.63,9.81,0.06,14,2026-12-17,False,,,breakout,34.45,0.8,21.0,23.0,2.9,Brookfield Renewable Partners L,NYSE,23.74
+ATI,209.6,190.67,9.93,2.53,13,2026-12-17,False,,,handle,210.19,-0.28,32.3,16.0,5.0,ATI Inc.,NYSE,28.47
+GXO,55.19,50.11,10.13,0.59,20,2026-12-17,False,,,handle,59.83,-7.76,25.5,31.6,9.7,"GXO Logistics, Inc.",NYSE,6.24
+TLN,389.58,351.91,10.7,0.06,17,2026-12-17,False,,,handle,398.27,-2.18,29.5,19.8,10.1,Talen Energy Corporation,NasdaqGS,16.95
+COR,349.36,315.05,10.89,2.66,20,2026-12-17,False,,,handle,363.36,-3.85,32.2,39.0,3.9,"Cencora, Inc.",NYSE,66.51
+WMG,32.53,29.25,11.23,1.57,20,2026-12-17,False,,,handle,33.8,-3.74,28.3,27.0,3.7,Warner Music Group Corp.,NasdaqGS,17.11
+CAE,28.7,25.72,11.58,1.27,20,2026-12-17,False,,,handle,30.03,-4.43,25.1,38.8,5.5,CAE Inc,NasdaqGS,9.17
+DPZ,361.44,322.53,12.06,1.01,20,2026-12-17,False,,,handle,367.91,-1.76,20.0,17.8,2.1,Domino's Pizza Inc,NasdaqGS,11.89
+CSCO,125.22,111.66,12.15,1.85,9,2026-12-17,False,,,breakout,120.57,3.86,23.4,8.4,3.7,"Cisco Systems, Inc.",NasdaqGS,493.67
+AMTM,24.19,21.57,12.16,-0.9,17,2026-12-17,False,,,handle,25.7,-5.88,34.8,31.4,5.9,"Amentum Holdings, Inc.",NYSE,5.92
+NRP,117.12,104.21,12.39,0.8,20,2026-12-17,False,,,handle,119.41,-1.92,22.9,32.4,6.5,Natural Resource Partners LP Li,NYSE,1.55
+BCO,123.63,109.5,12.9,1.96,20,2026-12-17,False,,,handle,128.53,-3.81,31.9,39.2,4.2,Brinks Company (The),NYSE,5.09
+EE,40.94,36.23,13.02,1.17,15,2026-12-17,False,,,breakout,39.18,4.49,21.6,12.6,5.4,"Excelerate Energy, Inc.",NYSE,4.62
+ULTA,620.21,548.75,13.02,2.58,20,2026-12-17,False,,,handle,673.89,-7.97,35.2,39.0,11.1,"Ulta Beauty, Inc.",NasdaqGS,26.04
+PRG,43.57,38.5,13.17,3.36,20,2026-12-17,False,,,handle,44.83,-2.81,35.5,17.2,4.7,"PROG Holdings, Inc.",NYSE,1.7
+HCA,483.7,426.62,13.38,1.1,20,2026-12-17,False,,,handle,510.95,-5.33,33.6,35.0,10.7,"HCA Healthcare, Inc.",NYSE,101.04
+MDLN,41.94,36.91,13.62,-1.35,19,2026-12-17,False,,,handle,42.16,-0.52,24.7,14.0,12.1,Medline Inc.,NasdaqGS,54.93
+DG,140.44,123.58,13.64,2.44,20,2026-12-17,False,,,breakout,139.56,0.63,34.6,39.0,3.5,Dollar General Corporation,NYSE,30.67
+CLX,108.75,95.25,14.18,2.72,20,2026-12-17,False,,,handle,114.94,-5.39,35.2,39.4,5.4,Clorox Company (The),NYSE,13.17
+YUMC,51.5,45.08,14.23,1.35,20,2026-12-17,False,,,handle,52.94,-2.72,25.2,36.8,2.8,"Yum China Holdings, Inc.",NYSE,17.18
+HTHT,51.81,45.28,14.42,1.23,20,2026-12-17,False,,,handle,54.88,-5.59,26.8,29.2,7.1,H World Group Limited,NasdaqGS,16.34
+FTNT,179.48,156.33,14.81,5.63,11,2026-12-17,False,,,handle,184.56,-2.75,39.0,8.2,8.8,"Fortinet, Inc.",NasdaqGS,131.87
+ERAS,19.21,15.99,20.14,2.81,17,2026-12-17,False,,,breakout,19.1,0.58,31.9,13.8,9.8,"Erasca, Inc.",NasdaqGS,7.21
+VSTS,17.05,14.05,21.34,5.74,20,2026-12-17,False,,,breakout,16.53,3.15,26.5,19.6,4.3,Vestis Corporation,NYSE,2.25
+BBIO,92.11,75.52,21.96,3.12,20,2026-12-17,False,,,breakout,91.12,1.09,29.8,19.8,5.7,"BridgeBio Pharma, Inc.",NasdaqGS,17.94
+GPGI,16.94,13.57,24.87,0.37,18,2026-12-17,False,,,breakout,16.18,4.7,31.7,16.6,3.2,"GPGI, Inc.",NYSE,4.91
