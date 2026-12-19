@@ -18,6 +18,8 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 import yfinance as yf
+
+import patterns as PT
 from yfinance import EquityQuery as Q
 
 # ============================== CONFIG ==============================
@@ -45,6 +47,7 @@ HANDLE_MAX_DEPTH = 15.0   # % pullback in the handle
 PRIOR_UPTREND = 20.0      # % rise into the left rim (within the 120 days before it)
 BREAKOUT_DAYS = 5         # a breakout this many days old still counts
 BREAKOUT_MAX = 5.0        # % above the pivot - higher counts as "extended" and is dropped
+PATTERNS_ENABLED = True   # the other chart patterns - settings are in patterns.py
 # ====================================================================
 
 OUT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
@@ -121,8 +124,12 @@ def load_universe() -> pd.DataFrame:
 
 
 # ------------------------------------------------------------ prices
+VOLUMES = {}   # ticker -> daily volume series (filled by download_closes)
+
+
 def download_closes(tickers, chunk=100):
     out = {}
+    today = dt.datetime.now(ZoneInfo("America/New_York")).date()
     for i in range(0, len(tickers), chunk):
         batch = tickers[i:i + chunk]
         for attempt in range(3):
@@ -142,6 +149,11 @@ def download_closes(tickers, chunk=100):
                 if isinstance(s, pd.DataFrame):
                     s = s.iloc[:, 0]
                 out[t] = s
+                v = data[t]["Volume"] if len(batch) > 1 else data["Volume"]
+                if isinstance(v, pd.DataFrame):
+                    v = v.iloc[:, 0]
+                v = v.dropna()
+                VOLUMES[t] = v[v.index.date < today]          # completed days only
             except KeyError:
                 pass
         log(f"  prices: {min(i + chunk, len(tickers))} / {len(tickers)}")
@@ -296,11 +308,23 @@ def scan(uni, closes, pm_info=None):
             continue
         sma_ok = MIN_DIST <= m["Dist_%"] <= MAX_DIST and m["Slope_%"] >= MIN_SLOPE
         ch = cup_handle(s) if CH_ENABLED else None
-        if sma_ok or ch:
+        pats = []
+        if ch:
+            pats.append({"k": "ch", "s": "setup" if ch["CH"] == "handle" else "breakout",
+                         "lv": ch["CH_Pivot"], "d": ch["CH_PivotDist_%"],
+                         "tg": round(ch["CH_Pivot"] * (1 + ch["CH_Depth_%"] / 100), 2),
+                         "info": f"ספל {ch['CH_Weeks']} שבועות בעומק {ch['CH_Depth_%']}% · ידית {ch['CH_Handle_%']}%"})
+        if PATTERNS_ENABLED:
+            try:
+                pats += PT.find_patterns(s)
+            except Exception as e:
+                log(f"  patterns failed for {t}: {e}")
+        if sma_ok or pats:
             pm = {}
             if t in pm_info:
                 pm = {"PM": True, "PM_Chg_%": round((pm_info[t][0] / pm_info[t][1] - 1) * 100, 2)}
-            rows.append({"Ticker": t, **m, "SMA_OK": sma_ok, **(ch or {}), **pm})
+            rows.append({"Ticker": t, **m, "SMA_OK": sma_ok, **(ch or {}), **pm,
+                         "PT": json.dumps(pats, ensure_ascii=False), "VR": PT.volume_ratio(VOLUMES.get(t))})
     res = pd.DataFrame(rows)
     if res.empty:
         return res
@@ -335,13 +359,17 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int,
             "cp": nz(r.get("CH_Pivot")), "cpd": nz(r.get("CH_PivotDist_%")), "cdp": nz(r.get("CH_Depth_%")),
             "cw": nz(r.get("CH_Weeks")), "chd": nz(r.get("CH_Handle_%")),
             "pm": nz(r.get("PM_Chg_%")) if nz(r.get("PM"), False) else None,
+            "pt": json.loads(r["PT"]) if isinstance(r.get("PT"), str) else [],
+            "vr": nz(r.get("VR")),
         })
     if pm_time:
         price_note = (f"מחירים עדכניים עד {ltr(pm_time)} שעון ניו יורק ל-{n_pm:,} מניות שנסחרו היום; "
                       f"לשאר - מחיר הסגירה האחרון")
     else:
         price_note = f"מחירים: סגירה של {html.escape(str(data_date))} (אין עדיין מסחר היום)"
-    n_ch = sum(1 for r in records if r["ch"])
+    n_ch = sum(1 for r in records if r["pt"])
+    pnames = json.dumps(PT.NAMES, ensure_ascii=False)
+    pat_opts = "".join(f'<option value="{k}">{html.escape(v)}</option>' for k, v in PT.NAMES.items())
     n_sma = sum(1 for r in records if r["ok"])
     payload = json.dumps(records, ensure_ascii=False)
     params = (f"מחיר מעל {ltr(f'${MIN_PRICE:g}')} · שווי שוק מעל {ltr(f'${MIN_MCAP/1e9:g}B')} · "
@@ -349,7 +377,9 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int,
               f"שיפוע SMA ב-{SLOPE_DAYS} ימים: לפחות {ltr(f'{MIN_SLOPE:g}%')}<br>"
               f"ספל וידית: ספל של {CUP_MIN_DAYS // 5}-{CUP_MAX_DAYS // 5} שבועות בעומק {ltr(f'{CUP_MIN_DEPTH:g}%')} עד {ltr(f'{CUP_MAX_DEPTH:g}%')} · "
               f"ידית של {HANDLE_MIN_DAYS}-{HANDLE_MAX_DAYS} ימים בירידה של עד {ltr(f'{HANDLE_MAX_DEPTH:g}%')} · "
-              f"\"פריצה\" = סגירה מעל נקודת הפריצה ב-{BREAKOUT_DAYS} הימים האחרונים (עד {ltr(f'+{BREAKOUT_MAX:g}%')})")
+              f"\"פריצה\" = סגירה מעל נקודת הפריצה ב-{BREAKOUT_DAYS} הימים האחרונים (עד {ltr(f'+{BREAKOUT_MAX:g}%')})<br>"
+              f"תבניות גרף: \"לפני פריצה\" = התבנית הושלמה והמחיר עד {ltr(f'{PT.NEAR_PCT:g}%')} מתחת לקו הפריצה · "
+              f"\"פריצה\" = סגירה מעל הקו ב-{PT.BREAKOUT_DAYS} הימים האחרונים (עד {ltr(f'+{PT.BREAKOUT_MAX:g}%')}) · זיהוי לפי מחירי סגירה יומיים")
     return f"""<!DOCTYPE html>
 <html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -386,6 +416,8 @@ a{{color:var(--acc);text-decoration:none;font-weight:600}}
 .cnt{{color:var(--mut);font-size:13px;margin-inline-start:auto}}
 tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 .ch{{border-radius:6px;padding:1px 7px;font-size:12px;margin-inline-end:6px}}.ch.handle{{background:#422006;color:#fde68a}}.ch.breakout{{background:#14532d;color:#bbf7d0}}
+.ch.setup{{background:#422006;color:#fde68a}}td.pts{{white-space:normal;min-width:150px;max-width:300px}}.pt{{white-space:nowrap;display:inline-block;margin:1px 0}}
+.pinfo{{padding:8px 12px;border-bottom:1px solid var(--line);font-size:13px;line-height:1.7;max-height:150px;overflow-y:auto}}.pinfo .pi{{color:var(--mut);font-size:12px}}
 .ext{{font-size:12px;margin-inline-start:6px;opacity:.7}}
 .btn.sm{{padding:5px 10px;font-size:13px}}.btn.ghost{{background:transparent;border:1px solid var(--line);color:var(--mut)}}
 .btn:disabled{{opacity:.4;cursor:default;filter:none}}.btn.on{{background:#14532d;color:#bbf7d0}}
@@ -402,14 +434,15 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · {price_note} · מתעדכן אוטומטית כל חצי שעה בימי מסחר, מפתיחת הטרום מסחר ועד הסגירה (רענון עם Ctrl+F5)<br>{params}</div>
 <div class="stats">
 <div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
-<div class="stat"><b>{n_ch}</b><span>ספל וידית</span></div>
+<div class="stat"><b>{n_ch}</b><span>בתבנית גרף</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
 <div class="stat"><b>{n_universe:,}</b><span>מניות נסרקו</span></div>
 <div class="stat"><b>{n_pm:,}</b><span>עם מחיר מהיום</span></div>
 </div>
 <div class="bar">
-<label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="ch">ספל וידית</option><option value="both">ספל וידית + ליד SMA150</option></select></label>
-<label id="chl" style="display:none">מצב <select id="chs"><option value="">ידית + פריצה</option><option value="handle">רק ידית (לפני פריצה)</option><option value="breakout">רק פריצה</option></select></label>
+<label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="all">כל התבניות</option><optgroup label="תבנית גרף">{pat_opts}</optgroup></select></label>
+<label class="patf" style="display:none">מצב <select id="chs"><option value="">לפני פריצה + פריצה</option><option value="setup">רק לפני פריצה</option><option value="breakout">רק פריצה</option></select></label>
+<label class="patf" style="display:none"><input type="checkbox" id="andsma"> וגם ליד SMA150</label>
 <input id="q" placeholder="חיפוש סימול / שם">
 <label><input type="checkbox" id="onlyNew"> רק חדשות</label>
 <label class="smaf">שיפוע מינימלי <select id="slope"><option value="-99">הכל</option><option value="1">1%+</option><option value="3">3%+</option><option value="5">5%+</option></select></label>
@@ -419,14 +452,15 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 </div>
 <div class="layout"><div class="tbl"><table><thead><tr>
 <th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="pm" title="שינוי היום (כולל טרום מסחר) מול הסגירה האחרונה">היום %</th><th data-k="s">SMA150</th>
-<th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="cpd" title="מרחק המחיר מנקודת הפריצה של הידית">ספל וידית</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
+<th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="pd" title="תבניות גרף שזוהו ומרחק המחיר מקו הפריצה (העבר עכבר לפרטים)">תבניות</th><th data-k="vr" title="נפח המסחר ביום המסחר האחרון ביחס לממוצע 50 הימים">נפח ×</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
 </tr></thead><tbody id="tb"></tbody></table></div>
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
+<div id="pinfo" class="pinfo" style="display:none"></div>
 <div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div>
 <div class="wl"><div class="wl-h"><b>הרשימה שלי (<span id="wlc">0</span>)</b><span><button class="btn sm" id="wlx" type="button">ייצוא ל-TradingView</button> <button class="btn sm ghost" id="wlclr" type="button">נקה</button></span></div>
 <div class="wl-i" id="wli"></div></div></div>
 </div>
-<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · "סריקה" מחליף בין רשימת SMA150 לתבנית ספל וידית · עמודת "ספל וידית" מציגה ידית (לפני פריצה) או פריצה ואת המרחק מנקודת הפריצה (העבר עכבר לפרטים) · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
+<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · "סריקה" מחליף בין רשימת SMA150 לתבניות הגרף (כל התבניות או תבנית אחת) · עמודת "תבניות" מציגה כל תבנית שזוהתה - צהוב = לפני פריצה, ירוק = פריצה - ואת המרחק מקו הפריצה (העבר עכבר או לחץ על השורה לקו הפריצה והיעד הטכני) · "נפח ×" = נפח המסחר של יום המסחר האחרון ביחס לממוצע 50 יום (ירוק מ-1.5 ומעלה) · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://s3.tradingview.com/tv.js"></script>
@@ -441,28 +475,34 @@ function render(){{
  const on=document.getElementById("onlyNew").checked;
  const ms=+document.getElementById("slope").value;
  const [lo,hi]=document.getElementById("dist").value.split(",").map(Number);
- const mode=document.getElementById("mode").value,chs=document.getElementById("chs").value;
- document.getElementById("chl").style.display=mode==="sma"?"none":"";
- document.querySelectorAll(".smaf").forEach(l=>l.style.display=mode==="ch"?"none":"");
- const smaPass=x=>x.ok&&x.sl>=ms&&x.d>=lo&&x.d<=hi, chPass=x=>x.ch&&(!chs||x.ch===chs);
+ const mode=document.getElementById("mode").value,chs=document.getElementById("chs").value,andsma=document.getElementById("andsma").checked;
+ const isPat=mode!=="sma";
+ document.querySelectorAll(".patf").forEach(l=>l.style.display=isPat?"":"none");
+ document.querySelectorAll(".smaf").forEach(l=>l.style.display=(!isPat||andsma)?"":"none");
+ const smaPass=x=>x.ok&&x.sl>=ms&&x.d>=lo&&x.d<=hi;
+ const pats=x=>x.pt.filter(p=>(mode==="all"||p.k===mode)&&(!chs||p.s===chs));
+ D.forEach(x=>{{const m=isPat?pats(x):x.pt;x._pts=m;x.pd=m.length?m.reduce((a,p)=>Math.abs(p.d)<Math.abs(a)?p.d:a,m[0].d):null}});
  let r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
-  (mode==="sma"?smaPass(x):mode==="ch"?chPass(x):smaPass(x)&&chPass(x)));
- r.sort((a,b)=>{{let A=a[sk],B=b[sk];if(sk==="d"){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
+  (isPat?(x._pts.length&&(!andsma||smaPass(x))):smaPass(x)));
+ r.sort((a,b)=>{{let A=a[sk],B=b[sk];if((sk==="d"||sk==="pd")&&A!=null&&B!=null){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
- if(!r.length){{tb.innerHTML='<tr><td colspan="11" class="empty">אין תוצאות</td></tr>';return}}
+ if(!r.length){{tb.innerHTML='<tr><td colspan="12" class="empty">אין תוצאות</td></tr>';return}}
  tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{inWL(x.t)?'<span class="star" title="ברשימה שלי">★</span>':''}}${{x.new?'<span class="badge">חדש</span>':''}}</td>
  <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num ${{x.pm==null?'':x.pm>=0?'pos':'neg'}}">${{x.pm==null?'<span style="color:var(--mut)">-</span>':f(x.pm)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
- <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num ${{x.sl>=0?'pos':'neg'}}">${{f(x.sl)}}</td><td class="num">${{x.a}}</td><td>${{chCell(x)}}</td>
+ <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num ${{x.sl>=0?'pos':'neg'}}">${{f(x.sl)}}</td><td class="num">${{x.a}}</td><td class="pts">${{patCell(x)}}</td><td class="num ${{x.vr>=1.5?'pos':''}}">${{x.vr==null?'':x.vr.toFixed(1)}}</td>
  <td class="num">${{x.m.toFixed(1)}}</td><td>${{x.x}}</td></tr>`).join("");
 }}
-const CHN={{handle:"ידית",breakout:"פריצה"}};
-function chCell(x){{if(!x.ch)return "";const tip=`נקודת פריצה ${{x.cp.toFixed(2)}} · ספל ${{x.cw}} שבועות, עומק ${{x.cdp}}% · ידית ${{x.chd}}%`;
- return `<span title="${{tip}}"><span class="ch ${{x.ch}}">${{CHN[x.ch]}}</span><bdi dir="ltr">${{f(x.cpd)}}%</bdi></span>`}}
+const PN={pnames};const SN={{setup:"לפני פריצה",breakout:"פריצה"}};
+function ptip(p){{return `${{PN[p.k]}} · ${{SN[p.s]}} · קו פריצה ${{p.lv.toFixed(2)}} (${{f(p.d)}}%) · יעד טכני ${{p.tg.toFixed(2)}} · ${{p.info}}`}}
+function patCell(x){{const m=x._pts||x.pt;if(!m.length)return "";
+ return m.map(p=>`<span class="pt" title="${{ptip(p)}}"><span class="ch ${{p.s}}">${{PN[p.k]}}</span><bdi dir="ltr">${{f(p.d)}}%</bdi></span>`).join(" ")}}
+function showInfo(x){{const el=document.getElementById("pinfo");if(!x.pt.length){{el.style.display="none";return}}
+ el.style.display="";el.innerHTML=x.pt.map(p=>`<div><span class="ch ${{p.s}}">${{PN[p.k]}} · ${{SN[p.s]}}</span> קו פריצה <b dir="ltr">${{p.lv.toFixed(2)}}</b> (<bdi dir="ltr">${{f(p.d)}}%</bdi>) · יעד <b dir="ltr">${{p.tg.toFixed(2)}}</b><br><span class="pi">${{p.info}}</span></div>`).join("")}}
 function tvSym(x){{const e=x.x||"";const p=e.startsWith("Nasdaq")?"NASDAQ:":e==="NYSE"?"NYSE:":e.includes("American")?"AMEX:":"";return p+x.tv}}
 function show(x){{
  selT=x.t;document.querySelectorAll("#tb tr").forEach(tr=>tr.classList.toggle("sel",tr.dataset.t===x.t));
  document.getElementById("cs").textContent=x.t;document.getElementById("cn").textContent=x.n;
- updAdd();
+ updAdd();showInfo(x);
  const a=document.getElementById("ctv");a.href="https://www.tradingview.com/chart/?symbol="+tvSym(x);a.style.display="";
  const c=document.getElementById("chart");c.innerHTML="";
  if(!window.TradingView){{c.innerHTML='<div class="hint">הגרף לא נטען. אפשר לפתוח ב-TradingView בקישור למעלה.</div>';return}}
@@ -499,17 +539,19 @@ document.getElementById("wlx").onclick=()=>{{
 drawWL();
 tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
- const H=["סימול","שם","מחיר","היום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","ספל וידית","נקודת פריצה","מרחק מפריצה %","עומק ספל %","שבועות ספל","עומק ידית %"];
- const rows=cur.map(x=>[x.t,x.n,x.p,x.pm??"",x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.ch?CHN[x.ch]:"",x.cp??"",x.cpd??"",x.cdp??"",x.cw??"",x.chd??""]);
+ const H=["סימול","שם","מחיר","היום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","נפח ×","תבניות","קו פריצה","מרחק מקו פריצה %","יעד טכני","פרטי תבנית"];
+ const rows=cur.map(x=>[x.t,x.n,x.p,x.pm??"",x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.vr??"",(x._pts||x.pt).map(p=>PN[p.k]+" ("+SN[p.s]+")").join(", "),
+  (x._pts||x.pt).map(p=>p.lv).join(", "),(x._pts||x.pt).map(p=>p.d).join(", "),(x._pts||x.pt).map(p=>p.tg).join(", "),(x._pts||x.pt).map(p=>p.info).join(" | ")]);
  const fn="sma150_"+DATA_DATE;
- if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,8,9,9,11,12,11,12,6,10,11,13,10,10,10].map(w=>({{wch:w}}));
+ if(window.XLSX){{const ws=XLSX.utils.aoa_to_sheet([H,...rows]);ws["!cols"]=[8,32,9,8,9,9,11,12,11,12,6,7,30,12,14,12,50].map(w=>({{wch:w}}));
   const wb=XLSX.utils.book_new();wb.Workbook={{Views:[{{RTL:true}}]}};XLSX.utils.book_append_sheet(wb,ws,"SMA150");XLSX.writeFile(wb,fn+".xlsx");return}}
  const esc=v=>{{v=String(v);return /[",\\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}};
  const blob=new Blob(["\\ufeff"+[H,...rows].map(r=>r.map(esc).join(",")).join("\\n")],{{type:"text/csv;charset=utf-8"}});
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=fn+".csv";a.click();
 }};
 document.querySelectorAll("th").forEach(th=>th.onclick=()=>{{const k=th.dataset.k;asc=sk===k?!asc:true;sk=k;render()}});
-["q","onlyNew","slope","dist","mode","chs"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+["q","onlyNew","slope","dist","chs","andsma"].forEach(id=>document.getElementById(id).addEventListener("input",render));
+document.getElementById("mode").addEventListener("input",e=>{{const pat=e.target.value!=="sma";if(pat&&sk==="d"){{sk="pd";asc=true}}if(!pat&&sk==="pd"){{sk="d";asc=true}}render()}});
 render();
 </script></body></html>"""
 
