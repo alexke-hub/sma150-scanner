@@ -53,7 +53,7 @@ MS,Morgan Stanley,NYSE,262.92
 SHEL,Shell PLC,NYSE,262.24
 IBM,International Business Machines,NYSE,261.4
 CAT,"Caterpillar, Inc.",NYSE,261.34
-HSBC,"HSBC Holdings, plc.",NYSE,259.4
+HSBC,"HSBC Holdings, plc.",NYSE,259.39
 AMAT,"Applied Materials, Inc.",NasdaqGS,258.38
 AMGN,Amgen Inc.,NasdaqGS,257.23
 NFLX,"Netflix, Inc.",NasdaqGS,252.66
@@ -403,7 +403,7 @@ EL,"Estee Lauder Companies, Inc. (T",NYSE,39.0
 FOXA,Fox Corporation,NasdaqGS,38.86
 CBRE,CBRE Group Inc,NYSE,38.81
 MLM,"Martin Marietta Materials, Inc.",NYSE,38.78
-SYY,Sysco Corporation,NYSE,38.72
+SYY,Sysco Holdings Corporation,NYSE,38.72
 NTAP,"NetApp, Inc.",NasdaqGS,38.71
 AIG,"American International Group, I",NYSE,38.61
 TER,"Teradyne, Inc.",NasdaqGS,38.33
@@ -2345,7 +2345,7 @@ GLOP-PC,GasLog Partners LP 8.500% Serie,NYSE,0.0
 IART,Integra LifeSciences Holdings C,NasdaqGS,1.05
 CODI,D/B/A Compass Diversified Holdi,NYSE,1.05
 GNK,Genco Shipping & Trading Limite,NYSE,1.05
-LIS,LIS Technologies Inc. Common Stock,NasdaqCM,1.05
+LIS,LIS Technologies Inc.,NasdaqCM,1.05
 LQDT,"Liquidity Services, Inc.",NasdaqGS,1.04
 AORT,"Artivion, Inc.",NYSE,1.04
 AHL-PD,Aspen Insurance Holdings Limite,NYSE,0.0
