@@ -372,6 +372,7 @@ def build_html(res: pd.DataFrame, prev: set, n_universe: int, n_priced: int,
     pat_opts = "".join(f'<option value="{k}">{html.escape(v)}</option>' for k, v in PT.NAMES.items())
     n_sma = sum(1 for r in records if r["ok"])
     payload = json.dumps(records, ensure_ascii=False)
+    repo = os.environ.get("GITHUB_REPOSITORY", "alexke-hub/sma150-scanner")
     params = (f"מחיר מעל {ltr(f'${MIN_PRICE:g}')} · שווי שוק מעל {ltr(f'${MIN_MCAP/1e9:g}B')} · "
               f"מרחק מ-SMA{SMA_LEN}: בין {ltr(f'{MIN_DIST:g}%')} ל-{ltr(f'+{MAX_DIST:g}%')} · "
               f"שיפוע SMA ב-{SLOPE_DAYS} ימים: לפחות {ltr(f'{MIN_SLOPE:g}%')}<br>"
@@ -427,12 +428,19 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 .wl-i{{display:flex;flex-wrap:wrap;gap:6px;max-height:150px;overflow-y:auto}}
 .chip{{display:inline-flex;align-items:center;gap:6px;background:#1c2029;border:1px solid var(--line);border-radius:14px;padding:3px 6px 3px 10px;font-size:13px;cursor:pointer;direction:ltr}}
 .chip:hover{{border-color:var(--acc)}}.chip i{{font-style:normal;color:var(--mut);padding:0 4px;border-radius:50%}}.chip i:hover{{color:var(--dn)}}
-.wl-e{{color:var(--mut);font-size:12px}}.star{{color:#facc15;margin-inline-start:4px}}
+.wl-e{{color:var(--mut);font-size:12px}}
+.side{{max-height:calc(100vh - 24px);overflow-y:auto}}
+.newsh{{padding:8px 12px;border-top:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:8px}}.newsh span{{color:var(--mut);font-size:12px}}
+#news{{height:400px}}#news .hint{{height:100%;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px;padding:16px;text-align:center}}
+.mvnote{{color:var(--mut);font-size:13px;margin:-4px 0 12px;line-height:1.6}}.mvnote .warn{{color:#fbbf24}}
+.stat.g b{{color:var(--up)}}.stat.l b{{color:var(--dn)}}.star{{color:#facc15;margin-inline-start:4px}}
 @media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}.wl-i{{max-height:64px}}}}
 </style></head><body><div class="wrap">
 <h1>סורק מניות ליד SMA 150</h1>
 <div class="sub">עודכן: {now:%d/%m/%Y %H:%M} (שעון ישראל) · {price_note} · מתעדכן אוטומטית כל חצי שעה בימי מסחר, מפתיחת הטרום מסחר ועד הסגירה (רענון עם Ctrl+F5)<br>{params}</div>
 <div class="stats">
+<div class="stat g"><b id="sg">-</b><span>GAINERS (‎+5%)</span></div>
+<div class="stat l"><b id="sl2">-</b><span>LOSERS (‎-5%)</span></div>
 <div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
 <div class="stat"><b>{n_ch}</b><span>בתבנית גרף</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
@@ -440,16 +448,17 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <div class="stat"><b>{n_pm:,}</b><span>עם מחיר מהיום</span></div>
 </div>
 <div class="bar">
-<label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><option value="all">כל התבניות</option><optgroup label="תבנית גרף">{pat_opts}</optgroup></select></label>
+<label>סריקה <select id="mode"><option value="sma" selected>ליד SMA150</option><optgroup label="תנועה היום (מתעדכן חי)"><option value="gainers">GAINERS - עולות 5%+</option><option value="losers">LOSERS - יורדות 5%+</option></optgroup><option value="all">כל התבניות</option><optgroup label="תבנית גרף">{pat_opts}</optgroup></select></label>
 <label class="patf" style="display:none">מצב <select id="chs"><option value="">לפני פריצה + פריצה</option><option value="setup">רק לפני פריצה</option><option value="breakout">רק פריצה</option></select></label>
 <label class="patf" style="display:none"><input type="checkbox" id="andsma"> וגם ליד SMA150</label>
 <input id="q" placeholder="חיפוש סימול / שם">
-<label><input type="checkbox" id="onlyNew"> רק חדשות</label>
+<label class="nmv"><input type="checkbox" id="onlyNew"> רק חדשות</label>
 <label class="smaf">שיפוע מינימלי <select id="slope"><option value="-99">הכל</option><option value="1">1%+</option><option value="3">3%+</option><option value="5">5%+</option></select></label>
 <label class="smaf">טווח מרחק <select id="dist"><option value="0,2" selected>0% עד +2%</option><option value="-2,2">-2% עד +2%</option><option value="-2,4">-2% עד +4%</option><option value="-99,99">הכל</option></select></label>
 <button class="btn" id="xls" type="button">ייצוא לאקסל</button>
 <span class="cnt" id="cnt"></span>
 </div>
+<div class="mvnote" id="mvnote" style="display:none"></div>
 <div class="layout"><div class="tbl"><table><thead><tr>
 <th data-k="t">סימול</th><th data-k="n">שם</th><th data-k="p">מחיר</th><th data-k="pm" title="שינוי היום (כולל טרום מסחר) מול הסגירה האחרונה">היום %</th><th data-k="s">SMA150</th>
 <th data-k="d">מרחק %</th><th data-k="sl">שיפוע SMA %</th><th data-k="a">ימים מעל (20)</th><th data-k="pd" title="תבניות גרף שזוהו ומרחק המחיר מקו הפריצה (העבר עכבר לפרטים)">תבניות</th><th data-k="vr" title="נפח המסחר ביום המסחר האחרון ביחס לממוצע 50 הימים">נפח ×</th><th data-k="m">שווי שוק $B</th><th data-k="x">בורסה</th>
@@ -457,10 +466,12 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
 <div id="pinfo" class="pinfo" style="display:none"></div>
 <div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div>
+<div class="newsh"><b>חדשות</b><span id="newsn">מ-TradingView, החדשות האחרונות למעלה</span></div>
+<div id="news"><div class="hint">לחץ על מניה כדי לראות את החדשות האחרונות עליה - למשל מה גרם לגאפ</div></div>
 <div class="wl"><div class="wl-h"><b>הרשימה שלי (<span id="wlc">0</span>)</b><span><button class="btn sm" id="wlx" type="button">ייצוא ל-TradingView</button> <button class="btn sm ghost" id="wlclr" type="button">נקה</button></span></div>
 <div class="wl-i" id="wli"></div></div></div>
 </div>
-<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · "סריקה" מחליף בין רשימת SMA150 לתבניות הגרף (כל התבניות או תבנית אחת) · עמודת "תבניות" מציגה כל תבנית שזוהתה - צהוב = לפני פריצה, ירוק = פריצה - ואת המרחק מקו הפריצה (העבר עכבר או לחץ על השורה לקו הפריצה והיעד הטכני) · "נפח ×" = נפח המסחר של יום המסחר האחרון ביחס לממוצע 50 יום (ירוק מ-1.5 ומעלה) · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · אין לראות בכך המלצת השקעה</div>
+<div class="sub" style="margin-top:12px">לחיצה על שורה מציגה גרף בצד · ↗ פותח ב-TradingView · לחיצה על כותרת עמודה ממיינת · "סריקה" מחליף בין רשימת SMA150 לתבניות הגרף (כל התבניות או תבנית אחת) · עמודת "תבניות" מציגה כל תבנית שזוהתה - צהוב = לפני פריצה, ירוק = פריצה - ואת המרחק מקו הפריצה (העבר עכבר או לחץ על השורה לקו הפריצה והיעד הטכני) · "נפח ×" = נפח המסחר של יום המסחר האחרון ביחס לממוצע 50 יום (ירוק מ-1.5 ומעלה) · הייצוא לאקסל כולל את הרשימה המסוננת · "הוסף" שומר את המניה המסומנת ב"הרשימה שלי" (נשמר בדפדפן הזה) · "ייצוא ל-TradingView" מוריד קובץ txt לייבוא כ-Watchlist · GAINERS / LOSERS = מניות שעלו או ירדו 5% ומעלה מול הסגירה הקודמת (כולל טרום מסחר), עם שווי שוק מעל $1B ומחיר מעל $10, בלי תנאי SMA150 - הרשימה נטענת מחדש בכל רענון ובכל דקה · חלון "חדשות" מתחת לגרף מציג את הכותרות האחרונות על המניה המסומנת · אין לראות בכך המלצת השקעה</div>
 </div>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script src="https://s3.tradingview.com/tv.js"></script>
@@ -468,6 +479,26 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 const D={payload};
 const DATA_DATE={json.dumps(str(data_date))};
 let sk="d",asc=true,cur=[],selT=null;
+const MV_URL="https://raw.githubusercontent.com/{repo}/live/movers.json";
+let M=null,mvErr=null;
+const isMv=()=>{{const v=document.getElementById("mode").value;return v==="gainers"||v==="losers"}};
+const num=(v,d=2)=>v==null?'<span style="color:var(--mut)">-</span>':v.toFixed(d);
+const fs=v=>v==null?'<span style="color:var(--mut)">-</span>':f(v);
+const pn=v=>v==null?'':v>=0?'pos':'neg';
+function findX(t){{return cur.find(x=>x.t===t)||D.find(x=>x.t===t)}}
+async function loadMovers(){{
+ try{{const r=await fetch(MV_URL+"?t="+Date.now(),{{cache:"no-store"}});if(!r.ok)throw new Error(r.status);M=await r.json();mvErr=null}}
+ catch(e){{mvErr="לא הצלחתי לטעון את רשימת GAINERS / LOSERS ("+e.message+"). היא נוצרת בסריקה הראשונה אחרי העדכון."}}
+ updMv();if(isMv())render();
+}}
+function updMv(){{
+ document.getElementById("sg").textContent=M?M.gainers.length:"-";document.getElementById("sl2").textContent=M?M.losers.length:"-";
+ const el=document.getElementById("mvnote");el.style.display=isMv()?"":"none";
+ if(mvErr){{el.innerHTML='<span class="warn">'+mvErr+'</span>';return}}if(!M){{el.textContent="טוען...";return}}
+ const age=Math.round((Date.now()-Date.parse(M.utc))/60000);
+ el.innerHTML=`GAINERS / LOSERS עודכנו ב-<b dir="ltr">${{M.il}}</b> (שעון ישראל${{age>=0?`, לפני ${{age}} דק'`:''}}) · עסקה אחרונה <bdi dir="ltr">${{M.last||"-"}}</bdi> שעון ניו יורק · ${{M.traded.toLocaleString()}} מניות נסחרו היום · שינוי של ${{M.move}}% ומעלה מול הסגירה הקודמת`+
+  (age>10?' · <span class="warn">הרשימה לא מתעדכנת כרגע (מחוץ לשעות 11:00-23:30 או שאין מסחר) - מוצג המצב האחרון</span>':'');
+}}
 const tb=document.getElementById("tb");
 function f(v){{return (v>0?"+":"")+v.toFixed(2)}}
 function render(){{
@@ -476,20 +507,27 @@ function render(){{
  const ms=+document.getElementById("slope").value;
  const [lo,hi]=document.getElementById("dist").value.split(",").map(Number);
  const mode=document.getElementById("mode").value,chs=document.getElementById("chs").value,andsma=document.getElementById("andsma").checked;
- const isPat=mode!=="sma";
+ const mv=mode==="gainers"||mode==="losers";const isPat=mode!=="sma"&&!mv;
+ document.querySelectorAll(".nmv").forEach(l=>l.style.display=mv?"none":"");updMv();
  document.querySelectorAll(".patf").forEach(l=>l.style.display=isPat?"":"none");
- document.querySelectorAll(".smaf").forEach(l=>l.style.display=(!isPat||andsma)?"":"none");
+ document.querySelectorAll(".smaf").forEach(l=>l.style.display=mv?"none":(!isPat||andsma)?"":"none");
  const smaPass=x=>x.ok&&x.sl>=ms&&x.d>=lo&&x.d<=hi;
  const pats=x=>x.pt.filter(p=>(mode==="all"||p.k===mode)&&(!chs||p.s===chs));
  D.forEach(x=>{{const m=isPat?pats(x):x.pt;x._pts=m;x.pd=m.length?m.reduce((a,p)=>Math.abs(p.d)<Math.abs(a)?p.d:a,m[0].d):null}});
- let r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
+ let r;
+ if(mv){{
+  if(!M){{tb.innerHTML=`<tr><td colspan="12" class="empty">${{mvErr||"טוען..."}}</td></tr>`;cur=[];document.getElementById("cnt").textContent="";return}}
+  r=(mode==="gainers"?M.gainers:M.losers).map(m=>{{const d=D.find(x=>x.t===m.t)||{{}};
+   return {{t:m.t,n:m.n,p:m.p,pm:m.c,pc:m.pc,v:m.v,s:d.s??null,d:d.d??null,sl:d.sl??null,a:d.a??null,pt:d.pt||[],_pts:d.pt||[],pd:null,vr:null,m:m.m,x:m.x,tv:m.t.replace("-","."),new:false,ok:!!d.ok}}}})
+   .filter(x=>!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q));
+ }}else r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
   (isPat?(x._pts.length&&(!andsma||smaPass(x))):smaPass(x)));
  r.sort((a,b)=>{{let A=a[sk],B=b[sk];if((sk==="d"||sk==="pd")&&A!=null&&B!=null){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
  if(!r.length){{tb.innerHTML='<tr><td colspan="12" class="empty">אין תוצאות</td></tr>';return}}
  tb.innerHTML=r.map(x=>`<tr data-t="${{x.t}}" class="${{x.t===selT?'sel':''}}"><td><b>${{x.t}}</b><a class="ext" target="_blank" title="פתח ב-TradingView" href="https://www.tradingview.com/chart/?symbol=${{tvSym(x)}}">↗</a>${{inWL(x.t)?'<span class="star" title="ברשימה שלי">★</span>':''}}${{x.new?'<span class="badge">חדש</span>':''}}</td>
- <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num ${{x.pm==null?'':x.pm>=0?'pos':'neg'}}">${{x.pm==null?'<span style="color:var(--mut)">-</span>':f(x.pm)}}</td><td class="num">${{x.s.toFixed(2)}}</td>
- <td class="num ${{x.d>=0?'pos':'neg'}}">${{f(x.d)}}</td><td class="num ${{x.sl>=0?'pos':'neg'}}">${{f(x.sl)}}</td><td class="num">${{x.a}}</td><td class="pts">${{patCell(x)}}</td><td class="num ${{x.vr>=1.5?'pos':''}}">${{x.vr==null?'':x.vr.toFixed(1)}}</td>
+ <td class="name" title="${{x.n}}">${{x.n}}</td><td class="num">${{x.p.toFixed(2)}}</td><td class="num ${{pn(x.pm)}}"${{x.pc!=null?` title="סגירה קודמת ${{x.pc.toFixed(2)}}"`:''}}>${{fs(x.pm)}}</td><td class="num">${{num(x.s)}}</td>
+ <td class="num ${{pn(x.d)}}">${{fs(x.d)}}</td><td class="num ${{pn(x.sl)}}">${{fs(x.sl)}}</td><td class="num">${{x.a??'-'}}</td><td class="pts">${{patCell(x)}}</td><td class="num ${{x.vr>=1.5?'pos':''}}">${{x.vr==null?'':x.vr.toFixed(1)}}</td>
  <td class="num">${{x.m.toFixed(1)}}</td><td>${{x.x}}</td></tr>`).join("");
 }}
 const PN={pnames};const SN={{setup:"לפני פריצה",breakout:"פריצה"}};
@@ -504,11 +542,19 @@ function show(x){{
  document.getElementById("cs").textContent=x.t;document.getElementById("cn").textContent=x.n;
  updAdd();showInfo(x);
  const a=document.getElementById("ctv");a.href="https://www.tradingview.com/chart/?symbol="+tvSym(x);a.style.display="";
+ showNews(x);
  const c=document.getElementById("chart");c.innerHTML="";
  if(!window.TradingView){{c.innerHTML='<div class="hint">הגרף לא נטען. אפשר לפתוח ב-TradingView בקישור למעלה.</div>';return}}
  new TradingView.widget({{container_id:"chart",autosize:true,symbol:tvSym(x),interval:"D",range:"12M",theme:"dark",style:"1",locale:"he_IL",
   hide_top_toolbar:true,hide_legend:false,allow_symbol_change:false,save_image:false,
   studies:[{{id:"MASimple@tv-basicstudies",inputs:{{length:150}}}}]}});
+}}
+function showNews(x){{
+ const nw=document.getElementById("news");document.getElementById("newsn").textContent=x.t+" · מ-TradingView, האחרונות למעלה";
+ nw.innerHTML='<div class="tradingview-widget-container" style="height:100%"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>';
+ const sc=document.createElement("script");sc.src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js";sc.async=true;
+ sc.text=JSON.stringify({{feedMode:"symbol",symbol:tvSym(x),isTransparent:true,displayMode:"regular",width:"100%",height:"100%",colorTheme:"dark",locale:"en"}});
+ nw.firstChild.appendChild(sc);
 }}
 let WL=[];try{{WL=JSON.parse(localStorage.getItem("sma150_wl")||"[]")}}catch(e){{WL=[]}}
 function saveWL(){{try{{localStorage.setItem("sma150_wl",JSON.stringify(WL))}}catch(e){{}}}}
@@ -521,13 +567,13 @@ function drawWL(){{
  document.getElementById("wlx").disabled=!WL.length;document.getElementById("wlclr").disabled=!WL.length;
 }}
 function toggleWL(t){{
- if(inWL(t))WL=WL.filter(w=>w.t!==t);else{{const x=D.find(d=>d.t===t);if(!x)return;WL.push({{t:x.t,s:tvSym(x)}})}}
+ if(inWL(t))WL=WL.filter(w=>w.t!==t);else{{const x=findX(t);if(!x)return;WL.push({{t:x.t,s:tvSym(x)}})}}
  saveWL();drawWL();updAdd();render();
 }}
 document.getElementById("addb").onclick=()=>{{if(selT)toggleWL(selT)}};
 document.getElementById("wli").addEventListener("click",e=>{{
  const del=e.target.closest("[data-del]");if(del){{e.stopPropagation();toggleWL(del.dataset.del);return}}
- const c=e.target.closest(".chip");if(!c)return;const x=D.find(d=>d.t===c.dataset.t);
+ const c=e.target.closest(".chip");if(!c)return;const x=findX(c.dataset.t);
  if(x)show(x);else{{window.open("https://www.tradingview.com/chart/?symbol="+WL.find(w=>w.t===c.dataset.t).s,"_blank")}}
 }});
 document.getElementById("wlclr").onclick=()=>{{if(confirm("לנקות את כל הרשימה?")){{WL=[];saveWL();drawWL();updAdd();render()}}}};
@@ -537,7 +583,7 @@ document.getElementById("wlx").onclick=()=>{{
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="sma150_tradingview_"+DATA_DATE+".txt";a.click();
 }};
 drawWL();
-tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=D.find(d=>d.t===tr.dataset.t);if(x)show(x)}});
+tb.addEventListener("click",e=>{{if(e.target.closest("a"))return;const tr=e.target.closest("tr[data-t]");if(!tr)return;const x=findX(tr.dataset.t);if(x)show(x)}});
 document.getElementById("xls").onclick=()=>{{
  const H=["סימול","שם","מחיר","היום %","SMA150","מרחק %","שיפוע SMA %","ימים מעל (20)","שווי שוק $B","בורסה","חדש","נפח ×","תבניות","קו פריצה","מרחק מקו פריצה %","יעד טכני","פרטי תבנית"];
  const rows=cur.map(x=>[x.t,x.n,x.p,x.pm??"",x.s,x.d,x.sl,x.a,x.m,x.x,x.new?"כן":"",x.vr??"",(x._pts||x.pt).map(p=>PN[p.k]+" ("+SN[p.s]+")").join(", "),
@@ -551,8 +597,10 @@ document.getElementById("xls").onclick=()=>{{
 }};
 document.querySelectorAll("th").forEach(th=>th.onclick=()=>{{const k=th.dataset.k;asc=sk===k?!asc:true;sk=k;render()}});
 ["q","onlyNew","slope","dist","chs","andsma"].forEach(id=>document.getElementById(id).addEventListener("input",render));
-document.getElementById("mode").addEventListener("input",e=>{{const pat=e.target.value!=="sma";if(pat&&sk==="d"){{sk="pd";asc=true}}if(!pat&&sk==="pd"){{sk="d";asc=true}}render()}});
-render();
+document.getElementById("mode").addEventListener("input",e=>{{const v=e.target.value;
+ if(v==="gainers"||v==="losers"){{sk="pm";asc=v==="losers";render();loadMovers();return}}if(sk==="pm"){{sk="d";asc=true}}
+ const pat=v!=="sma";if(pat&&sk==="d"){{sk="pd";asc=true}}if(!pat&&sk==="pd"){{sk="d";asc=true}}render()}});
+render();loadMovers();setInterval(loadMovers,60000);
 </script></body></html>"""
 
 

@@ -1,0 +1,195 @@
+"""
+GAINERS / LOSERS - live movers loop  ->  movers.json on the "live" branch
+
+Runs inside GitHub Actions for up to RUN_MINUTES. Every ~CYCLE_SECONDS it takes today's
+latest price (pre-market, regular session or after-hours) of every stock in docs/universe.csv
+(US stocks with market cap > $1B), compares it with the previous regular-session close,
+and publishes the stocks that moved at least MOVE_PCT up (gainers) or down (losers).
+
+The page (docs/index.html) downloads movers.json every time it is opened or refreshed,
+so the GAINERS / LOSERS lists are at most a minute or two old.
+The file is force-pushed as a single commit to the "live" branch, so the repository does not grow.
+"""
+
+import datetime as dt
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import time
+from zoneinfo import ZoneInfo
+
+import pandas as pd
+import yfinance as yf
+
+# ============================== CONFIG ==============================
+MOVE_PCT = 5.0            # % move vs previous close (up = GAINERS, down = LOSERS)
+MIN_PRICE = 10.0          # $ (current price)
+RUN_MINUTES = 34          # one run covers the 30 minutes until the next trigger (+ overlap)
+CYCLE_SECONDS = 60        # target time between two updates
+STOP_NY = (16, 30)        # stop after 16:30 New York time
+BRANCH = "live"
+# ====================================================================
+
+NY = ZoneInfo("America/New_York")
+IL = ZoneInfo("Asia/Jerusalem")
+HERE = os.path.dirname(os.path.abspath(__file__))
+UNIVERSE = os.path.join(HERE, "docs", "universe.csv")
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def _series(data, t, col, single):
+    s = None
+    for get in ((lambda: data[t][col]), (lambda: data[col])):
+        try:
+            s = get()
+            break
+        except (KeyError, TypeError):
+            continue
+    if s is None:
+        return None
+    if isinstance(s, pd.DataFrame):
+        s = s.iloc[:, 0]
+    return s
+
+
+def prev_closes(tickers, today, chunk=200):
+    """Last regular-session close before today, per ticker (not adjusted - matches live prices)."""
+    out = {}
+    for i in range(0, len(tickers), chunk):
+        batch = tickers[i:i + chunk]
+        try:
+            data = yf.download(batch, period="7d", interval="1d", auto_adjust=False,
+                               group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            log(f"  prev-close batch failed: {e}")
+            continue
+        if data is None or data.empty:
+            continue
+        for t in batch:
+            s = _series(data, t, "Close", len(batch) == 1)
+            if s is None:
+                continue
+            s = s.dropna()
+            s = s[[d.date() < today for d in s.index]]
+            if len(s):
+                out[t] = float(s.iloc[-1])
+    return out
+
+
+def live_prices(tickers, today, chunk=150):
+    """Today's latest trade (any session) and today's volume, per ticker."""
+    out, latest = {}, None
+    for i in range(0, len(tickers), chunk):
+        batch = tickers[i:i + chunk]
+        try:
+            data = yf.download(batch, period="1d", interval="1m", prepost=True, auto_adjust=False,
+                               group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            log(f"  live batch failed: {e}")
+            continue
+        if data is None or data.empty:
+            continue
+        idx = data.index
+        idx = idx.tz_convert(NY) if idx.tz is not None else idx.tz_localize("UTC").tz_convert(NY)
+        mask = idx.date == today
+        if not mask.any():
+            continue
+        for t in batch:
+            c = _series(data, t, "Close", len(batch) == 1)
+            if c is None:
+                continue
+            c = pd.Series(c.to_numpy(), index=idx)[mask].dropna()
+            if c.empty:
+                continue
+            v = _series(data, t, "Volume", len(batch) == 1)
+            vol = float(pd.Series(v.to_numpy(), index=idx)[mask].fillna(0).sum()) if v is not None else 0.0
+            out[t] = (float(c.iloc[-1]), vol)
+            ts = c.index[-1]
+            latest = ts if latest is None or ts > latest else latest
+    return out, latest
+
+
+def publish(payload):
+    """Force-push movers.json as a single commit to the live branch."""
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    token = os.environ.get("GITHUB_TOKEN")
+    if not repo or not token:
+        path = os.path.join(HERE, "movers.json")
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False)
+        log(f"  (no GitHub token - written to {path})")
+        return
+    with tempfile.TemporaryDirectory() as d:
+        with open(os.path.join(d, "movers.json"), "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
+        run = lambda *a: subprocess.run(a, cwd=d, check=True, capture_output=True, text=True)
+        run("git", "init", "-q", "-b", BRANCH)
+        run("git", "config", "user.name", "sma150-bot")
+        run("git", "config", "user.email", "sma150-bot@users.noreply.github.com")
+        run("git", "add", "movers.json")
+        run("git", "commit", "-q", "-m", f"movers {payload['ny']}")
+        run("git", "push", "-q", "-f", f"https://x-access-token:{token}@github.com/{repo}.git", f"{BRANCH}:{BRANCH}")
+
+
+def row(t, info, price, prev, vol):
+    return {"t": t, "n": str(info.get("Name", "") or ""), "x": str(info.get("Exchange", "") or ""),
+            "m": round(float(info.get("MarketCap_B", 0) or 0), 1), "p": round(price, 2),
+            "pc": round(prev, 2), "c": round((price / prev - 1) * 100, 2), "v": int(vol)}
+
+
+def main():
+    uni = pd.read_csv(UNIVERSE).drop_duplicates("Ticker").set_index("Ticker")
+    tickers = uni.index.tolist()
+    start = time.time()
+    today = dt.datetime.now(NY).date()
+    log(f"{len(tickers)} stocks · loading previous closes")
+    prev = prev_closes(tickers, today)
+    log(f"  {len(prev)} previous closes")
+    if len(prev) < 0.5 * len(tickers):
+        sys.exit("Too few previous closes - stopping")
+    cycles = 0
+    while True:
+        now = dt.datetime.now(NY)
+        if (now.hour, now.minute) > STOP_NY or time.time() - start > RUN_MINUTES * 60:
+            break
+        t0 = time.time()
+        live, latest = live_prices(list(prev), today)
+        if live:
+            g, l = [], []
+            for t, (price, vol) in live.items():
+                if price < MIN_PRICE:
+                    continue
+                chg = (price / prev[t] - 1) * 100
+                if chg >= MOVE_PCT:
+                    g.append(row(t, uni.loc[t], price, prev[t], vol))
+                elif chg <= -MOVE_PCT:
+                    l.append(row(t, uni.loc[t], price, prev[t], vol))
+            g.sort(key=lambda r: -r["c"])
+            l.sort(key=lambda r: r["c"])
+            stamp = dt.datetime.now(dt.timezone.utc)
+            payload = {"utc": stamp.isoformat(timespec="seconds"),
+                       "ny": stamp.astimezone(NY).strftime("%Y-%m-%d %H:%M"),
+                       "il": stamp.astimezone(IL).strftime("%d/%m/%Y %H:%M"),
+                       "last": latest.strftime("%H:%M") if latest is not None else None,
+                       "traded": len(live), "move": MOVE_PCT, "min_price": MIN_PRICE,
+                       "gainers": g, "losers": l}
+            try:
+                publish(payload)
+                cycles += 1
+                log(f"{payload['ny']} NY · {len(live)} traded · {len(g)} gainers · {len(l)} losers "
+                    f"({time.time() - t0:.0f}s)")
+            except subprocess.CalledProcessError as e:
+                log(f"  publish failed: {e.stderr.strip()[:300]}")
+        else:
+            log(f"{now:%H:%M} NY · no trades yet today")
+        time.sleep(max(5, CYCLE_SECONDS - (time.time() - t0)))
+    log(f"Done: {cycles} updates")
+
+
+if __name__ == "__main__":
+    main()
