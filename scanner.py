@@ -431,7 +431,12 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 .wl-e{{color:var(--mut);font-size:12px}}
 .side{{max-height:calc(100vh - 24px);overflow-y:auto}}
 .newsh{{padding:8px 12px;border-top:1px solid var(--line);font-size:14px;display:flex;justify-content:space-between;gap:8px}}.newsh span{{color:var(--mut);font-size:12px}}
-#news{{height:400px}}#news .hint{{height:100%;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px;padding:16px;text-align:center}}
+#news{{height:400px;overflow-y:auto}}
+.nl{{padding:4px 12px 10px}}.ni{{padding:8px 0;border-bottom:1px solid var(--line);direction:ltr;text-align:left}}
+.ni a{{color:var(--txt);font-weight:600;font-size:13px;line-height:1.4}}.ni a:hover{{color:var(--acc)}}
+.ni .meta{{color:var(--mut);font-size:11px;margin-bottom:2px}}.ni .su{{color:var(--mut);font-size:12px;margin-top:3px;line-height:1.4}}
+.ni .fresh{{background:#14532d;color:#bbf7d0;border-radius:5px;padding:0 5px;margin-right:6px;font-size:10px}}
+.nlinks{{padding:8px 12px;font-size:12px;color:var(--mut);border-top:1px solid var(--line)}}.nlinks a{{font-weight:400;margin:0 4px}}#news .hint{{height:100%;display:flex;align-items:center;justify-content:center;color:var(--mut);font-size:13px;padding:16px;text-align:center}}
 .mvnote{{color:var(--mut);font-size:13px;margin:-4px 0 12px;line-height:1.6}}.mvnote .warn{{color:#fbbf24}}
 .stat.g b{{color:var(--up)}}.stat.l b{{color:var(--dn)}}.star{{color:#facc15;margin-inline-start:4px}}
 @media(max-width:1000px){{.layout{{grid-template-columns:1fr}}.side{{order:-1;top:0;z-index:5}}#chart,.side .hint{{height:300px}}.wl-i{{max-height:64px}}}}
@@ -466,7 +471,7 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <div class="side"><div class="side-h"><div><b id="cs">גרף</b> <span class="nm" id="cn"></span></div><div class="side-a"><a id="ctv" target="_blank" style="display:none">TradingView ↗</a><button class="btn sm" id="addb" type="button" disabled>+ הוסף</button></div></div>
 <div id="pinfo" class="pinfo" style="display:none"></div>
 <div id="chart"><div class="hint">לחץ על שורה בטבלה כדי להציג כאן גרף יומי עם SMA150</div></div>
-<div class="newsh"><b>חדשות</b><span id="newsn">מ-TradingView, החדשות האחרונות למעלה</span></div>
+<div class="newsh"><b>חדשות</b><span id="newsn">החדשות האחרונות למעלה</span></div>
 <div id="news"><div class="hint">לחץ על מניה כדי לראות את החדשות האחרונות עליה - למשל מה גרם לגאפ</div></div>
 <div class="wl"><div class="wl-h"><b>הרשימה שלי (<span id="wlc">0</span>)</b><span><button class="btn sm" id="wlx" type="button">ייצוא ל-TradingView</button> <button class="btn sm ghost" id="wlclr" type="button">נקה</button></span></div>
 <div class="wl-i" id="wli"></div></div></div>
@@ -518,7 +523,7 @@ function render(){{
  if(mv){{
   if(!M){{tb.innerHTML=`<tr><td colspan="12" class="empty">${{mvErr||"טוען..."}}</td></tr>`;cur=[];document.getElementById("cnt").textContent="";return}}
   r=(mode==="gainers"?M.gainers:M.losers).map(m=>{{const d=D.find(x=>x.t===m.t)||{{}};
-   return {{t:m.t,n:m.n,p:m.p,pm:m.c,pc:m.pc,v:m.v,s:d.s??null,d:d.d??null,sl:d.sl??null,a:d.a??null,pt:d.pt||[],_pts:d.pt||[],pd:null,vr:null,m:m.m,x:m.x,tv:m.t.replace("-","."),new:false,ok:!!d.ok}}}})
+   return {{t:m.t,n:m.n,p:m.p,pm:m.c,pc:m.pc,v:m.v,s:d.s??null,d:d.d??null,sl:d.sl??null,a:d.a??null,pt:d.pt||[],_pts:d.pt||[],pd:null,nw:m.news||null,vr:null,m:m.m,x:m.x,tv:m.t.replace("-","."),new:false,ok:!!d.ok}}}})
    .filter(x=>!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q));
  }}else r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
   (isPat?(x._pts.length&&(!andsma||smaPass(x))):smaPass(x)));
@@ -549,12 +554,25 @@ function show(x){{
   hide_top_toolbar:true,hide_legend:false,allow_symbol_change:false,save_image:false,
   studies:[{{id:"MASimple@tv-basicstudies",inputs:{{length:150}}}}]}});
 }}
+function ago(iso){{const m=(Date.now()-Date.parse(iso))/60000;if(!(m>=0))return "";
+ return m<60?`${{Math.round(m)}}m ago`:m<1440?`${{Math.round(m/60)}}h ago`:`${{Math.round(m/1440)}}d ago`}}
+function esc(t){{return String(t).replace(/[&<>"]/g,c=>({{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}})[c])}}
+function newsLinks(x){{const t=encodeURIComponent(x.t);
+ return `<div class="nlinks">עוד חדשות: <a target="_blank" href="https://finance.yahoo.com/quote/${{t}}/news/">Yahoo</a>·<a target="_blank" href="https://finviz.com/quote.ashx?t=${{t}}">Finviz</a>·<a target="_blank" href="https://www.google.com/search?tbm=nws&q=${{t}}+stock">Google</a>·<a target="_blank" href="https://www.tradingview.com/symbols/${{tvSym(x).replace(':','-')}}/news/">TradingView</a></div>`}}
 function showNews(x){{
- const nw=document.getElementById("news");document.getElementById("newsn").textContent=x.t+" · מ-TradingView, האחרונות למעלה";
- nw.innerHTML='<div class="tradingview-widget-container" style="height:100%"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>';
+ const nw=document.getElementById("news");
+ if(!x.nw){{const m=M&&[...M.gainers,...M.losers].find(r=>r.t===x.t);if(m)x.nw=m.news}}
+ if(x.nw&&x.nw.length){{
+  document.getElementById("newsn").textContent=x.t+" · Yahoo Finance";
+  nw.innerHTML='<div class="nl">'+x.nw.map(n=>{{const h=(Date.now()-Date.parse(n.tm))/3600000;
+   return `<div class="ni"><div class="meta">${{h<24?'<span class="fresh">24h</span>':''}}${{esc(n.pu)}} · ${{ago(n.tm)}}</div><a target="_blank" href="${{esc(n.u)}}">${{esc(n.ti)}}</a>${{n.su?`<div class="su">${{esc(n.su)}}</div>`:''}}</div>`}}).join("")+'</div>'+newsLinks(x);
+  return}}
+ if(x.nw){{document.getElementById("newsn").textContent=x.t;nw.innerHTML='<div class="hint">לא נמצאו כותרות ב-Yahoo Finance למניה הזו</div>'+newsLinks(x);return}}
+ document.getElementById("newsn").textContent=x.t+" · מ-TradingView (רק כתבות נבחרות)";
+ nw.innerHTML='<div class="tradingview-widget-container" style="height:340px"><div class="tradingview-widget-container__widget" style="height:100%"></div></div>';
  const sc=document.createElement("script");sc.src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js";sc.async=true;
  sc.text=JSON.stringify({{feedMode:"symbol",symbol:tvSym(x),isTransparent:true,displayMode:"regular",width:"100%",height:"100%",colorTheme:"dark",locale:"en"}});
- nw.firstChild.appendChild(sc);
+ nw.firstChild.appendChild(sc);nw.insertAdjacentHTML("beforeend",newsLinks(x));
 }}
 let WL=[];try{{WL=JSON.parse(localStorage.getItem("sma150_wl")||"[]")}}catch(e){{WL=[]}}
 function saveWL(){{try{{localStorage.setItem("sma150_wl",JSON.stringify(WL))}}catch(e){{}}}}

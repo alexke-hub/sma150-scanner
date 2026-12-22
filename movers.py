@@ -18,6 +18,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -31,6 +32,8 @@ END_MINUTES = (4, 34)     # end just before the next trigger (xx:05 / xx:35 New 
 CYCLE_SECONDS = 60        # target time between two updates
 STOP_NY = (16, 30)        # stop after 16:30 New York time
 BRANCH = "live"
+NEWS_MAX = 8              # headlines per stock (from Yahoo Finance)
+NEWS_REFRESH = 600        # seconds before a stock's headlines are fetched again
 # ====================================================================
 
 NY = ZoneInfo("America/New_York")
@@ -115,6 +118,45 @@ def live_prices(tickers, today, chunk=150):
     return out, latest
 
 
+def _news_one(t):
+    """Latest headlines for one ticker: [{"tm": iso, "ti": title, "pu": publisher, "u": url, "su": summary}]."""
+    try:
+        items = yf.Ticker(t).news or []
+    except Exception:
+        return None
+    out = []
+    for it in items:
+        c = it.get("content") or it
+        title = c.get("title")
+        if not title:
+            continue
+        url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url")
+               or c.get("link") or "")
+        pub = (c.get("provider") or {}).get("displayName") or c.get("publisher") or ""
+        tm = c.get("pubDate") or c.get("displayTime")
+        if not tm and c.get("providerPublishTime"):
+            tm = dt.datetime.fromtimestamp(c["providerPublishTime"], dt.timezone.utc).isoformat()
+        out.append({"tm": tm or "", "ti": title, "pu": pub, "u": url, "su": (c.get("summary") or "")[:240]})
+    out.sort(key=lambda x: x["tm"], reverse=True)
+    return out[:NEWS_MAX]
+
+
+NEWS_CACHE = {}
+
+
+def attach_news(rows):
+    """Add 'news' to each mover row; headlines are cached for NEWS_REFRESH seconds."""
+    now = time.time()
+    need = [r["t"] for r in rows if now - NEWS_CACHE.get(r["t"], (0, None))[0] > NEWS_REFRESH]
+    if need:
+        with ThreadPoolExecutor(8) as ex:
+            for t, items in zip(need, ex.map(_news_one, need)):
+                if items is not None:
+                    NEWS_CACHE[t] = (now, items)
+    for r in rows:
+        r["news"] = NEWS_CACHE.get(r["t"], (0, []))[1]
+
+
 def publish(payload):
     """Force-push movers.json as a single commit to the live branch."""
     repo = os.environ.get("GITHUB_REPOSITORY")
@@ -178,6 +220,10 @@ def main():
                     l.append(row(t, uni.loc[t], price, prev[t], vol))
             g.sort(key=lambda r: -r["c"])
             l.sort(key=lambda r: r["c"])
+            try:
+                attach_news(g + l)
+            except Exception as e:
+                log(f"  news failed: {e}")
             stamp = dt.datetime.now(dt.timezone.utc)
             payload = {"utc": stamp.isoformat(timespec="seconds"),
                        "ny": stamp.astimezone(NY).strftime("%Y-%m-%d %H:%M"),
