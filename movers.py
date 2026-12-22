@@ -26,7 +26,8 @@ import yfinance as yf
 # ============================== CONFIG ==============================
 MOVE_PCT = 5.0            # % move vs previous close (up = GAINERS, down = LOSERS)
 MIN_PRICE = 10.0          # $ (current price)
-RUN_MINUTES = 34          # one run covers the 30 minutes until the next trigger (+ overlap)
+RUN_MINUTES = 34          # safety limit for one run
+END_MINUTES = (4, 34)     # end just before the next trigger (xx:05 / xx:35 New York) so runs finish cleanly
 CYCLE_SECONDS = 60        # target time between two updates
 STOP_NY = (16, 30)        # stop after 16:30 New York time
 BRANCH = "live"
@@ -152,10 +153,16 @@ def main():
     log(f"  {len(prev)} previous closes")
     if len(prev) < 0.5 * len(tickers):
         sys.exit("Too few previous closes - stopping")
+    # end at the next xx:04:30 / xx:34:30 that is at least 8 minutes away
+    n0 = dt.datetime.now(NY)
+    ends = [n0.replace(minute=m, second=30, microsecond=0) + dt.timedelta(hours=h)
+            for h in (0, 1) for m in END_MINUTES]
+    deadline = min(e for e in ends if e - n0 >= dt.timedelta(minutes=8))
+    log(f"  running until {deadline:%H:%M:%S} New York time")
     cycles = 0
     while True:
         now = dt.datetime.now(NY)
-        if (now.hour, now.minute) > STOP_NY or time.time() - start > RUN_MINUTES * 60:
+        if (now.hour, now.minute) > STOP_NY or time.time() - start > RUN_MINUTES * 60 or now >= deadline:
             break
         t0 = time.time()
         live, latest = live_prices(list(prev), today)
@@ -187,7 +194,10 @@ def main():
                 log(f"  publish failed: {e.stderr.strip()[:300]}")
         else:
             log(f"{now:%H:%M} NY · no trades yet today")
-        time.sleep(max(5, CYCLE_SECONDS - (time.time() - t0)))
+        left = (deadline - dt.datetime.now(NY)).total_seconds()
+        if left <= 15:
+            break
+        time.sleep(min(left - 10, max(5, CYCLE_SECONDS - (time.time() - t0))))
     log(f"Done: {cycles} updates")
 
 
