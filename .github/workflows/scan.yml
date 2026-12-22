@@ -12,14 +12,13 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: scan
-  cancel-in-progress: false
-
 jobs:
   scan:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    concurrency:
+      group: scan
+      cancel-in-progress: false
     steps:
       - name: Check time
         id: gate
@@ -59,3 +58,42 @@ jobs:
           git diff --cached --quiet || git commit -m "Scan results $(date -u +%Y-%m-%d) $(TZ=America/New_York date +%H:%M) NY"
           git pull --rebase -q origin main
           git push
+
+  # GAINERS / LOSERS: refreshes movers.json on the "live" branch about every minute,
+  # for ~34 minutes; the next trigger (every 30 min) starts a new loop and cancels the old one.
+  movers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency:
+      group: movers
+      cancel-in-progress: true
+    steps:
+      - name: Check time
+        id: gate
+        run: |
+          now=$(TZ=America/New_York date +%H%M)
+          dow=$(TZ=America/New_York date +%u)
+          run=yes
+          if [ "$((10#$now))" -lt 400 ] || [ "$((10#$now))" -gt 1630 ] || [ "$dow" -gt 5 ]; then run=no; fi
+          echo "New York time $now (day $dow) -> run=$run"
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'yes'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        if: steps.gate.outputs.run == 'yes'
+        run: pip install -r requirements.txt
+
+      - name: Live GAINERS / LOSERS
+        if: steps.gate.outputs.run == 'yes'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python movers.py
