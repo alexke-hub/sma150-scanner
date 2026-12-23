@@ -68,7 +68,7 @@ def load_history(tickers, today, chunk=200):
     """Per ticker, from daily bars before today:
     prev[t] = last regular-session close (not adjusted - matches live prices),
     hist[t] = numpy array of adjusted closes (for SMA150)."""
-    prev, hist = {}, {}
+    prev, hist, last = {}, {}, {}
     for i in range(0, len(tickers), chunk):
         batch = tickers[i:i + chunk]
         data = None
@@ -91,11 +91,12 @@ def load_history(tickers, today, chunk=200):
             c = c[keep].dropna()
             if len(c):
                 prev[t] = float(c.iloc[-1])
+                last[t] = c.index[-1].date()
             a = (a[keep] if a is not None else c).dropna()
             if len(a) >= SMA_LEN + SLOPE_DAYS:
                 hist[t] = a.to_numpy(dtype=float)
         log(f"  history: {min(i + chunk, len(tickers))} / {len(tickers)}")
-    return prev, hist
+    return prev, hist, last
 
 
 def sma_now(arr):
@@ -130,6 +131,35 @@ def sma_list(uni, hist, prev, live):
                      "c": round((live[t][0] / prev[t] - 1) * 100, 2) if traded and t in prev else None})
     rows.sort(key=lambda r: abs(r["d"]))
     return rows
+
+
+def last_session_closes(tickers, today, chunk=150):
+    """Close of the last regular session before today, taken from 5-minute bars.
+    Yahoo's daily bars sometimes lag a day (e.g. early in the pre-market), so this is the reliable
+    'previous close'. Returns {ticker: (date, close)}."""
+    out = {}
+    for i in range(0, len(tickers), chunk):
+        batch = tickers[i:i + chunk]
+        try:
+            data = yf.download(batch, period="5d", interval="5m", prepost=False, auto_adjust=False,
+                               group_by="ticker", threads=True, progress=False)
+        except Exception as e:
+            log(f"  last-session batch failed: {e}")
+            continue
+        if data is None or data.empty:
+            continue
+        idx = data.index
+        idx = idx.tz_convert(NY) if idx.tz is not None else idx.tz_localize("UTC").tz_convert(NY)
+        mins = idx.hour * 60 + idx.minute
+        mask = (idx.date < today) & (mins >= 9 * 60 + 30) & (mins < 16 * 60)
+        for t in batch:
+            c = _series(data, t, "Close", len(batch) == 1)
+            if c is None:
+                continue
+            c = pd.Series(c.to_numpy(), index=idx)[mask].dropna()
+            if len(c):
+                out[t] = (c.index[-1].date(), float(c.iloc[-1]))
+    return out
 
 
 def live_prices(tickers, today, chunk=150):
@@ -238,8 +268,18 @@ def main():
     start = time.time()
     today = dt.datetime.now(NY).date()
     log(f"{len(tickers)} stocks · loading one year of daily closes")
-    prev, hist = load_history(tickers, today)
+    prev, hist, last = load_history(tickers, today)
     log(f"  {len(prev)} previous closes, {len(hist)} with enough history for SMA{SMA_LEN}")
+    # if the daily bars miss the last session, add it from 5-minute bars
+    sess = last_session_closes(tickers, today)
+    fixed = 0
+    for t, (d, close) in sess.items():
+        if t not in last or last[t] < d:
+            prev[t] = close
+            if t in hist:
+                hist[t] = np.append(hist[t], close)
+            fixed += 1
+    log(f"  last session from 5-minute bars: {len(sess)} stocks, {fixed} added (daily bars were behind)")
     if len(prev) < 0.5 * len(tickers):
         sys.exit("Too few previous closes - stopping")
     # end at the next xx:04:30 / xx:34:30 that is at least 8 minutes away

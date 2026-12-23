@@ -166,7 +166,7 @@ def apply_premarket(closes, chunk=100):
     ny = ZoneInfo("America/New_York")
     now = dt.datetime.now(ny)
     today = now.date()
-    pm, latest = {}, None
+    pm, latest, yday = {}, None, {}
     tickers = list(closes)
     for i in range(0, len(tickers), chunk):
         batch = tickers[i:i + chunk]
@@ -180,14 +180,17 @@ def apply_premarket(closes, chunk=100):
             continue
         idx = data.index
         idx = idx.tz_convert(ny) if idx.tz is not None else idx.tz_localize("UTC").tz_convert(ny)
-        mask = (idx.date == today) & ((idx.hour * 60 + idx.minute) < 16 * 60)
-        if not mask.any():
-            continue
+        mins = idx.hour * 60 + idx.minute
+        mask = (idx.date == today) & (mins < 16 * 60)
+        ymask = (idx.date < today) & (mins >= 9 * 60 + 30) & (mins < 16 * 60)   # last regular session
         for t in batch:
             try:
                 s = data[t]["Close"] if len(batch) > 1 else data["Close"]
             except KeyError:
                 continue
+            ys = pd.Series(s.to_numpy(), index=idx)[ymask].dropna()
+            if len(ys):
+                yday[t] = (ys.index[-1].date(), float(ys.iloc[-1]))
             s = pd.Series(s.to_numpy(), index=idx)[mask].dropna()
             if s.empty:
                 continue
@@ -195,11 +198,18 @@ def apply_premarket(closes, chunk=100):
             ts = s.index[-1]
             latest = ts if latest is None or ts > latest else latest
         log(f"  live prices: {min(i + chunk, len(tickers))} / {len(tickers)} ({len(pm)} traded)")
-    out, info = {}, {}
+    out, info, added = {}, {}, 0
     for t, c in closes.items():
         c = c.dropna()
         if len(c) and c.index[-1].date() >= today:      # drop a partial bar for today, if Yahoo sent one
             c = c[c.index.date < today]
+        if t in yday and len(c) and c.index[-1].date() < yday[t][0]:
+            # Yahoo's daily bars sometimes lag a day - add the last session's close from 5-minute bars
+            ts_y = pd.Timestamp(yday[t][0])
+            if getattr(c.index, "tz", None) is not None:
+                ts_y = ts_y.tz_localize(c.index.tz)
+            c = pd.concat([c, pd.Series([yday[t][1]], index=[ts_y])])
+            added += 1
         if t in pm and len(c):
             info[t] = (pm[t], float(c.iloc[-1]))
             ts_today = pd.Timestamp(today)
@@ -207,6 +217,8 @@ def apply_premarket(closes, chunk=100):
                 ts_today = ts_today.tz_localize(c.index.tz)
             c = pd.concat([c, pd.Series([pm[t]], index=[ts_today])])
         out[t] = c
+    if added:
+        log(f"  last session added from 5-minute bars for {added} stocks (daily bars were behind)")
     return out, info, (latest.strftime("%H:%M") if latest is not None else None)
 
 
