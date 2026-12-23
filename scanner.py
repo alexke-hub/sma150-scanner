@@ -496,10 +496,19 @@ async function loadMovers(){{
  catch(e){{mvErr="לא הצלחתי לטעון את רשימת GAINERS / LOSERS ("+e.message+"). היא נוצרת בסריקה הראשונה אחרי העדכון."}}
  updMv();if(isMv())render();
 }}
+function nyNow(){{const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+ return {{d:`${{p.year}}-${{p.month}}-${{p.day}}`,hm:+p.hour*100+ +p.minute,wd:p.weekday}}}}
+// the lists are shown only if they are from today (New York date); otherwise a waiting message
+function mvWait(){{if(!M)return null;const n=nyNow();if(M.ny.slice(0,10)===n.d)return null;
+ if(n.wd==="Sat"||n.wd==="Sun")return "אין מסחר היום (סוף שבוע). הרשימה הבאה תופיע ביום המסחר הבא, דקות אחרי פתיחת הטרום מסחר (11:00 שעון ישראל).";
+ if(n.hm<400)return "הטרום מסחר עוד לא נפתח. רשימת GAINERS / LOSERS של היום תופיע כמה דקות אחרי 11:00 שעון ישראל.";
+ return "מכין את הרשימה של היום - היא תופיע תוך כמה דקות. הדף מתעדכן לבד כל דקה, אין צורך לרענן.";}}
 function updMv(){{
- document.getElementById("sg").textContent=M?M.gainers.length:"-";document.getElementById("sl2").textContent=M?M.losers.length:"-";
+ const w=mvWait();
+ document.getElementById("sg").textContent=M&&!w?M.gainers.length:"-";document.getElementById("sl2").textContent=M&&!w?M.losers.length:"-";
  const el=document.getElementById("mvnote");el.style.display=isMv()?"":"none";
  if(mvErr){{el.innerHTML='<span class="warn">'+mvErr+'</span>';return}}if(!M){{el.textContent="טוען...";return}}
+ if(w){{el.innerHTML='<span class="warn">'+w+'</span>';return}}
  const age=Math.round((Date.now()-Date.parse(M.utc))/60000);
  el.innerHTML=`GAINERS / LOSERS עודכנו ב-<b dir="ltr">${{M.il}}</b> (שעון ישראל${{age>=0?`, לפני ${{age}} דק'`:''}}) · עסקה אחרונה <bdi dir="ltr">${{M.last||"-"}}</bdi> שעון ניו יורק · ${{M.traded.toLocaleString()}} מניות נסחרו היום · שינוי של ${{M.move}}% ומעלה מול הסגירה הקודמת`+
   (age>10?' · <span class="warn">הרשימה לא מתעדכנת כרגע (מחוץ לשעות 11:00-23:30 או שאין מסחר) - מוצג המצב האחרון</span>':'');
@@ -521,7 +530,8 @@ function render(){{
  D.forEach(x=>{{const m=isPat?pats(x):x.pt;x._pts=m;x.pd=m.length?m.reduce((a,p)=>Math.abs(p.d)<Math.abs(a)?p.d:a,m[0].d):null}});
  let r;
  if(mv){{
-  if(!M){{tb.innerHTML=`<tr><td colspan="12" class="empty">${{mvErr||"טוען..."}}</td></tr>`;cur=[];document.getElementById("cnt").textContent="";return}}
+  const w=mvWait();
+  if(!M||w){{tb.innerHTML=`<tr><td colspan="12" class="empty">${{mvErr||w||"טוען..."}}</td></tr>`;cur=[];document.getElementById("cnt").textContent="";return}}
   r=(mode==="gainers"?M.gainers:M.losers).map(m=>{{const d=D.find(x=>x.t===m.t)||{{}};
    return {{t:m.t,n:m.n,p:m.p,pm:m.c,pc:m.pc,v:m.v,s:d.s??null,d:d.d??null,sl:d.sl??null,a:d.a??null,pt:d.pt||[],_pts:d.pt||[],pd:null,nw:m.news||null,vr:null,m:m.m,x:m.x,tv:m.t.replace("-","."),new:false,ok:!!d.ok}}}})
    .filter(x=>!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q));
