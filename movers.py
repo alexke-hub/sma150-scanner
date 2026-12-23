@@ -21,8 +21,11 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
+import numpy as np
 import pandas as pd
 import yfinance as yf
+
+from scanner import SMA_LEN, MIN_DIST, MAX_DIST, SLOPE_DAYS, MIN_SLOPE
 
 # ============================== CONFIG ==============================
 MOVE_PCT = 5.0            # % move vs previous close (up = GAINERS, down = LOSERS)
@@ -61,28 +64,72 @@ def _series(data, t, col, single):
     return s
 
 
-def prev_closes(tickers, today, chunk=200):
-    """Last regular-session close before today, per ticker (not adjusted - matches live prices)."""
-    out = {}
+def load_history(tickers, today, chunk=200):
+    """Per ticker, from daily bars before today:
+    prev[t] = last regular-session close (not adjusted - matches live prices),
+    hist[t] = numpy array of adjusted closes (for SMA150)."""
+    prev, hist = {}, {}
     for i in range(0, len(tickers), chunk):
         batch = tickers[i:i + chunk]
-        try:
-            data = yf.download(batch, period="7d", interval="1d", auto_adjust=False,
-                               group_by="ticker", threads=True, progress=False)
-        except Exception as e:
-            log(f"  prev-close batch failed: {e}")
-            continue
+        data = None
+        for attempt in range(3):
+            try:
+                data = yf.download(batch, period="1y", interval="1d", auto_adjust=False,
+                                   group_by="ticker", threads=True, progress=False)
+                break
+            except Exception as e:
+                log(f"  history batch retry {attempt + 1}: {e}")
+                time.sleep(3)
         if data is None or data.empty:
             continue
+        keep = np.array([d.date() < today for d in data.index])
         for t in batch:
-            s = _series(data, t, "Close", len(batch) == 1)
-            if s is None:
+            c = _series(data, t, "Close", len(batch) == 1)
+            a = _series(data, t, "Adj Close", len(batch) == 1)
+            if c is None:
                 continue
-            s = s.dropna()
-            s = s[[d.date() < today for d in s.index]]
-            if len(s):
-                out[t] = float(s.iloc[-1])
-    return out
+            c = c[keep].dropna()
+            if len(c):
+                prev[t] = float(c.iloc[-1])
+            a = (a[keep] if a is not None else c).dropna()
+            if len(a) >= SMA_LEN + SLOPE_DAYS:
+                hist[t] = a.to_numpy(dtype=float)
+        log(f"  history: {min(i + chunk, len(tickers))} / {len(tickers)}")
+    return prev, hist
+
+
+def sma_now(arr):
+    """Same numbers as scanner.analyze(): price, SMA150, distance %, slope %, days above SMA (of last 20)."""
+    cs = np.concatenate([[0.0], np.cumsum(arr)])
+    sma = lambda end: (cs[end] - cs[end - SMA_LEN]) / SMA_LEN       # SMA of arr[end-SMA_LEN:end]
+    n = len(arr)
+    s_now, s_then = sma(n), sma(n - SLOPE_DAYS)
+    if not (s_now > 0 and s_then > 0):
+        return None
+    above = sum(1 for k in range(n - 20, n) if arr[k] > sma(k + 1))
+    price = arr[-1]
+    return price, s_now, (price / s_now - 1) * 100, (s_now / s_then - 1) * 100, above
+
+
+def sma_list(uni, hist, prev, live):
+    """Stocks that pass the SMA150 rule right now (today's price appended as today's bar)."""
+    rows = []
+    for t, h in hist.items():
+        traded = t in live
+        arr = np.append(h, live[t][0]) if traded else h
+        r = sma_now(arr)
+        if not r:
+            continue
+        price, s, d, sl, above = r
+        if price < MIN_PRICE or not (MIN_DIST <= d <= MAX_DIST and sl >= MIN_SLOPE):
+            continue
+        info = uni.loc[t]
+        rows.append({"t": t, "n": str(info.get("Name", "") or ""), "x": str(info.get("Exchange", "") or ""),
+                     "m": round(float(info.get("MarketCap_B", 0) or 0), 1), "p": round(price, 2),
+                     "s": round(s, 2), "d": round(d, 2), "sl": round(sl, 2), "a": int(above),
+                     "c": round((live[t][0] / prev[t] - 1) * 100, 2) if traded and t in prev else None})
+    rows.sort(key=lambda r: abs(r["d"]))
+    return rows
 
 
 def live_prices(tickers, today, chunk=150):
@@ -190,9 +237,9 @@ def main():
     tickers = uni.index.tolist()
     start = time.time()
     today = dt.datetime.now(NY).date()
-    log(f"{len(tickers)} stocks · loading previous closes")
-    prev = prev_closes(tickers, today)
-    log(f"  {len(prev)} previous closes")
+    log(f"{len(tickers)} stocks · loading one year of daily closes")
+    prev, hist = load_history(tickers, today)
+    log(f"  {len(prev)} previous closes, {len(hist)} with enough history for SMA{SMA_LEN}")
     if len(prev) < 0.5 * len(tickers):
         sys.exit("Too few previous closes - stopping")
     # end at the next xx:04:30 / xx:34:30 that is at least 8 minutes away
@@ -224,17 +271,23 @@ def main():
                 attach_news(g + l)
             except Exception as e:
                 log(f"  news failed: {e}")
+            try:
+                sma = sma_list(uni, hist, prev, live)
+            except Exception as e:
+                log(f"  SMA list failed: {e}")
+                sma = None
             stamp = dt.datetime.now(dt.timezone.utc)
             payload = {"utc": stamp.isoformat(timespec="seconds"),
                        "ny": stamp.astimezone(NY).strftime("%Y-%m-%d %H:%M"),
                        "il": stamp.astimezone(IL).strftime("%d/%m/%Y %H:%M"),
                        "last": latest.strftime("%H:%M") if latest is not None else None,
                        "traded": len(live), "move": MOVE_PCT, "min_price": MIN_PRICE,
-                       "gainers": g, "losers": l}
+                       "gainers": g, "losers": l, "sma": sma}
             try:
                 publish(payload)
                 cycles += 1
-                log(f"{payload['ny']} NY · {len(live)} traded · {len(g)} gainers · {len(l)} losers "
+                log(f"{payload['ny']} NY · {len(live)} traded · {len(g)} gainers · {len(l)} losers · "
+                    f"{len(sma) if sma is not None else '-'} near SMA{SMA_LEN} "
                     f"({time.time() - t0:.0f}s)")
             except subprocess.CalledProcessError as e:
                 log(f"  publish failed: {e.stderr.strip()[:300]}")

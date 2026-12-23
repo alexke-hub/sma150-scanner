@@ -446,7 +446,7 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <div class="stats">
 <div class="stat g"><b id="sg">-</b><span>GAINERS (‎+5%)</span></div>
 <div class="stat l"><b id="sl2">-</b><span>LOSERS (‎-5%)</span></div>
-<div class="stat"><b>{n_sma}</b><span>ליד SMA150</span></div>
+<div class="stat"><b id="ssma">{n_sma}</b><span>ליד SMA150</span></div>
 <div class="stat"><b>{n_ch}</b><span>בתבנית גרף</span></div>
 <div class="stat"><b>{sum(1 for r in records if r['new'])}</b><span>חדשות מאתמול</span></div>
 <div class="stat"><b>{n_universe:,}</b><span>מניות נסרקו</span></div>
@@ -482,6 +482,7 @@ tbody tr{{cursor:pointer}}tr.sel td{{background:#22324f!important}}
 <script src="https://s3.tradingview.com/tv.js"></script>
 <script>
 const D={payload};
+const PREV=new Set({json.dumps(sorted(prev))});
 const DATA_DATE={json.dumps(str(data_date))};
 let sk="d",asc=true,cur=[],selT=null;
 const MV_URL="https://raw.githubusercontent.com/{repo}/live/movers.json";
@@ -494,7 +495,7 @@ function findX(t){{return cur.find(x=>x.t===t)||D.find(x=>x.t===t)}}
 async function loadMovers(){{
  try{{const r=await fetch(MV_URL+"?t="+Date.now(),{{cache:"no-store"}});if(!r.ok)throw new Error(r.status);M=await r.json();mvErr=null}}
  catch(e){{mvErr="לא הצלחתי לטעון את רשימת GAINERS / LOSERS ("+e.message+"). היא נוצרת בסריקה הראשונה אחרי העדכון."}}
- updMv();if(isMv())render();
+ updMv();if(isMv()||document.getElementById("mode").value==="sma")render();
 }}
 function nyNow(){{const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}}).formatToParts(new Date()).map(x=>[x.type,x.value]));
  return {{d:`${{p.year}}-${{p.month}}-${{p.day}}`,hm:+p.hour*100+ +p.minute,wd:p.weekday}}}}
@@ -503,9 +504,17 @@ function mvWait(){{if(!M)return null;const n=nyNow();if(M.ny.slice(0,10)===n.d)r
  if(n.wd==="Sat"||n.wd==="Sun")return "אין מסחר היום (סוף שבוע). הרשימה הבאה תופיע ביום המסחר הבא, דקות אחרי פתיחת הטרום מסחר (11:00 שעון ישראל).";
  if(n.hm<400)return "הטרום מסחר עוד לא נפתח. רשימת GAINERS / LOSERS של היום תופיע כמה דקות אחרי 11:00 שעון ישראל.";
  return "מכין את הרשימה של היום - היא תופיע תוך כמה דקות. הדף מתעדכן לבד כל דקה, אין צורך לרענן.";}}
+// live SMA150 list (recomputed every minute by movers.py), used when it is from today and fresh
+function smaLive(){{if(!M||!M.sma||mvWait())return null;if((Date.now()-Date.parse(M.utc))/60000>15)return null;return M.sma}}
+function liveSmaRecords(){{return smaLive().map(m=>{{const b=D.find(x=>x.t===m.t)||{{}};
+ return {{...b,t:m.t,n:b.n||m.n,p:m.p,s:m.s,d:m.d,sl:m.sl,a:m.a,pm:m.c,m:b.m??m.m,x:b.x||m.x,ok:true,new:!PREV.has(m.t),
+  tv:m.t.replace("-","."),pt:b.pt||[],_pts:b._pts||[],vr:b.vr??null,pd:b.pd??null}}}})}}
 function updMv(){{
- const w=mvWait();
+ const w=mvWait(),sl=smaLive();document.getElementById("ssma").textContent=sl?sl.length:{n_sma};
  document.getElementById("sg").textContent=M&&!w?M.gainers.length:"-";document.getElementById("sl2").textContent=M&&!w?M.losers.length:"-";
+ if(document.getElementById("mode").value==="sma"){{const el=document.getElementById("mvnote");el.style.display="";
+  el.innerHTML=sl?`רשימת SMA150 מחושבת מחדש כל דקה לפי המחיר העדכני · עודכנה ב-<b dir="ltr">${{M.il}}</b> (שעון ישראל, עסקה אחרונה <bdi dir="ltr">${{M.last||"-"}}</bdi> ניו יורק)`
+   :`רשימת SMA150 מהסריקה האחרונה (מתעדכנת כל דקה בשעות 11:00-23:30)`;return}}
  const el=document.getElementById("mvnote");el.style.display=isMv()?"":"none";
  if(mvErr){{el.innerHTML='<span class="warn">'+mvErr+'</span>';return}}if(!M){{el.textContent="טוען...";return}}
  if(w){{el.innerHTML='<span class="warn">'+w+'</span>';return}}
@@ -535,7 +544,7 @@ function render(){{
   r=(mode==="gainers"?M.gainers:M.losers).map(m=>{{const d=D.find(x=>x.t===m.t)||{{}};
    return {{t:m.t,n:m.n,p:m.p,pm:m.c,pc:m.pc,v:m.v,s:d.s??null,d:d.d??null,sl:d.sl??null,a:d.a??null,pt:d.pt||[],_pts:d.pt||[],pd:null,nw:m.news||null,vr:null,m:m.m,x:m.x,tv:m.t.replace("-","."),new:false,ok:!!d.ok}}}})
    .filter(x=>!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q));
- }}else r=D.filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
+ }}else r=(!isPat&&smaLive()?liveSmaRecords():D).filter(x=>(!q||x.t.toLowerCase().includes(q)||x.n.toLowerCase().includes(q))&&(!on||x.new)&&
   (isPat?(x._pts.length&&(!andsma||smaPass(x))):smaPass(x)));
  r.sort((a,b)=>{{let A=a[sk],B=b[sk];if((sk==="d"||sk==="pd")&&A!=null&&B!=null){{A=Math.abs(A);B=Math.abs(B)}}if(A==null)A=asc?1e9:-1e9;if(B==null)B=asc?1e9:-1e9;return (A>B?1:A<B?-1:0)*(asc?1:-1)}});
  cur=r;document.getElementById("cnt").textContent=r.length+" מניות ברשימה";
