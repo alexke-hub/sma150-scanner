@@ -160,6 +160,57 @@ def download_closes(tickers, chunk=100):
     return out
 
 
+def yahoo_quotes(tickers, chunk=150):
+    """Live quotes from Yahoo (the numbers its website shows), in batches.
+    Returns {ticker: (price, volume, prev_close, time_ny)} for stocks that traded today
+    (pre-market, regular session or after-hours). prev_close = official close of the last session."""
+    from concurrent.futures import ThreadPoolExecutor
+    from yfinance.data import YfData
+    ny = ZoneInfo("America/New_York")
+    today = dt.datetime.now(ny).date()
+    yfd = YfData()
+    fields = ("symbol,regularMarketPrice,regularMarketTime,regularMarketPreviousClose,regularMarketVolume,"
+              "preMarketPrice,preMarketTime,postMarketPrice,postMarketTime")
+
+    def one(batch):
+        for attempt in range(2):
+            try:
+                j = yfd.get_raw_json("https://query1.finance.yahoo.com/v7/finance/quote",
+                                     params={"symbols": ",".join(batch), "fields": fields})
+                return (j.get("quoteResponse") or {}).get("result") or []
+            except Exception as e:
+                err = e
+                time.sleep(2)
+        log(f"  quote batch failed: {err}")
+        return []
+
+    t2d = lambda ts: dt.datetime.fromtimestamp(ts, ny) if ts else None
+    out = {}
+    batches = [tickers[i:i + chunk] for i in range(0, len(tickers), chunk)]
+    with ThreadPoolExecutor(4) as ex:
+        for res in ex.map(one, batches):
+            for q in res:
+                t = q.get("symbol")
+                rt, rp = t2d(q.get("regularMarketTime")), q.get("regularMarketPrice")
+                if not t or not rt or not rp:
+                    continue
+                cand, vol = [], 0
+                if rt.date() == today:
+                    prev = q.get("regularMarketPreviousClose")
+                    cand.append((rt, rp))
+                    vol = q.get("regularMarketVolume") or 0
+                else:
+                    prev = rp                      # regular session not started yet: last price = last close
+                for k in ("preMarket", "postMarket"):
+                    pt, pp = t2d(q.get(k + "Time")), q.get(k + "Price")
+                    if pt and pp and pt.date() == today:
+                        cand.append((pt, pp))
+                if cand and prev:
+                    ts, price = max(cand, key=lambda x: x[0])
+                    out[t] = (float(price), float(vol), float(prev), ts)
+    return out
+
+
 def apply_premarket(closes, chunk=100):
     """Add today's latest trade (pre-market or regular session, New York time) as today's bar.
     Returns (closes, {ticker: (price, prev_close)}, latest_time_str)."""
@@ -198,6 +249,16 @@ def apply_premarket(closes, chunk=100):
             ts = s.index[-1]
             latest = ts if latest is None or ts > latest else latest
         log(f"  live prices: {min(i + chunk, len(tickers))} / {len(tickers)} ({len(pm)} traded)")
+    try:
+        qs = yahoo_quotes(tickers)
+    except Exception as e:
+        log(f"  quotes failed: {e}")
+        qs = {}
+    if qs:
+        for t, (price, vol, prev, ts) in qs.items():
+            pm[t] = price
+            latest = ts if latest is None or ts > latest else latest
+        log(f"  live quotes: {len(qs)} stocks traded today")
     out, info, added = {}, {}, 0
     for t, c in closes.items():
         c = c.dropna()

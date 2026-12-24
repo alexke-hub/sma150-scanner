@@ -25,7 +25,7 @@ import numpy as np
 import pandas as pd
 import yfinance as yf
 
-from scanner import SMA_LEN, MIN_DIST, MAX_DIST, SLOPE_DAYS, MIN_SLOPE
+from scanner import SMA_LEN, MIN_DIST, MAX_DIST, SLOPE_DAYS, MIN_SLOPE, yahoo_quotes
 
 # ============================== CONFIG ==============================
 MOVE_PCT = 5.0            # % move vs previous close (up = GAINERS, down = LOSERS)
@@ -294,7 +294,21 @@ def main():
         if (now.hour, now.minute) > STOP_NY or time.time() - start > RUN_MINUTES * 60 or now >= deadline:
             break
         t0 = time.time()
-        live, latest = live_prices(list(prev), today)
+        # live prices: Yahoo quotes first (they have pre-market prices even when Yahoo's minute bars
+        # don't, e.g. on Christmas Eve); minute bars only if the quotes fail
+        live, latest = {}, None
+        try:
+            qs = yahoo_quotes(list(prev))
+        except Exception as e:
+            log(f"  quotes failed: {e}")
+            qs = {}
+        for t, (price, vol, qprev, ts) in qs.items():
+            live[t] = (price, vol)
+            if qprev:
+                prev[t] = qprev                      # official previous close
+            latest = ts if latest is None or ts > latest else latest
+        if not live:
+            live, latest = live_prices(list(prev), today)
         if live:
             g, l = [], []
             for t, (price, vol) in live.items():
