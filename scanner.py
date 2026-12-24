@@ -32,6 +32,8 @@ SLOPE_DAYS = 20           # trading days used to measure SMA slope
 MIN_SLOPE = 0.0           # % change of SMA150 over SLOPE_DAYS (0 = flat or rising)
 EXCHANGES = ["NMS", "NGM", "NCM", "NYQ", "ASE"]
 
+MAX_SPREAD = 2.0          # % - an extended-hours price counts only if bid/ask spread is at most this
+                          #     (filters lone trades in thin pre-market, e.g. BSY +7.6% on one print)
 USE_PREMARKET = True      # use today's latest price (pre-market or regular session) as today's bar
 
 # ---- Cup & Handle (ספל וידית) - detected on daily closes ----
@@ -170,7 +172,7 @@ def yahoo_quotes(tickers, chunk=150):
     today = dt.datetime.now(ny).date()
     yfd = YfData()
     fields = ("symbol,regularMarketPrice,regularMarketTime,regularMarketPreviousClose,regularMarketVolume,"
-              "preMarketPrice,preMarketTime,postMarketPrice,postMarketTime")
+              "preMarketPrice,preMarketTime,postMarketPrice,postMarketTime,bid,ask")
 
     def one(batch):
         for attempt in range(2):
@@ -197,17 +199,25 @@ def yahoo_quotes(tickers, chunk=150):
                 cand, vol = [], 0
                 if rt.date() == today:
                     prev = q.get("regularMarketPreviousClose")
-                    cand.append((rt, rp))
+                    cand.append((rt, rp, True))
                     vol = q.get("regularMarketVolume") or 0
                 else:
                     prev = rp                      # regular session not started yet: last price = last close
                 for k in ("preMarket", "postMarket"):
                     pt, pp = t2d(q.get(k + "Time")), q.get(k + "Price")
                     if pt and pp and pt.date() == today:
-                        cand.append((pt, pp))
-                if cand and prev:
-                    ts, price = max(cand, key=lambda x: x[0])
-                    out[t] = (float(price), float(vol), float(prev), ts)
+                        cand.append((pt, pp, False))
+                if not (cand and prev):
+                    continue
+                ts, price, regular = max(cand, key=lambda x: x[0])
+                if not regular:
+                    # outside regular hours trades are thin: require a tight bid/ask around the price
+                    bid, ask = q.get("bid") or 0, q.get("ask") or 0
+                    if bid > 0 and ask > 0:
+                        spread = (ask - bid) / ((ask + bid) / 2) * 100
+                        if spread > MAX_SPREAD or not (bid * 0.995 <= price <= ask * 1.005):
+                            continue
+                out[t] = (float(price), float(vol), float(prev), ts)
     return out
 
 
