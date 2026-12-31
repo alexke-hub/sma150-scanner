@@ -1,647 +1,649 @@
 Ticker,Price,SMA150,Dist_%,Slope_%,Above_20d,Last_Date,SMA_OK,PM,PM_Chg_%,PT,VR,CH,CH_Pivot,CH_PivotDist_%,CH_Depth_%,CH_Weeks,CH_Handle_%,Name,Exchange,MarketCap_B
-GATX,177.22,177.24,-0.01,0.27,15,2026-12-31,True,True,-2.1,[],0.77,,,,,,,GATX Corporation,NYSE,6.32
+XHR,19.75,19.75,0.02,3.08,20,2026-12-31,True,True,-2.18,[],0.6,,,,,,,"Xenia Hotels & Resorts, Inc.",NYSE,2.0
 DOC,20.08,20.08,-0.02,1.35,13,2026-12-31,True,True,-2.29,[],0.87,,,,,,,"Healthpeak Properties, Inc.",NYSE,14.92
-XHR,19.74,19.75,-0.03,3.08,19,2026-12-31,True,True,-2.23,[],0.6,,,,,,,"Xenia Hotels & Resorts, Inc.",NYSE,2.0
 ARES,126.26,126.2,0.04,1.03,17,2026-12-31,True,True,-0.82,[],0.5,,,,,,,Ares Management Corporation,NYSE,42.26
 LIN,499.37,499.16,0.04,0.16,16,2026-12-31,True,True,-1.36,[],0.49,,,,,,,Linde plc,NasdaqGS,232.42
-EQNR,39.67,39.69,-0.06,0.2,5,2026-12-31,True,True,0.92,[],0.77,,,,,,,Equinor ASA,NYSE,92.8
+TXR,45.91,45.93,-0.05,0.9,17,2026-12-31,True,True,1.71,[],1.6,,,,,,,Torex Resources Inc.,NYSE,4.05
 VNO,35.82,35.84,-0.07,2.02,15,2026-12-31,True,True,-2.34,[],0.58,,,,,,,Vornado Realty Trust,NYSE,7.47
-AIG,76.92,76.85,0.1,0.17,10,2026-12-31,True,True,-0.48,[],0.63,,,,,,,"American International Group, I",NYSE,40.07
-TXR,45.88,45.93,-0.12,0.9,17,2026-12-31,True,True,1.63,[],1.6,,,,,,,Torex Resources Inc.,NYSE,4.05
+GATX,177.36,177.24,0.07,0.27,16,2026-12-31,True,True,-2.02,[],0.77,,,,,,,GATX Corporation,NYSE,6.32
+AIG,76.93,76.85,0.11,0.17,10,2026-12-31,True,True,-0.47,[],0.63,,,,,,,"American International Group, I",NYSE,40.07
+HEI-A,247.0,247.33,-0.13,1.98,19,2026-12-31,True,True,-2.81,[],1.05,,,,,,,Heico Corporation,NYSE,35.53
 CSX,49.15,49.08,0.14,1.14,11,2026-12-31,True,True,-0.95,[],0.47,,,,,,,CSX Corporation,NasdaqGS,91.47
-HEI-A,246.95,247.33,-0.15,1.98,19,2026-12-31,True,True,-2.83,[],1.05,,,,,,,Heico Corporation,NYSE,35.53
-D,65.64,65.75,-0.15,0.68,12,2026-12-31,True,True,-0.93,[],0.66,,,,,,,"Dominion Energy, Inc.",NYSE,58.28
-ESNT,64.06,64.18,-0.19,0.82,8,2026-12-31,True,True,-0.05,[],0.47,,,,,,,Essent Group Ltd.,NYSE,5.64
+CNH,11.57,11.59,-0.15,1.59,15,2026-12-31,True,True,-1.36,[],0.63,,,,,,,CNH Industrial N.V.,NYSE,14.49
+ESNT,64.07,64.18,-0.17,0.82,8,2026-12-31,True,True,-0.03,[],0.47,,,,,,,Essent Group Ltd.,NYSE,5.64
+IT,175.83,176.14,-0.17,1.9,10,2026-12-31,True,True,-1.07,[],0.49,,,,,,,"Gartner, Inc.",NYSE,11.21
+D,65.63,65.75,-0.18,0.68,12,2026-12-31,True,True,-0.95,[],0.66,,,,,,,"Dominion Energy, Inc.",NYSE,58.28
+RLJ,11.59,11.61,-0.19,4.11,19,2026-12-31,True,True,-2.52,[],0.52,,,,,,,RLJ Lodging Trust,NYSE,1.82
+EQNR,39.62,39.69,-0.19,0.2,5,2026-12-31,True,True,0.78,[],0.77,,,,,,,Equinor ASA,NYSE,92.8
 TXRH,182.42,182.79,-0.2,1.04,12,2026-12-31,True,True,-1.64,[],0.73,,,,,,,"Texas Roadhouse, Inc.",NasdaqGS,12.17
-IT,175.76,176.13,-0.21,1.9,10,2026-12-31,True,True,-1.11,[],0.49,,,,,,,"Gartner, Inc.",NYSE,11.21
-ABG,201.01,200.59,0.21,0.73,15,2026-12-31,True,True,-0.54,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 210.54, ""d"": -4.53, ""tg"": 264.02, ""info"": ""ספל 13.6 שבועות בעומק 25.4% · ידית 7.0%""}]",0.61,handle,210.54,-4.53,25.4,13.6,7.0,Asbury Automotive Group Inc,NYSE,3.63
-CNI,121.96,122.23,-0.22,1.25,12,2026-12-31,True,True,-1.53,[],0.55,,,,,,,Canadian National Railway Compa,NYSE,74.27
-AEE,107.35,107.59,-0.22,0.1,12,2026-12-31,True,True,-0.59,[],0.55,,,,,,,Ameren Corporation,NYSE,29.91
-WAB,282.19,282.82,-0.22,1.19,16,2026-12-31,True,True,-1.87,[],0.59,,,,,,,Westinghouse Air Brake Technolo,NYSE,48.25
-FLR,50.34,50.46,-0.23,0.88,13,2026-12-31,True,True,-1.6,[],0.48,,,,,,,Fluor Corporation,NYSE,6.56
-CNH,11.56,11.59,-0.24,1.59,15,2026-12-31,True,True,-1.45,[],0.63,,,,,,,CNH Industrial N.V.,NYSE,14.49
-CWK,13.23,13.19,0.25,0.1,16,2026-12-31,True,True,-0.79,[],0.39,,,,,,,Cushman & Wakefield Ltd.,NYSE,3.13
+FLR,50.35,50.46,-0.21,0.88,13,2026-12-31,True,True,-1.58,[],0.48,,,,,,,Fluor Corporation,NYSE,6.56
+VIK,93.31,93.1,0.22,1.98,20,2026-12-31,True,True,-1.68,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 103.11, ""d"": -9.51, ""tg"": 131.77, ""info"": ""ספל 17.6 שבועות בעומק 27.8% · ידית 9.5%""}]",0.51,handle,103.11,-9.51,27.8,17.6,9.5,Viking Holdings Ltd,NYSE,41.99
+CNI,121.95,122.23,-0.23,1.25,12,2026-12-31,True,True,-1.53,[],0.55,,,,,,,Canadian National Railway Compa,NYSE,74.27
+WAB,282.17,282.82,-0.23,1.19,16,2026-12-31,True,True,-1.88,[],0.59,,,,,,,Westinghouse Air Brake Technolo,NYSE,48.25
+ABG,201.13,200.59,0.27,0.73,15,2026-12-31,True,True,-0.48,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 210.54, ""d"": -4.47, ""tg"": 264.02, ""info"": ""ספל 13.6 שבועות בעומק 25.4% · ידית 7.0%""}]",0.61,handle,210.54,-4.47,25.4,13.6,7.0,Asbury Automotive Group Inc,NYSE,3.63
+CWK,13.23,13.19,0.28,0.1,16,2026-12-31,True,True,-0.75,[],0.39,,,,,,,Cushman & Wakefield Ltd.,NYSE,3.13
+FERG,235.18,234.53,0.28,0.53,20,2026-12-31,True,True,-1.56,[],0.51,,,,,,,Ferguson Enterprises Inc.,NYSE,46.26
 BSY,35.91,35.81,0.28,2.49,20,2026-12-31,True,True,-0.72,[],0.61,,,,,,,"Bentley Systems, Incorporated",NasdaqGS,10.94
-FERG,235.24,234.53,0.3,0.53,20,2026-12-31,True,True,-1.53,[],0.51,,,,,,,Ferguson Enterprises Inc.,NYSE,46.26
-ES,68.74,68.94,-0.3,0.56,13,2026-12-31,True,True,-0.56,[],0.5,,,,,,,Eversource Energy (D/B/A),NYSE,26.04
-RLJ,11.57,11.61,-0.32,4.11,19,2026-12-31,True,True,-2.65,[],0.52,,,,,,,RLJ Lodging Trust,NYSE,1.82
-ITW,272.75,273.63,-0.32,1.41,15,2026-12-31,True,True,-1.46,[],0.63,,,,,,,Illinois Tool Works Inc.,NYSE,78.67
-MKL,1871.46,1865.49,0.32,0.29,10,2026-12-31,True,True,-0.57,[],0.7,,,,,,,Markel Group Inc.,NYSE,23.02
+ITW,272.77,273.63,-0.31,1.41,15,2026-12-31,True,True,-1.46,[],0.63,,,,,,,Illinois Tool Works Inc.,NYSE,78.67
+ES,68.73,68.94,-0.31,0.56,13,2026-12-31,True,True,-0.58,[],0.5,,,,,,,Eversource Energy (D/B/A),NYSE,26.04
+AEE,107.25,107.59,-0.31,0.1,12,2026-12-31,True,True,-0.68,[],0.55,,,,,,,Ameren Corporation,NYSE,29.91
+AGNCN,25.2,25.12,0.32,0.35,16,2026-12-31,True,True,-1.68,[],0.86,,,,,,,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
 ECPG,96.91,96.6,0.33,2.44,20,2026-12-31,True,True,-0.11,[],0.37,,,,,,,Encore Capital Group Inc,NasdaqGS,2.02
-SRG-PA,20.25,20.32,-0.35,0.42,1,2026-12-31,True,True,0.65,[],1.04,,,,,,,Seritage Growth Properties 7.00,NYSE,0.0
-KHC,24.07,23.98,0.36,1.2,13,2026-12-31,True,True,0.38,[],0.68,,,,,,,The Kraft Heinz Company,NYSE,28.39
-AGNCN,25.21,25.12,0.36,0.35,16,2026-12-31,True,True,-1.64,[],0.86,,,,,,,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
+SRG-PA,20.25,20.32,-0.36,0.42,1,2026-12-31,True,True,0.64,[],1.04,,,,,,,Seritage Growth Properties 7.00,NYSE,0.0
 EVRG,82.56,82.86,-0.36,0.48,12,2026-12-31,True,True,-0.9,[],0.67,,,,,,,"Evergy, Inc.",NasdaqGS,19.54
-BIO,346.11,347.4,-0.37,3.39,17,2026-12-31,True,True,0.08,[],0.6,,,,,,,"Bio-Rad Laboratories, Inc.",NYSE,9.3
-CMS,69.38,69.64,-0.39,-0.48,11,2026-12-31,False,True,-0.69,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 70.56, ""d"": -1.69, ""tg"": 82.58, ""info"": ""ראש 8.5% מתחת לכתפיים · 27.2 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 70.56, ""d"": -1.69, ""tg"": 86.02, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.59,,,,,,,CMS Energy Corporation,NYSE,21.91
 RYAAY,57.11,57.34,-0.4,0.27,11,2026-12-31,True,True,-2.48,[],0.49,,,,,,,Ryanair Holdings plc,NasdaqGS,30.33
+BIO,346.02,347.4,-0.4,3.39,17,2026-12-31,True,True,0.05,[],0.6,,,,,,,"Bio-Rad Laboratories, Inc.",NYSE,9.3
+MKL,1873.04,1865.5,0.4,0.29,10,2026-12-31,True,True,-0.48,[],0.7,,,,,,,Markel Group Inc.,NYSE,23.02
 LAMR,149.89,150.49,-0.4,0.78,14,2026-12-31,True,True,-1.13,[],0.55,,,,,,,Lamar Advertising Company,NasdaqGS,15.4
 ZBRA,323.09,321.81,0.4,3.47,15,2026-12-31,True,True,-0.82,[],0.29,,,,,,,Zebra Technologies Corporation,NasdaqGS,15.34
+CMS,69.36,69.64,-0.41,-0.48,11,2026-12-31,False,True,-0.72,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 70.56, ""d"": -1.71, ""tg"": 82.58, ""info"": ""ראש 8.5% מתחת לכתפיים · 27.2 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 70.56, ""d"": -1.71, ""tg"": 86.02, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.59,,,,,,,CMS Energy Corporation,NYSE,21.91
+SPHR,139.14,138.57,0.41,0.47,15,2026-12-31,True,True,-1.77,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 151.81, ""d"": -8.35, ""tg"": 198.11, ""info"": ""ספל 12.6 שבועות בעומק 30.5% · ידית 11.9%""}]",0.82,handle,151.81,-8.35,30.5,12.6,11.9,Sphere Entertainment Co.,NYSE,5.14
 POOL,193.05,192.27,0.41,1.55,20,2026-12-31,True,True,-1.98,[],0.43,,,,,,,Pool Corporation,NasdaqGS,7.04
 CALY,16.38,16.45,-0.42,1.56,18,2026-12-31,True,True,0.06,[],0.82,,,,,,,Callaway Golf Company,NYSE,2.87
 LNTH,102.35,101.93,0.42,1.16,20,2026-12-31,True,True,-0.08,[],0.26,,,,,,,"Lantheus Holdings, Inc.",NasdaqGM,6.7
-SPHR,139.16,138.57,0.43,0.47,15,2026-12-31,True,True,-1.75,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 151.81, ""d"": -8.33, ""tg"": 198.11, ""info"": ""ספל 12.6 שבועות בעומק 30.5% · ידית 11.9%""}]",0.82,handle,151.81,-8.33,30.5,12.6,11.9,Sphere Entertainment Co.,NYSE,5.14
-CTS,60.08,60.34,-0.43,0.0,7,2026-12-31,True,True,-0.87,[],0.75,,,,,,,CTS Corporation,NYSE,1.73
+LTH,42.52,42.34,0.43,4.27,20,2026-12-31,True,True,-2.39,[],0.35,,,,,,,"Life Time Group Holdings, Inc.",NYSE,10.15
 VRTX,512.34,510.09,0.44,2.45,20,2026-12-31,True,True,-0.29,[],0.45,,,,,,,Vertex Pharmaceuticals Incorpor,NasdaqGS,130.28
-HAYW,14.77,14.7,0.46,1.37,20,2026-12-31,True,True,-1.4,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 17.07, ""d"": -13.47, ""tg"": 22.94, ""info"": ""ספל 22.0 שבועות בעומק 34.4% · ידית 13.5%""}]",0.46,handle,17.07,-13.47,34.4,22.0,13.5,"Hayward Holdings, Inc.",NYSE,3.12
+HTGC,15.84,15.77,0.45,0.73,10,2026-12-31,True,True,-0.5,[],0.96,,,,,,,"Hercules Capital, Inc.",NYSE,3.02
+KHC,23.88,23.98,-0.45,1.2,12,2026-12-31,True,True,-0.44,[],0.68,,,,,,,The Kraft Heinz Company,NYSE,28.39
 IMAX,48.26,48.03,0.48,3.99,20,2026-12-31,True,True,-0.82,[],0.61,,,,,,,Imax Corporation,NYSE,2.69
-EQH,49.67,49.91,-0.49,2.37,10,2026-12-31,True,True,-0.3,[],0.62,,,,,,,"Equitable Holdings, Inc.",NYSE,13.29
+BF-A,28.06,27.92,0.51,1.35,20,2026-12-31,True,True,0.07,[],0.55,,,,,,,Brown Forman Inc,NYSE,12.87
 WWD,359.0,357.2,0.51,0.17,16,2026-12-31,True,True,-2.12,[],0.45,,,,,,,"Woodward, Inc.",NasdaqGS,21.4
-MSM,118.64,119.26,-0.52,1.56,8,2026-12-31,True,True,-0.74,[],0.61,,,,,,,"MSC Industrial Direct Company, ",NYSE,6.67
-WKC,35.22,35.04,0.52,3.17,19,2026-12-31,True,True,-0.96,[],0.73,,,,,,,World Kinect Corporation,NYSE,1.82
-BF-A,28.06,27.92,0.52,1.35,20,2026-12-31,True,True,0.09,[],0.55,,,,,,,Brown Forman Inc,NYSE,12.87
-EPR,58.44,58.13,0.53,0.96,20,2026-12-31,True,True,-2.13,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 61.44, ""d"": -4.88, ""tg"": 68.87, ""info"": ""ספל 16.6 שבועות בעומק 12.1% · ידית 5.5%""}]",0.69,handle,61.44,-4.88,12.1,16.6,5.5,EPR Properties,NYSE,4.53
+HAYW,14.78,14.7,0.53,1.37,20,2026-12-31,True,True,-1.34,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 17.07, ""d"": -13.42, ""tg"": 22.94, ""info"": ""ספל 22.0 שבועות בעומק 34.4% · ידית 13.4%""}]",0.46,handle,17.07,-13.42,34.4,22.0,13.4,"Hayward Holdings, Inc.",NYSE,3.12
+MSM,118.63,119.26,-0.53,1.56,8,2026-12-31,True,True,-0.74,[],0.61,,,,,,,"MSC Industrial Direct Company, ",NYSE,6.67
+AM,21.07,21.18,-0.54,-0.16,8,2026-12-31,False,True,-0.85,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 21.56, ""d"": -2.26, ""tg"": 24.1, ""info"": ""ראש 3.7% מתחת לכתפיים · 8.4 שבועות""}]",0.62,,,,,,,Antero Midstream Corporation,NYSE,10.04
 MANU,21.75,21.87,-0.54,1.94,15,2026-12-31,True,True,-1.18,[],0.52,,,,,,,Manchester,NYSE,3.8
-PPG,113.75,114.36,-0.54,1.46,18,2026-12-31,True,True,-1.51,[],0.46,,,,,,,"PPG Industries, Inc.",NYSE,25.51
-AM,21.07,21.18,-0.56,-0.17,8,2026-12-31,False,True,-0.87,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 21.56, ""d"": -2.28, ""tg"": 24.1, ""info"": ""ראש 3.7% מתחת לכתפיים · 8.4 שבועות""}]",0.62,,,,,,,Antero Midstream Corporation,NYSE,10.04
-AON,324.78,326.6,-0.56,0.42,8,2026-12-31,True,True,-0.34,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 340.14, ""d"": -4.52, ""tg"": 450.8, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 21.8 שבועות""}]",0.51,,,,,,,Aon plc,NYSE,69.14
-HEI,337.46,335.58,0.56,2.39,20,2026-12-31,True,True,-2.79,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 366.71, ""d"": -7.98, ""tg"": 444.09, ""info"": ""ספל 15.4 שבועות בעומק 21.1% · ידית 8.2%""}]",0.71,handle,366.71,-7.98,21.1,15.4,8.2,Heico Corporation,NYSE,48.54
-CXW,31.27,31.09,0.58,4.92,19,2026-12-31,True,True,-0.48,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 32.68, ""d"": -4.31, ""tg"": 38.24, ""info"": ""ספל 10.0 שבועות בעומק 17.0% · ידית 4.3%""}]",0.46,handle,32.68,-4.31,17.0,10.0,4.3,"CoreCivic, Inc.",NYSE,2.72
-KSPI,88.01,88.54,-0.59,0.71,6,2026-12-31,True,True,0.14,[],0.64,,,,,,,Joint Stock Company Kaspi.kz - ,NasdaqGS,16.7
-VIK,92.54,93.09,-0.59,1.98,19,2026-12-31,True,True,-2.49,[],0.51,,,,,,,Viking Holdings Ltd,NYSE,41.99
+PPG,113.74,114.36,-0.55,1.46,18,2026-12-31,True,True,-1.52,[],0.46,,,,,,,"PPG Industries, Inc.",NYSE,25.51
+WKC,35.23,35.04,0.55,3.17,19,2026-12-31,True,True,-0.93,[],0.73,,,,,,,World Kinect Corporation,NYSE,1.82
+AON,324.77,326.6,-0.56,0.42,8,2026-12-31,True,True,-0.35,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 340.14, ""d"": -4.52, ""tg"": 450.8, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 21.8 שבועות""}]",0.51,,,,,,,Aon plc,NYSE,69.14
+KSPI,88.04,88.54,-0.56,0.71,6,2026-12-31,True,True,0.17,[],0.64,,,,,,,Joint Stock Company Kaspi.kz - ,NasdaqGS,16.7
+EPR,58.47,58.13,0.58,0.96,20,2026-12-31,True,True,-2.08,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 61.44, ""d"": -4.83, ""tg"": 68.87, ""info"": ""ספל 16.6 שבועות בעומק 12.1% · ידית 5.5%""}]",0.69,handle,61.44,-4.83,12.1,16.6,5.5,EPR Properties,NYSE,4.53
+ELS,61.29,61.65,-0.58,0.22,13,2026-12-31,True,True,-1.1,[],0.53,,,,,,,"Equity Lifestyle Properties, In",NYSE,12.47
+CTS,59.99,60.34,-0.58,0.0,7,2026-12-31,True,True,-1.02,[],0.75,,,,,,,CTS Corporation,NYSE,1.73
+LCII,95.41,95.97,-0.59,-1.41,12,2026-12-31,False,True,-0.91,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 105.94, ""d"": -9.94, ""tg"": 134.12, ""info"": ""ספל 14.0 שבועות בעומק 26.6% · ידית 11.0%""}]",0.18,handle,105.94,-9.94,26.6,14.0,11.0,LCI Industries,NYSE,2.34
+MSGE,79.27,78.8,0.6,2.57,20,2026-12-31,True,True,-2.32,[],0.33,,,,,,,Madison Square Garden Entertain,NYSE,3.85
+HEI,337.59,335.58,0.6,2.39,20,2026-12-31,True,True,-2.75,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 366.71, ""d"": -7.94, ""tg"": 444.09, ""info"": ""ספל 15.4 שבועות בעומק 21.1% · ידית 8.2%""}]",0.71,handle,366.71,-7.94,21.1,15.4,8.2,Heico Corporation,NYSE,48.54
+CXW,31.28,31.09,0.61,4.92,19,2026-12-31,True,True,-0.45,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 32.68, ""d"": -4.28, ""tg"": 38.24, ""info"": ""ספל 10.0 שבועות בעומק 17.0% · ידית 4.3%""}]",0.46,handle,32.68,-4.28,17.0,10.0,4.3,"CoreCivic, Inc.",NYSE,2.72
 DNTH,94.2,94.77,-0.61,1.32,14,2026-12-31,True,True,0.46,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 105.11, ""d"": -10.38, ""tg"": 140.74, ""info"": ""ספל 14.2 שבועות בעומק 33.9% · ידית 10.8%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 96.73, ""d"": -2.61, ""tg"": 120.75, ""info"": ""תורן +30% ב-7 ימים · דגל 9 ימים, תיקון 10.8%""}]",0.73,handle,105.11,-10.38,33.9,14.2,10.8,"Dianthus Therapeutics, Inc.",NasdaqCM,5.7
-ELS,61.27,61.65,-0.61,0.22,13,2026-12-31,True,True,-1.13,[],0.53,,,,,,,"Equity Lifestyle Properties, In",NYSE,12.47
-LCII,95.38,95.97,-0.62,-1.41,12,2026-12-31,False,True,-0.95,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 105.94, ""d"": -9.97, ""tg"": 134.12, ""info"": ""ספל 14.0 שבועות בעומק 26.6% · ידית 11.0%""}]",0.18,handle,105.94,-9.97,26.6,14.0,11.0,LCI Industries,NYSE,2.34
-PEG,73.6,74.06,-0.62,-0.44,11,2026-12-31,False,True,-0.84,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 75.1, ""d"": -1.99, ""tg"": 87.88, ""info"": ""ראש 7.7% מתחת לכתפיים · 27.4 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 75.1, ""d"": -1.99, ""tg"": 91.22, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.63,,,,,,,Public Service Enterprise Group,NYSE,37.0
 JKHY,154.91,153.95,0.62,1.46,15,2026-12-31,True,True,0.0,[],0.58,,,,,,,"Jack Henry & Associates, Inc.",NasdaqGS,10.78
-JNJ,257.1,258.73,-0.63,1.82,10,2026-12-31,True,True,-0.32,[],0.49,,,,,,,Johnson & Johnson,NYSE,620.92
-SBH,16.27,16.17,0.64,3.61,20,2026-12-31,True,True,-1.0,[],0.8,,,,,,,"Sally Beauty Holdings, Inc. (Na",NYSE,1.51
-CUZ,29.23,29.04,0.64,1.73,20,2026-12-31,True,True,-0.12,[],1.47,,,,,,,Cousins Properties Incorporated,NYSE,4.82
+PEG,73.6,74.06,-0.62,-0.44,11,2026-12-31,False,True,-0.84,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 75.1, ""d"": -1.99, ""tg"": 87.88, ""info"": ""ראש 7.7% מתחת לכתפיים · 27.4 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 75.1, ""d"": -1.99, ""tg"": 91.22, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.63,,,,,,,Public Service Enterprise Group,NYSE,37.0
+RHP,127.87,127.06,0.64,2.84,19,2026-12-31,True,True,-2.3,[],0.58,,,,,,,"Ryman Hospitality Properties, I",NYSE,9.03
+JNJ,257.09,258.73,-0.64,1.82,10,2026-12-31,True,True,-0.33,[],0.49,,,,,,,Johnson & Johnson,NYSE,620.92
 CZR,29.74,29.55,0.65,0.8,15,2026-12-31,True,True,0.04,[],0.44,,,,,,,"Caesars Entertainment, Inc.",NasdaqGS,6.06
-EMA,50.73,50.4,0.65,0.03,20,2026-12-31,True,True,-0.84,[],0.95,,,,,,,Emera Incorporated,NYSE,15.77
-RHP,127.89,127.06,0.66,2.84,19,2026-12-31,True,True,-2.28,[],0.58,,,,,,,"Ryman Hospitality Properties, I",NYSE,9.03
-ULS,79.56,80.1,-0.67,-2.91,7,2026-12-31,False,True,-1.12,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 83.41, ""d"": -4.62, ""tg"": 108.93, ""info"": ""ספל 18.4 שבועות בעומק 30.6% · ידית 6.5%""}]",0.75,handle,83.41,-4.62,30.6,18.4,6.5,UL Solutions Inc.,NYSE,16.25
-WDFC,218.29,219.77,-0.67,1.4,19,2026-12-31,True,True,-1.25,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 233.41, ""d"": -6.48, ""tg"": 279.63, ""info"": ""ספל 17.2 שבועות בעומק 19.8% · ידית 6.5%""}]",0.63,handle,233.41,-6.48,19.8,17.2,6.5,WD-40 Company,NasdaqGS,2.96
+ULS,79.57,80.1,-0.66,-2.91,7,2026-12-31,False,True,-1.11,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 83.41, ""d"": -4.6, ""tg"": 108.93, ""info"": ""ספל 18.4 שבועות בעומק 30.6% · ידית 6.5%""}]",0.75,handle,83.41,-4.6,30.6,18.4,6.5,UL Solutions Inc.,NYSE,16.25
 TVTX,56.93,56.55,0.67,3.33,19,2026-12-31,True,True,-0.35,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 58.04, ""d"": -1.92, ""tg"": 71.33, ""info"": ""תורן +28% ב-17 ימים · דגל 10 ימים, תיקון 5.2%""}]",0.32,,,,,,,"Travere Therapeutics, Inc.",NasdaqGM,5.48
-SHW,333.16,335.49,-0.69,1.49,19,2026-12-31,True,True,-1.2,[],0.46,,,,,,,Sherwin-Williams Company (The),NYSE,81.47
-HZN,75.26,74.74,0.7,0.84,20,2026-12-31,True,True,-0.65,[],0.54,,,,,,,BRIGHT HORIZON ENERGY CORPORATI,NYSE,10.36
-MSGE,79.35,78.8,0.7,2.58,20,2026-12-31,True,True,-2.22,[],0.33,,,,,,,Madison Square Garden Entertain,NYSE,3.85
-LW,49.08,49.44,-0.72,2.45,19,2026-12-31,True,True,-1.74,[],0.64,,,,,,,"Lamb Weston Holdings, Inc.",NYSE,6.88
+WDFC,218.29,219.77,-0.67,1.4,19,2026-12-31,True,True,-1.25,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 233.41, ""d"": -6.48, ""tg"": 279.63, ""info"": ""ספל 17.2 שבועות בעומק 19.8% · ידית 6.5%""}]",0.63,handle,233.41,-6.48,19.8,17.2,6.5,WD-40 Company,NasdaqGS,2.96
+SBH,16.28,16.17,0.67,3.61,20,2026-12-31,True,True,-0.97,[],0.8,,,,,,,"Sally Beauty Holdings, Inc. (Na",NYSE,1.51
+CUZ,29.24,29.04,0.69,1.74,20,2026-12-31,True,True,-0.07,[],1.47,,,,,,,Cousins Properties Incorporated,NYSE,4.82
+EMA,50.75,50.4,0.69,0.03,20,2026-12-31,True,True,-0.8,[],0.95,,,,,,,Emera Incorporated,NYSE,15.77
+LW,49.09,49.44,-0.7,2.45,19,2026-12-31,True,True,-1.72,[],0.64,,,,,,,"Lamb Weston Holdings, Inc.",NYSE,6.88
+MCO,474.39,477.81,-0.72,0.99,14,2026-12-31,True,True,-1.31,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 487.07, ""d"": -2.6, ""tg"": 527.19, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 7.8 שבועות""}]",0.97,,,,,,,Moody's Corporation,NYSE,82.88
+HZN,75.28,74.74,0.72,0.84,20,2026-12-31,True,True,-0.62,[],0.54,,,,,,,BRIGHT HORIZON ENERGY CORPORATI,NYSE,10.36
 SPSC,75.11,74.56,0.73,4.3,20,2026-12-31,True,True,-1.01,[],0.31,,,,,,,"SPS Commerce, Inc.",NasdaqGS,2.69
+AMG,370.61,367.91,0.73,3.23,20,2026-12-31,True,True,-0.5,[],0.81,,,,,,,"Affiliated Managers Group, Inc.",NYSE,9.2
 ICUI,164.41,163.21,0.73,3.61,20,2026-12-31,True,True,-0.99,[],0.46,,,,,,,"ICU Medical, Inc.",NasdaqGS,4.15
-MCO,474.28,477.81,-0.74,0.99,14,2026-12-31,True,True,-1.33,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 487.07, ""d"": -2.63, ""tg"": 527.19, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 7.8 שבועות""}]",0.97,,,,,,,Moody's Corporation,NYSE,82.88
+SHW,333.03,335.49,-0.73,1.49,19,2026-12-31,True,True,-1.24,[],0.46,,,,,,,Sherwin-Williams Company (The),NYSE,81.47
+CPK,129.47,130.47,-0.76,0.92,16,2026-12-31,True,True,-1.54,[],0.6,,,,,,,Chesapeake Utilities Corporatio,NYSE,3.21
+TEL,210.9,209.31,0.76,0.49,15,2026-12-31,True,True,-2.69,[],0.46,,,,,,,TE Connectivity plc,NYSE,62.13
 FIZZ,33.39,33.14,0.76,1.72,20,2026-12-31,True,True,-0.68,[],0.39,,,,,,,National Beverage Corp.,NasdaqGS,3.15
-ELF,95.94,95.21,0.77,7.83,20,2026-12-31,True,True,-0.33,[],0.96,,,,,,,"e.l.f. Beauty, Inc.",NYSE,5.69
-AMG,370.74,367.91,0.77,3.23,20,2026-12-31,True,True,-0.47,[],0.81,,,,,,,"Affiliated Managers Group, Inc.",NYSE,9.2
-ALV,117.45,118.38,-0.78,0.06,11,2026-12-31,True,True,-0.1,[],0.45,,,,,,,"Autoliv, Inc.",NYSE,8.47
+ALV,117.46,118.38,-0.78,0.06,11,2026-12-31,True,True,-0.09,[],0.45,,,,,,,"Autoliv, Inc.",NYSE,8.47
 HROW,35.52,35.8,-0.78,0.61,18,2026-12-31,True,True,-1.5,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 38.88, ""d"": -8.64, ""tg"": 53.69, ""info"": ""ספל 17.4 שבועות בעומק 38.1% · ידית 8.6%""}]",0.54,handle,38.88,-8.64,38.1,17.4,8.6,"Harrow, Inc.",NasdaqGM,1.35
-CPK,129.44,130.47,-0.79,0.92,16,2026-12-31,True,True,-1.56,[],0.6,,,,,,,Chesapeake Utilities Corporatio,NYSE,3.21
+ELF,95.95,95.21,0.78,7.83,20,2026-12-31,True,True,-0.32,[],0.96,,,,,,,"e.l.f. Beauty, Inc.",NYSE,5.69
 EVTC,29.2,29.44,-0.81,2.14,16,2026-12-31,True,True,-0.71,[],0.5,,,,,,,"Evertec, Inc.",NYSE,1.74
-HST,23.48,23.67,-0.82,2.1,19,2026-12-31,True,True,-2.85,[],0.51,,,,,,,"Host Hotels & Resorts, Inc.",NasdaqGS,16.79
-MDLZ,62.8,62.29,0.82,0.81,20,2026-12-31,True,True,-0.59,[],0.46,,,,,,,"Mondelez International, Inc.",NasdaqGS,79.96
+QTWO,60.08,59.6,0.81,2.92,15,2026-12-31,True,True,0.25,[],0.55,,,,,,,"Q2 Holdings, Inc.",NYSE,3.7
 NBIX,160.59,159.28,0.82,1.2,20,2026-12-31,True,True,0.07,[],0.37,,,,,,,"Neurocrine Biosciences, Inc.",NasdaqGS,16.24
-ALL-PB,25.04,25.25,-0.82,0.2,19,2026-12-31,True,True,-1.8,[],0.68,,,,,,,Allstate Corporation (The) 5.10,NYSE,0.0
-TEL,211.05,209.31,0.83,0.49,15,2026-12-31,True,True,-2.61,[],0.46,,,,,,,TE Connectivity plc,NYSE,62.13
-QTWO,60.1,59.6,0.84,2.92,15,2026-12-31,True,True,0.28,[],0.55,,,,,,,"Q2 Holdings, Inc.",NYSE,3.7
+MDLZ,62.8,62.29,0.82,0.81,20,2026-12-31,True,True,-0.59,[],0.46,,,,,,,"Mondelez International, Inc.",NasdaqGS,79.96
+HST,23.48,23.67,-0.82,2.1,19,2026-12-31,True,True,-2.85,[],0.51,,,,,,,"Host Hotels & Resorts, Inc.",NasdaqGS,16.79
+EVT,26.68,26.9,-0.83,0.59,5,2026-12-31,True,True,-1.11,[],1.55,,,,,,,Eaton Vance Tax Advantaged Divi,NYSE,2.01
 TPG,45.72,45.34,0.84,1.3,14,2026-12-31,True,True,-1.91,[],0.47,,,,,,,TPG Inc.,NasdaqGS,17.94
-EVT,26.67,26.9,-0.87,0.59,5,2026-12-31,True,True,-1.15,[],1.55,,,,,,,Eaton Vance Tax Advantaged Divi,NYSE,2.01
-HCC,86.33,87.12,-0.9,-0.3,5,2026-12-31,False,True,0.44,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 88.82, ""d"": -2.8, ""tg"": 103.39, ""info"": ""ספל 10.0 שבועות בעומק 16.4% · ידית 3.2%""}]",0.42,handle,88.82,-2.8,16.4,10.0,3.2,"Warrior Met Coal, Inc.",NYSE,4.54
-FHI,58.66,59.19,-0.9,1.26,14,2026-12-31,True,True,-0.91,[],0.45,,,,,,,"Federated Hermes, Inc.",NYSE,4.38
-AVY,173.23,171.67,0.91,1.56,20,2026-12-31,True,True,-1.05,[],0.63,,,,,,,Avery Dennison Corporation,NYSE,13.22
-STEW,18.15,17.98,0.92,0.78,17,2026-12-31,True,True,-1.2,[],1.42,,,,,,,"SRH Total Return Fund, Inc.",NYSE,1.77
-EFX,169.62,171.24,-0.95,0.61,11,2026-12-31,True,True,-0.31,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 185.68, ""d"": -8.65, ""tg"": 240.08, ""info"": ""ספל 13.2 שבועות בעומק 29.3% · ידית 10.4%""}]",0.57,handle,185.68,-8.65,29.3,13.2,10.4,"Equifax, Inc.",NYSE,19.91
-LOW,212.62,210.54,0.99,0.17,20,2026-12-31,True,True,-1.36,[],0.7,,,,,,,"Lowe's Companies, Inc.",NYSE,120.93
-INFY,11.93,11.81,0.99,0.31,20,2026-12-31,True,True,0.76,[],0.57,,,,,,,Infosys Limited,NYSE,47.96
+EQH,49.48,49.91,-0.87,2.36,10,2026-12-31,True,True,-0.68,[],0.62,,,,,,,"Equitable Holdings, Inc.",NYSE,13.29
+FHI,58.67,59.19,-0.88,1.26,14,2026-12-31,True,True,-0.9,[],0.45,,,,,,,"Federated Hermes, Inc.",NYSE,4.38
+HCC,86.34,87.12,-0.89,-0.3,5,2026-12-31,False,True,0.45,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 88.82, ""d"": -2.79, ""tg"": 103.39, ""info"": ""ספל 10.0 שבועות בעומק 16.4% · ידית 3.2%""}]",0.42,handle,88.82,-2.79,16.4,10.0,3.2,"Warrior Met Coal, Inc.",NYSE,4.54
+INFY,11.92,11.81,0.9,0.31,20,2026-12-31,True,True,0.68,[],0.57,,,,,,,Infosys Limited,NYSE,47.96
+ALL-PB,25.02,25.25,-0.9,0.2,19,2026-12-31,True,True,-1.88,[],0.68,,,,,,,Allstate Corporation (The) 5.10,NYSE,0.0
+AVY,173.28,171.67,0.94,1.56,20,2026-12-31,True,True,-1.02,[],0.63,,,,,,,Avery Dennison Corporation,NYSE,13.22
+EFX,169.6,171.24,-0.96,0.61,11,2026-12-31,True,True,-0.32,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 185.68, ""d"": -8.66, ""tg"": 240.08, ""info"": ""ספל 13.2 שבועות בעומק 29.3% · ידית 10.4%""}]",0.57,handle,185.68,-8.66,29.3,13.2,10.4,"Equifax, Inc.",NYSE,19.91
+GPK,10.36,10.26,0.98,0.86,14,2026-12-31,True,True,-1.89,[],0.79,,,,,,,Graphic Packaging Holding Compa,NYSE,3.13
+STEW,18.16,17.98,0.98,0.78,17,2026-12-31,True,True,-1.14,[],1.42,,,,,,,"SRH Total Return Fund, Inc.",NYSE,1.77
 VVV,35.28,34.94,0.99,1.57,20,2026-12-31,True,True,-2.33,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 39.52, ""d"": -10.73, ""tg"": 52.88, ""info"": ""ספל 18.4 שבועות בעומק 33.8% · ידית 10.7%""}]",0.66,handle,39.52,-10.73,33.8,18.4,10.7,Valvoline Inc.,NYSE,4.56
-MRK,137.35,135.99,1.0,2.67,19,2026-12-31,True,True,0.11,[],0.43,,,,,,,"Merck & Company, Inc.",NYSE,338.23
-CRBG,31.88,32.21,-1.02,2.32,8,2026-12-31,True,True,-0.28,[],0.87,,,,,,,Corebridge Financial Inc.,NYSE,14.02
+UNP,288.59,285.74,1.0,1.17,15,2026-12-31,True,True,-0.89,[],0.63,,,,,,,Union Pacific Corporation,NYSE,173.03
 SLAB,222.64,220.38,1.02,0.41,20,2026-12-31,True,True,-0.21,[],0.59,,,,,,,"Silicon Laboratories, Inc.",NasdaqGS,7.45
-GPK,10.36,10.26,1.02,0.86,14,2026-12-31,True,True,-1.85,[],0.79,,,,,,,Graphic Packaging Holding Compa,NYSE,3.13
+CRBG,31.88,32.21,-1.02,2.32,8,2026-12-31,True,True,-0.28,[],0.87,,,,,,,Corebridge Financial Inc.,NYSE,14.02
 SRAD,13.24,13.38,-1.03,-0.0,5,2026-12-31,True,True,1.07,[],0.46,,,,,,,Sportradar Group AG,NasdaqGS,3.88
-AOS,59.89,60.52,-1.04,1.12,18,2026-12-31,True,True,-1.45,[],0.51,,,,,,,A.O. Smith Corporation,NYSE,8.16
+LOW,212.71,210.54,1.03,0.17,20,2026-12-31,True,True,-1.32,[],0.7,,,,,,,"Lowe's Companies, Inc.",NYSE,120.93
+MRK,137.39,135.99,1.03,2.67,19,2026-12-31,True,True,0.14,[],0.43,,,,,,,"Merck & Company, Inc.",NYSE,338.23
+IEX,225.67,228.05,-1.04,1.17,14,2026-12-31,True,True,-1.51,[],0.42,,,,,,,IDEX Corporation,NYSE,16.83
 BZ,14.69,14.85,-1.06,1.32,13,2026-12-31,True,True,0.48,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 15.37, ""d"": -4.43, ""tg"": 18.69, ""info"": ""תורן +27% ב-20 ימים · דגל 13 ימים, תיקון 7.5%""}]",0.57,,,,,,,KANZHUN LIMITED - American Depo,NasdaqGS,6.24
-UNP,288.77,285.74,1.06,1.17,15,2026-12-31,True,True,-0.83,[],0.63,,,,,,,Union Pacific Corporation,NYSE,173.03
 CAR,136.96,138.43,-1.06,-1.87,10,2026-12-31,False,True,-2.52,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 148.46, ""d"": -7.75, ""tg"": 197.9, ""info"": ""ספל 15.6 שבועות בעומק 33.3% · ידית 7.7%""}]",1.34,handle,148.46,-7.75,33.3,15.6,7.7,"Avis Budget Group, Inc.",NasdaqGS,4.96
-LTH,42.79,42.34,1.06,4.27,20,2026-12-31,True,True,-1.77,[],0.35,,,,,,,"Life Time Group Holdings, Inc.",NYSE,10.15
-IEX,225.6,228.05,-1.07,1.17,14,2026-12-31,True,True,-1.54,[],0.42,,,,,,,IDEX Corporation,NYSE,16.83
+AOS,59.88,60.52,-1.06,1.12,18,2026-12-31,True,True,-1.46,[],0.51,,,,,,,A.O. Smith Corporation,NYSE,8.16
+RCL,296.91,293.81,1.06,2.53,20,2026-12-31,True,True,-3.25,[],0.52,,,,,,,Royal Caribbean Cruises Ltd.,NYSE,82.08
 REXR,35.82,36.21,-1.07,0.5,10,2026-12-31,True,True,-2.37,[],0.69,,,,,,,"Rexford Industrial Realty, Inc.",NYSE,7.99
 DNLI,21.72,21.96,-1.08,2.12,19,2026-12-31,True,True,-1.5,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 23.92, ""d"": -9.2, ""tg"": 31.45, ""info"": ""ספל 16.4 שבועות בעומק 31.5% · ידית 9.2%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 22.43, ""d"": -3.16, ""tg"": 28.35, ""info"": ""תורן +33% ב-19 ימים · דגל 11 ימים, תיקון 7.8%""}]",0.77,handle,23.92,-9.2,31.5,16.4,9.2,Denali Therapeutics Inc.,NasdaqGS,3.53
 CEG,267.18,264.29,1.09,-1.65,10,2026-12-31,False,True,-1.41,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 274.19, ""d"": -2.55, ""tg"": 329.92, ""info"": ""תורן +25% ב-8 ימים · דגל 5 ימים, תיקון 3.8%""}]",0.63,,,,,,,Constellation Energy Corporatio,NasdaqGS,95.28
-BF-B,27.0,27.3,-1.09,1.28,16,2026-12-31,True,True,0.07,[],0.74,,,,,,,Brown Forman Inc,NYSE,12.38
 TIGO,86.94,87.91,-1.1,0.5,3,2026-12-31,True,True,-0.14,[],0.27,,,,,,,Millicom International Cellular,NasdaqGS,14.6
-RCL,297.05,293.81,1.1,2.53,20,2026-12-31,True,True,-3.21,[],0.52,,,,,,,Royal Caribbean Cruises Ltd.,NYSE,82.08
-PBF,65.03,64.31,1.13,4.07,2,2026-12-31,True,True,3.73,[],0.66,,,,,,,PBF Energy Inc.,NYSE,7.61
+MDA,31.55,31.9,-1.11,-2.58,6,2026-12-31,False,True,-2.02,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 33.59, ""d"": -6.07, ""tg"": 42.96, ""info"": ""ספל 18.2 שבועות בעומק 27.9% · ידית 6.1%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.33, ""d"": -2.41, ""tg"": 40.23, ""info"": ""תורן +31% ב-20 ימים · דגל 7 ימים, תיקון 4.6%""}]",0.59,handle,33.59,-6.07,27.9,18.2,6.1,MDA Space Ltd.,NYSE,5.22
+RS,407.01,402.48,1.13,1.38,14,2026-12-31,True,True,-0.88,[],0.49,,,,,,,"Reliance, Inc.",NYSE,20.92
+COLD,14.99,14.82,1.14,1.65,20,2026-12-31,True,True,-3.97,[],0.71,,,,,,,"Americold Realty Trust, Inc.",NYSE,4.48
+BF-B,26.98,27.3,-1.16,1.28,16,2026-12-31,True,True,0.0,[],0.74,,,,,,,Brown Forman Inc,NYSE,12.38
 DXCM,81.9,80.95,1.17,2.43,5,2026-12-31,True,True,-0.13,[],0.3,,,,,,,"DexCom, Inc.",NasdaqGS,30.59
-RS,407.25,402.48,1.18,1.38,14,2026-12-31,True,True,-0.82,[],0.49,,,,,,,"Reliance, Inc.",NYSE,20.92
 CGON,72.5,71.65,1.18,2.32,20,2026-12-31,True,True,-1.97,[],0.35,,,,,,,"CG Oncology, Inc.",NasdaqGS,6.61
-COLD,15.0,14.82,1.2,1.65,20,2026-12-31,True,True,-3.91,[],0.71,,,,,,,"Americold Realty Trust, Inc.",NYSE,4.48
-CHE,502.29,508.38,-1.2,2.37,12,2026-12-31,True,True,-0.13,[],0.5,,,,,,,Chemed Corp,NYSE,6.52
-GDV,27.9,28.24,-1.21,-0.0,3,2026-12-31,True,True,-0.5,[],1.63,,,,,,,Gabelli Dividend & Income Trust,NYSE,2.43
-VTR,89.38,88.29,1.23,0.48,19,2026-12-31,True,True,-2.05,[],0.92,,,,,,,"Ventas, Inc.",NYSE,48.25
+PBF,65.07,64.31,1.19,4.07,2,2026-12-31,True,True,3.8,[],0.66,,,,,,,PBF Energy Inc.,NYSE,7.61
+TX,51.47,50.84,1.23,2.07,16,2026-12-31,True,True,-2.63,[],0.35,,,,,,,Ternium S.A. Ternium S.A.,NYSE,0.0
 FRPT,63.12,62.35,1.24,1.91,13,2026-12-31,True,True,1.71,[],0.8,,,,,,,"Freshpet, Inc.",NasdaqGM,3.0
-HTGC,15.97,15.77,1.27,0.74,10,2026-12-31,True,True,0.31,[],0.96,,,,,,,"Hercules Capital, Inc.",NYSE,3.02
-URI,1089.89,1076.2,1.27,1.99,15,2026-12-31,True,True,-2.7,[],0.45,,,,,,,"United Rentals, Inc.",NYSE,69.35
+VTR,89.39,88.29,1.24,0.48,19,2026-12-31,True,True,-2.04,[],0.92,,,,,,,"Ventas, Inc.",NYSE,48.25
+CHE,501.89,508.38,-1.28,2.37,12,2026-12-31,True,True,-0.21,[],0.5,,,,,,,Chemed Corp,NYSE,6.52
+TMUS,168.8,170.99,-1.28,-1.78,2,2026-12-31,False,True,0.43,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 169.4, ""d"": -0.35, ""tg"": 203.2, ""info"": ""ראש 5.6% מתחת לכתפיים · 20.4 שבועות""}]",0.45,,,,,,,"T-Mobile US, Inc.",NasdaqGS,178.04
+BLK,1104.59,1090.64,1.28,0.75,17,2026-12-31,True,True,-1.55,[],0.47,,,,,,,"BlackRock, Inc.",NYSE,173.25
+URI,1090.1,1076.2,1.29,1.99,15,2026-12-31,True,True,-2.68,[],0.45,,,,,,,"United Rentals, Inc.",NYSE,69.35
 SENEB,34.35,34.8,-1.29,3.13,19,2026-12-31,True,True,-9.05,[],0.0,,,,,,,Seneca Foods Corp.,NasdaqGS,1.28
-TMUS,168.79,170.99,-1.29,-1.78,2,2026-12-31,False,True,0.42,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 169.4, ""d"": -0.36, ""tg"": 203.2, ""info"": ""ראש 5.6% מתחת לכתפיים · 20.4 שבועות""}]",0.45,,,,,,,"T-Mobile US, Inc.",NasdaqGS,178.04
 SWKS,76.51,75.53,1.3,1.31,20,2026-12-31,True,True,-1.35,[],0.33,,,,,,,"Skyworks Solutions, Inc.",NasdaqGS,18.22
-DTE,134.24,136.01,-1.3,-0.52,6,2026-12-31,False,True,-0.56,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 134.55, ""d"": -0.22, ""tg"": 166.45, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.6,,,,,,,DTE Energy Company,NYSE,28.1
-RYZ,27.48,27.13,1.31,0.87,15,2026-12-31,True,True,-1.79,[],0.53,,,,,,,Ryerson Holding Corporation,NYSE,1.45
-BLK,1104.94,1090.64,1.31,0.75,17,2026-12-31,True,True,-1.52,[],0.47,,,,,,,"BlackRock, Inc.",NYSE,173.25
 PYPL,54.47,53.76,1.32,2.67,20,2026-12-31,True,True,-2.45,[],0.76,,,,,,,"PayPal Holdings, Inc.",NasdaqGS,46.38
-CP,91.35,90.14,1.34,0.82,14,2026-12-31,True,True,-1.38,[],0.61,,,,,,,Canadian Pacific Kansas City Li,NYSE,80.62
+PM,183.75,186.22,-1.32,0.47,4,2026-12-31,True,True,-0.4,[],0.59,,,,,,,Philip Morris International Inc,NYSE,287.54
 JCAP,19.23,19.49,-1.35,0.65,3,2026-12-31,True,True,0.52,[],1.33,,,,,,,"Jefferson Capital, Inc.",NasdaqGS,1.08
-PM,183.68,186.22,-1.36,0.47,4,2026-12-31,True,True,-0.43,[],0.59,,,,,,,Philip Morris International Inc,NYSE,287.54
-LHX,273.26,269.51,1.39,-1.75,8,2026-12-31,False,True,-0.96,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 277.67, ""d"": -1.59, ""tg"": 306.6, ""info"": ""טווח 9.4% · 2 נגיעות למעלה, 2 למטה · 8.2 שבועות""}]",0.49,,,,,,,"L3Harris Technologies, Inc.",NYSE,51.37
-MDA,31.46,31.9,-1.39,-2.58,6,2026-12-31,False,True,-2.3,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 33.59, ""d"": -6.34, ""tg"": 42.96, ""info"": ""ספל 18.2 שבועות בעומק 27.9% · ידית 6.3%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.33, ""d"": -2.68, ""tg"": 40.23, ""info"": ""תורן +31% ב-20 ימים · דגל 7 ימים, תיקון 4.6%""}]",0.59,handle,33.59,-6.34,27.9,18.2,6.3,MDA Space Ltd.,NYSE,5.22
-PFE,26.41,26.78,-1.4,1.05,8,2026-12-31,True,True,-0.55,[],0.75,,,,,,,"Pfizer, Inc.",NYSE,151.33
-MMS,60.0,59.16,1.42,0.13,20,2026-12-31,True,True,-0.84,[],0.42,,,,,,,"Maximus, Inc.",NYSE,3.18
-MD,27.5,27.1,1.46,3.25,20,2026-12-31,True,True,-1.19,[],0.69,,,,,,,"Pediatrix Medical Group, Inc.",NYSE,2.17
+TPR,132.0,130.23,1.36,-1.07,4,2026-12-31,False,True,-0.31,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 135.59, ""d"": -2.65, ""tg"": 153.58, ""info"": ""טווח 13.0% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",1.1,,,,,,,"Tapestry, Inc.",NYSE,26.02
+DKL,53.58,52.86,1.36,0.48,4,2026-12-31,True,True,-1.33,[],0.88,,,,,,,"Delek Logistics Partners, L.P.",NYSE,3.14
+DTE,134.15,136.01,-1.37,-0.52,6,2026-12-31,False,True,-0.63,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 134.55, ""d"": -0.3, ""tg"": 166.45, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.6,,,,,,,DTE Energy Company,NYSE,28.1
+RYZ,27.5,27.13,1.38,0.87,15,2026-12-31,True,True,-1.72,[],0.53,,,,,,,Ryerson Holding Corporation,NYSE,1.45
+CP,91.4,90.14,1.39,0.82,14,2026-12-31,True,True,-1.33,[],0.61,,,,,,,Canadian Pacific Kansas City Li,NYSE,80.62
+VLYPP,23.73,24.07,-1.41,0.01,0,2026-12-31,True,True,-0.29,[],1.54,,,,,,,Valley National Bancorp - 6.25%,NasdaqGS,0.0
+IVR-PC,23.64,23.31,1.43,0.05,2,2026-12-31,True,True,1.37,[],1.09,,,,,,,INVESCO MORTGAGE CAPITAL INC 7.,NYSE,0.0
+MMS,60.01,59.16,1.44,0.13,20,2026-12-31,True,True,-0.83,[],0.42,,,,,,,"Maximus, Inc.",NYSE,3.18
+AWR,86.19,84.94,1.47,2.27,20,2026-12-31,True,True,-0.29,[],1.41,,,,,,,American States Water Company,NYSE,3.43
 IPAR,119.31,117.59,1.47,4.92,20,2026-12-31,True,True,-0.74,[],0.59,,,,,,,"Interparfums, Inc.",NasdaqGS,3.85
-TPR,132.16,130.23,1.48,-1.07,4,2026-12-31,False,True,-0.19,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 135.59, ""d"": -2.53, ""tg"": 153.58, ""info"": ""טווח 13.0% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",1.1,,,,,,,"Tapestry, Inc.",NYSE,26.02
-AWR,86.21,84.95,1.49,2.27,20,2026-12-31,True,True,-0.27,[],1.41,,,,,,,American States Water Company,NYSE,3.43
-ARCC,17.98,18.25,-1.49,0.41,6,2026-12-31,True,True,0.11,[],1.48,,,,,,,Ares Capital Corporation,NasdaqGS,12.97
-H,177.29,179.98,-1.49,1.19,17,2026-12-31,True,True,-1.54,[],0.44,,,,,,,Hyatt Hotels Corporation,NYSE,16.82
+AME,235.3,238.83,-1.48,0.42,8,2026-12-31,True,True,-1.38,[],0.56,,,,,,,"AMETEK, Inc.",NYSE,54.71
+LHX,273.5,269.51,1.48,-1.75,8,2026-12-31,False,True,-0.87,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 277.67, ""d"": -1.5, ""tg"": 306.6, ""info"": ""טווח 9.4% · 2 נגיעות למעלה, 2 למטה · 8.2 שבועות""}]",0.49,,,,,,,"L3Harris Technologies, Inc.",NYSE,51.37
+NSC,329.32,324.5,1.48,0.58,12,2026-12-31,True,True,-0.63,[],0.91,,,,,,,Norfolk Southern Corporation,NYSE,74.44
 NVS,149.72,151.99,-1.49,0.27,7,2026-12-31,True,True,-0.41,[],0.38,,,,,,,Novartis AG,NYSE,283.94
-HQH,20.09,20.4,-1.5,1.78,17,2026-12-31,True,True,-0.1,[],1.27,,,,,,,Abrdn Healthcare Investors,NYSE,1.18
+ARCC,17.98,18.25,-1.49,0.41,6,2026-12-31,True,True,0.11,[],1.48,,,,,,,Ares Capital Corporation,NasdaqGS,12.97
 PECO,39.03,39.62,-1.5,0.15,12,2026-12-31,True,True,-1.51,[],0.67,,,,,,,"Phillips Edison & Company, Inc.",NasdaqGS,5.6
-IVR-PC,23.66,23.31,1.51,0.05,2,2026-12-31,True,True,1.46,[],1.09,,,,,,,INVESCO MORTGAGE CAPITAL INC 7.,NYSE,0.0
+MD,27.51,27.1,1.5,3.25,20,2026-12-31,True,True,-1.15,[],0.69,,,,,,,"Pediatrix Medical Group, Inc.",NYSE,2.17
 PAGP,26.08,25.69,1.52,1.09,14,2026-12-31,True,True,-0.95,[],0.69,,,,,,,"Plains GP Holdings, L.P.",NasdaqGS,6.14
-MAS,74.59,75.74,-1.52,2.14,19,2026-12-31,True,True,-2.28,[],0.47,,,,,,,Masco Corporation,NYSE,14.71
-WEX,177.23,174.58,1.52,2.67,16,2026-12-31,True,True,0.65,[],0.52,,,,,,,WEX Inc.,NYSE,5.79
-DKL,53.67,52.86,1.53,0.48,4,2026-12-31,True,True,-1.16,[],0.88,,,,,,,"Delek Logistics Partners, L.P.",NYSE,3.14
 KIM,24.43,24.06,1.53,1.12,20,2026-12-31,True,True,-1.53,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 25.76, ""d"": -5.17, ""tg"": 29.93, ""info"": ""ספל 17.2 שבועות בעומק 16.2% · ידית 5.6%""}]",0.79,handle,25.76,-5.17,16.2,17.2,5.6,Kimco Realty Corporation (HC),NYSE,16.49
-AME,235.15,238.83,-1.54,0.42,8,2026-12-31,True,True,-1.44,[],0.56,,,,,,,"AMETEK, Inc.",NYSE,54.71
-NSC,329.56,324.5,1.56,0.58,12,2026-12-31,True,True,-0.56,[],0.91,,,,,,,Norfolk Southern Corporation,NYSE,74.44
-J,142.73,140.53,1.56,2.9,20,2026-12-31,True,True,-0.79,[],0.74,,,,,,,Jacobs Solutions Inc.,NYSE,16.69
-SPG,218.43,214.99,1.6,1.72,20,2026-12-31,True,True,-1.6,[],0.74,,,,,,,"Simon Property Group, Inc.",NYSE,84.03
+J,142.7,140.53,1.54,2.9,20,2026-12-31,True,True,-0.81,[],0.74,,,,,,,Jacobs Solutions Inc.,NYSE,16.69
+MAS,74.57,75.74,-1.55,2.14,19,2026-12-31,True,True,-2.31,[],0.47,,,,,,,Masco Corporation,NYSE,14.71
+WEX,177.28,174.58,1.55,2.67,16,2026-12-31,True,True,0.68,[],0.52,,,,,,,WEX Inc.,NYSE,5.79
+HQH,20.08,20.4,-1.55,1.78,17,2026-12-31,True,True,-0.15,[],1.27,,,,,,,Abrdn Healthcare Investors,NYSE,1.18
+GDV,27.8,28.24,-1.56,-0.0,3,2026-12-31,True,True,-0.86,[],1.63,,,,,,,Gabelli Dividend & Income Trust,NYSE,2.43
+ATMU,50.32,49.55,1.56,0.23,20,2026-12-31,True,True,-0.73,[],0.59,,,,,,,Atmus Filtration Technologies I,NYSE,4.12
+SPG,218.4,214.99,1.59,1.72,20,2026-12-31,True,True,-1.62,[],0.74,,,,,,,"Simon Property Group, Inc.",NYSE,84.03
+H,177.1,179.98,-1.6,1.19,17,2026-12-31,True,True,-1.65,[],0.44,,,,,,,Hyatt Hotels Corporation,NYSE,16.82
 ADUS,115.81,113.96,1.62,2.78,20,2026-12-31,True,True,-0.94,[],0.46,,,,,,,Addus HomeCare Corporation,NasdaqGS,2.18
-PEN,326.16,320.97,1.62,0.01,20,2026-12-31,True,True,0.42,[],0.73,,,,,,,"Penumbra, Inc.",NYSE,12.8
-ATMU,50.35,49.55,1.62,0.23,20,2026-12-31,True,True,-0.67,[],0.59,,,,,,,Atmus Filtration Technologies I,NYSE,4.12
-PSA,316.55,311.51,1.62,1.33,20,2026-12-31,True,True,-1.6,[],0.52,,,,,,,Public Storage,NYSE,60.11
+TDC,32.2,31.69,1.62,0.64,17,2026-12-31,True,True,-2.6,[],0.46,,,,,,,Teradata Corporation,NYSE,3.02
+PEN,326.17,320.97,1.62,0.01,20,2026-12-31,True,True,0.42,[],0.73,,,,,,,"Penumbra, Inc.",NYSE,12.8
 SHC,17.26,17.55,-1.62,1.06,3,2026-12-31,True,True,0.61,[],0.5,,,,,,,Sotera Health Company,NasdaqGS,4.9
-GE,340.89,335.47,1.62,1.87,17,2026-12-31,True,True,-3.0,[],0.75,,,,,,,GE Aerospace,NYSE,363.15
+PSA,316.56,311.51,1.62,1.33,20,2026-12-31,True,True,-1.6,[],0.52,,,,,,,Public Storage,NYSE,60.11
 SYNA,116.62,114.75,1.63,-0.67,16,2026-12-31,False,True,0.01,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 117.92, ""d"": -1.1, ""tg"": 154.59, ""info"": ""ספל 22.6 שבועות בעומק 31.1% · ידית 1.1%""}]",0.49,handle,117.92,-1.1,31.1,22.6,1.1,Synaptics Incorporated,NasdaqGS,4.63
 HON,227.26,223.62,1.63,0.11,17,2026-12-31,True,True,-2.55,[],0.43,,,,,,,Honeywell International Inc.,NasdaqGS,74.01
-CNC,64.35,65.41,-1.63,1.24,2,2026-12-31,True,True,0.2,[],0.49,,,,,,,Centene Corporation,NYSE,31.79
 TRIN,16.5,16.78,-1.64,0.6,3,2026-12-31,True,True,0.12,[],0.83,,,,,,,Trinity Capital Inc.,NYSE,1.63
-GLOP-PC,25.1,24.7,1.65,0.7,20,2026-12-31,True,True,0.0,[],0.28,,,,,,,GasLog Partners LP 8.500% Serie,NYSE,0.0
-TDC,32.21,31.69,1.66,0.64,17,2026-12-31,True,True,-2.57,[],0.46,,,,,,,Teradata Corporation,NYSE,3.02
+CNC,64.34,65.41,-1.64,1.24,2,2026-12-31,True,True,0.19,[],0.49,,,,,,,Centene Corporation,NYSE,31.79
+PFE,26.34,26.78,-1.64,1.04,8,2026-12-31,True,True,-0.79,[],0.75,,,,,,,"Pfizer, Inc.",NYSE,151.33
+GE,340.96,335.47,1.64,1.87,17,2026-12-31,True,True,-2.98,[],0.75,,,,,,,GE Aerospace,NYSE,363.15
 TWST,118.43,120.44,-1.67,6.98,11,2026-12-31,True,True,-1.48,[],1.11,,,,,,,Twist Bioscience Corporation,NasdaqGS,8.2
-GLOP-PA,25.05,24.63,1.69,0.5,20,2026-12-31,True,True,-0.28,[],0.49,,,,,,,GasLog Partners LP 8.625% Serie,NYSE,0.0
+VMC,279.77,275.14,1.68,0.31,20,2026-12-31,True,True,-1.37,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 295.05, ""d"": -5.18, ""tg"": 362.62, ""info"": ""ספל 21.6 שבועות בעומק 22.9% · ידית 6.3%""}]",0.42,handle,295.05,-5.18,22.9,21.6,6.3,Vulcan Materials Company (Holdi,NYSE,36.41
 TRI,101.13,99.45,1.69,2.37,20,2026-12-31,True,True,-1.01,[],0.51,,,,,,,Thomson Reuters Corp,NasdaqGS,44.28
-NDSN,317.06,311.73,1.71,1.97,20,2026-12-31,True,True,-1.82,[],0.61,,,,,,,Nordson Corporation,NasdaqGS,17.9
+GLOP-PA,25.05,24.63,1.69,0.5,20,2026-12-31,True,True,-0.28,[],0.49,,,,,,,GasLog Partners LP 8.625% Serie,NYSE,0.0
 EFXT,22.83,22.45,1.71,-3.13,9,2026-12-31,False,True,-0.04,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 23.2, ""d"": -1.59, ""tg"": 29.88, ""info"": ""ספל 7.4 שבועות בעומק 28.8% · ידית 1.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 23.07, ""d"": -1.06, ""tg"": 28.49, ""info"": ""תורן +30% ב-20 ימים · דגל 7 ימים, תיקון 1.6%""}]",1.58,handle,23.2,-1.59,28.8,7.4,1.6,Enerflex Ltd,NYSE,2.79
-VMC,279.84,275.14,1.71,0.31,20,2026-12-31,True,True,-1.35,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 295.05, ""d"": -5.16, ""tg"": 362.62, ""info"": ""ספל 21.6 שבועות בעומק 22.9% · ידית 6.3%""}]",0.42,handle,295.05,-5.16,22.9,21.6,6.3,Vulcan Materials Company (Holdi,NYSE,36.41
+NDSN,317.06,311.73,1.71,1.97,20,2026-12-31,True,True,-1.82,[],0.61,,,,,,,Nordson Corporation,NasdaqGS,17.9
 AGNCM,23.88,24.3,-1.73,0.03,5,2026-12-31,True,True,-2.97,[],0.43,,,,,,,AGNC Investment Corp. - Deposit,NasdaqGS,0.0
-RNR,330.94,325.3,1.73,1.2,13,2026-12-31,True,True,-0.25,[],0.52,,,,,,,RenaissanceRe Holdings Ltd.,NYSE,13.41
-VLYPP,23.65,24.07,-1.74,0.01,0,2026-12-31,True,True,-0.63,[],1.54,,,,,,,Valley National Bancorp - 6.25%,NasdaqGS,0.0
-AEP,123.74,125.94,-1.75,-0.37,7,2026-12-31,False,True,-0.9,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 129.22, ""d"": -4.25, ""tg"": 149.14, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",2.52,,,,,,,American Electric Power Company,NasdaqGS,67.99
-AXS,100.8,102.62,-1.77,0.33,5,2026-12-31,True,True,-0.7,[],0.65,,,,,,,Axis Capital Holdings Limited,NYSE,7.28
+HHH,71.66,70.43,1.75,1.87,18,2026-12-31,True,True,-1.38,[],0.4,,,,,,,Howard Hughes Holdings Inc.,NYSE,4.34
+AEP,123.73,125.94,-1.75,-0.37,7,2026-12-31,False,True,-0.91,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 129.22, ""d"": -4.25, ""tg"": 149.14, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",2.52,,,,,,,American Electric Power Company,NasdaqGS,67.99
+GLOP-PC,25.13,24.7,1.75,0.7,20,2026-12-31,True,True,0.1,[],0.28,,,,,,,GasLog Partners LP 8.500% Serie,NYSE,0.0
+RNR,331.05,325.3,1.77,1.2,13,2026-12-31,True,True,-0.22,[],0.52,,,,,,,RenaissanceRe Holdings Ltd.,NYSE,13.41
 SO,92.63,91.01,1.78,0.21,19,2026-12-31,True,True,-0.69,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 96.11, ""d"": -3.62, ""tg"": 110.68, ""info"": ""ראש 6.7% מתחת לכתפיים · 27.6 שבועות""}]",0.53,,,,,,,Southern Company (The),NYSE,108.59
-HHH,71.68,70.43,1.78,1.87,18,2026-12-31,True,True,-1.35,[],0.4,,,,,,,Howard Hughes Holdings Inc.,NYSE,4.34
-CURB,28.59,29.11,-1.79,0.77,12,2026-12-31,True,True,-1.48,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 29.26, ""d"": -2.3, ""tg"": 34.44, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 22.8 שבועות""}]",0.47,,,,,,,Curbline Properties Corp.,NYSE,3.52
 TTEK,34.79,34.18,1.79,2.84,20,2026-12-31,True,True,-0.69,[],0.65,,,,,,,"Tetra Tech, Inc.",NasdaqGS,8.87
 OHI,47.34,46.5,1.8,0.62,20,2026-12-31,True,True,-0.92,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 48.11, ""d"": -1.61, ""tg"": 55.29, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 22.2 שבועות""}]",0.97,,,,,,,"Omega Healthcare Investors, Inc",NYSE,15.21
-FSS,119.31,117.19,1.81,0.37,14,2026-12-31,True,True,-1.62,[],0.7,,,,,,,Federal Signal Corporation,NYSE,7.4
+FSS,119.3,117.19,1.8,0.37,14,2026-12-31,True,True,-1.62,[],0.7,,,,,,,Federal Signal Corporation,NYSE,7.4
+HD,319.86,325.8,-1.82,1.28,18,2026-12-31,True,True,-1.43,[],0.54,,,,,,,"Home Depot, Inc. (The)",NYSE,323.79
+AXS,100.74,102.62,-1.83,0.33,5,2026-12-31,True,True,-0.76,[],0.65,,,,,,,Axis Capital Holdings Limited,NYSE,7.28
 SEZL,137.25,139.83,-1.84,4.8,18,2026-12-31,True,True,-1.5,[],0.45,,,,,,,Sezzle Inc.,NasdaqCM,4.71
-HD,319.73,325.8,-1.86,1.28,18,2026-12-31,True,True,-1.47,[],0.54,,,,,,,"Home Depot, Inc. (The)",NYSE,323.79
-SXT,122.06,124.37,-1.86,1.2,15,2026-12-31,True,True,-1.14,[],0.44,,,,,,,Sensient Technologies Corporati,NYSE,5.26
+THG,227.04,222.91,1.85,2.55,20,2026-12-31,True,True,-0.28,[],0.67,,,,,,,Hanover Insurance Group Inc,NYSE,7.83
+CURB,28.57,29.11,-1.86,0.77,12,2026-12-31,True,True,-1.55,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 29.26, ""d"": -2.37, ""tg"": 34.44, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 22.8 שבועות""}]",0.47,,,,,,,Curbline Properties Corp.,NYSE,3.52
+SXT,122.05,124.37,-1.87,1.2,15,2026-12-31,True,True,-1.15,[],0.44,,,,,,,Sensient Technologies Corporati,NYSE,5.26
 VIV,12.42,12.19,1.87,-1.57,11,2026-12-31,False,True,-0.56,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 12.94, ""d"": -4.0, ""tg"": 14.95, ""info"": ""שתי תחתיות בהפרש 0.8% · 10.4 שבועות""}]",0.51,,,,,,,Telefonica Brasil S.A.,NYSE,19.96
-EQIX,1049.24,1029.74,1.89,-0.36,11,2026-12-31,False,True,-1.47,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 1067.42, ""d"": -1.7, ""tg"": 1186.97, ""info"": ""שתי תחתיות בהפרש 2.1% · 4.2 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 1054.87, ""d"": -0.53, ""tg"": 1198.39, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 19.2 שבועות""}]",0.51,,,,,,,"Equinix, Inc.",NasdaqGS,105.41
-SWK,96.88,95.09,1.89,3.81,20,2026-12-31,True,True,-2.5,[],0.59,,,,,,,"Stanley Black & Decker, Inc.",NYSE,14.77
 CNXN,83.06,81.52,1.89,3.1,20,2026-12-31,True,True,-1.53,[],0.32,,,,,,,"PC Connection, Inc.",NasdaqGS,2.13
-CDRE,30.49,29.92,1.9,0.92,20,2026-12-31,True,True,-3.21,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 33.08, ""d"": -7.83, ""tg"": 42.97, ""info"": ""ספל 16.8 שבועות בעומק 29.9% · ידית 7.8%""}]",0.51,handle,33.08,-7.83,29.9,16.8,7.8,"Cadre Holdings, Inc.",NYSE,1.35
-THG,227.19,222.91,1.92,2.55,20,2026-12-31,True,True,-0.21,[],0.67,,,,,,,Hanover Insurance Group Inc,NYSE,7.83
-AFL,116.7,118.98,-1.92,0.4,6,2026-12-31,True,True,-0.01,[],0.76,,,,,,,AFLAC Incorporated,NYSE,57.73
+EQIX,1049.24,1029.74,1.89,-0.36,11,2026-12-31,False,True,-1.47,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 1067.42, ""d"": -1.7, ""tg"": 1186.97, ""info"": ""שתי תחתיות בהפרש 2.1% · 4.2 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 1054.87, ""d"": -0.53, ""tg"": 1198.39, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 19.2 שבועות""}]",0.51,,,,,,,"Equinix, Inc.",NasdaqGS,105.41
+HCI,178.61,182.06,-1.89,2.09,11,2026-12-31,True,True,-0.23,[],0.5,,,,,,,"HCI Group, Inc.",NYSE,2.23
+BJ,94.36,96.17,-1.89,0.72,12,2026-12-31,True,True,1.04,[],0.7,,,,,,,"BJ's Wholesale Club Holdings, I",NYSE,11.79
+SWK,96.9,95.09,1.91,3.81,20,2026-12-31,True,True,-2.48,[],0.59,,,,,,,"Stanley Black & Decker, Inc.",NYSE,14.77
+AFL,116.69,118.98,-1.93,0.4,6,2026-12-31,True,True,-0.02,[],0.76,,,,,,,AFLAC Incorporated,NYSE,57.73
 AMH,32.82,32.2,1.94,0.93,20,2026-12-31,True,True,-1.32,[],0.81,,,,,,,American Homes 4 Rent,NYSE,13.56
 LI,12.41,12.17,1.96,-5.89,2,2026-12-31,False,True,2.39,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 12.53, ""d"": -0.96, ""tg"": 14.67, ""info"": ""טווח 19.4% · 2 נגיעות למעלה, 2 למטה · 7.4 שבועות""}]",0.55,,,,,,,Li Auto Inc.,NasdaqGS,11.84
 HSIC,83.74,85.42,-1.97,1.99,14,2026-12-31,True,True,-1.23,[],0.29,,,,,,,"Henry Schein, Inc.",NasdaqGS,9.37
-ESS,271.81,277.26,-1.97,0.42,5,2026-12-31,True,True,-1.39,[],0.65,,,,,,,"Essex Property Trust, Inc.",NYSE,19.02
-OPLN,36.01,36.73,-1.97,0.04,0,2026-12-31,True,True,-0.43,[],0.56,,,,,,,"OPENLANE, Inc.",NYSE,4.39
-BJ,94.26,96.17,-1.99,0.72,12,2026-12-31,True,True,0.93,[],0.7,,,,,,,"BJ's Wholesale Club Holdings, I",NYSE,11.79
+OPLN,36.0,36.73,-1.99,0.04,0,2026-12-31,True,True,-0.44,[],0.56,,,,,,,"OPENLANE, Inc.",NYSE,4.39
+CDRE,30.52,29.92,2.0,0.92,20,2026-12-31,True,True,-3.11,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 33.08, ""d"": -7.74, ""tg"": 42.97, ""info"": ""ספל 16.8 שבועות בעומק 29.9% · ידית 7.7%""}]",0.51,handle,33.08,-7.74,29.9,16.8,7.7,"Cadre Holdings, Inc.",NYSE,1.35
+PSO,16.82,16.49,2.0,1.56,19,2026-12-31,True,True,-0.24,[],0.92,,,,,,,"Pearson, Plc",NYSE,10.13
 ANIP,77.04,75.52,2.01,-1.2,8,2026-12-31,False,True,-0.1,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 79.25, ""d"": -2.79, ""tg"": 96.37, ""info"": ""ספל 24.2 שבועות בעומק 21.6% · ידית 2.8%""}]",0.7,handle,79.25,-2.79,21.6,24.2,2.8,"ANI Pharmaceuticals, Inc.",NasdaqGM,1.75
 KDP,33.02,32.36,2.03,1.99,20,2026-12-31,True,True,-0.21,[],0.35,,,,,,,Keurig Dr Pepper Inc.,NasdaqGS,47.24
-PSO,16.83,16.49,2.03,1.56,19,2026-12-31,True,True,-0.21,[],0.92,,,,,,,"Pearson, Plc",NYSE,10.13
-PH,931.08,950.68,-2.06,1.05,10,2026-12-31,False,True,-2.09,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 970.87, ""d"": -4.1, ""tg"": 1069.88, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.0 שבועות""}]",0.44,,,,,,,Parker-Hannifin Corporation,NYSE,119.91
 LBRX,39.99,39.18,2.06,4.3,20,2026-12-31,True,True,0.24,[],1.27,,,,,,,LB Pharmaceuticals Inc,NasdaqGM,1.29
 FA,20.59,20.18,2.08,4.48,20,2026-12-31,True,True,-0.84,[],0.48,,,,,,,First Advantage Corporation,NasdaqGS,3.57
+PH,930.84,950.68,-2.09,1.05,10,2026-12-31,False,True,-2.12,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 970.87, ""d"": -4.12, ""tg"": 1069.88, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.0 שבועות""}]",0.44,,,,,,,Parker-Hannifin Corporation,NYSE,119.91
 FAST,50.83,49.77,2.12,2.35,20,2026-12-31,True,True,-1.97,[],0.64,,,,,,,Fastenal Company,NasdaqGS,59.49
-VMRK,66.07,64.7,2.12,0.46,20,2026-12-31,True,True,-1.42,[],0.5,,,,,,,Vivmark Residential,NYSE,51.93
-ESTC,80.69,78.97,2.18,4.92,16,2026-12-31,True,True,-2.63,[],0.94,,,,,,,Elastic N.V.,NYSE,8.76
+VMRK,66.08,64.7,2.13,0.46,20,2026-12-31,True,True,-1.4,[],0.5,,,,,,,Vivmark Residential,NYSE,51.93
+PWR,659.3,645.18,2.19,-2.14,11,2026-12-31,False,True,-1.49,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 680.28, ""d"": -3.08, ""tg"": 851.5, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.0 שבועות""}]",0.34,,,,,,,"Quanta Services, Inc.",NYSE,100.84
 AVTR,13.9,13.6,2.2,6.07,18,2026-12-31,True,True,-0.29,[],0.49,,,,,,,"Avantor, Inc.",NYSE,9.45
-ATR,132.49,129.63,2.2,2.05,20,2026-12-31,True,True,-1.19,[],0.71,,,,,,,"AptarGroup, Inc.",NYSE,8.5
-UDR,37.31,36.5,2.2,0.31,17,2026-12-31,True,True,-0.94,[],0.57,,,,,,,"UDR, Inc.",NYSE,13.67
-PWR,659.55,645.18,2.23,-2.14,11,2026-12-31,False,True,-1.45,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 680.28, ""d"": -3.05, ""tg"": 851.5, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.0 שבועות""}]",0.34,,,,,,,"Quanta Services, Inc.",NYSE,100.84
-RGA,249.51,244.03,2.25,2.43,18,2026-12-31,True,True,-0.33,[],0.51,,,,,,,"Reinsurance Group of America, I",NYSE,16.28
+UDR,37.31,36.5,2.21,0.31,17,2026-12-31,True,True,-0.93,[],0.57,,,,,,,"UDR, Inc.",NYSE,13.67
+NLY-PG,24.9,24.36,2.22,0.59,20,2026-12-31,True,True,-0.2,[],0.46,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
+ATR,132.52,129.63,2.23,2.05,20,2026-12-31,True,True,-1.17,[],0.71,,,,,,,"AptarGroup, Inc.",NYSE,8.5
+NIQ,15.64,15.3,2.24,6.61,20,2026-12-31,True,True,-2.38,[],0.65,,,,,,,NIQ Global Intelligence plc,NYSE,4.73
+HG,35.82,35.03,2.25,1.88,18,2026-12-31,True,True,-0.83,[],0.69,,,,,,,"Hamilton Insurance Group, Ltd.",NYSE,3.56
 PRAX,324.33,317.2,2.25,0.75,19,2026-12-31,True,True,-2.04,[],0.52,,,,,,,"Praxis Precision Medicines, Inc",NasdaqGS,9.25
-CL,94.01,91.91,2.28,1.29,20,2026-12-31,True,True,-0.2,[],0.5,,,,,,,Colgate-Palmolive Company,NYSE,74.88
+RGA,249.53,244.03,2.26,2.43,18,2026-12-31,True,True,-0.32,[],0.51,,,,,,,"Reinsurance Group of America, I",NYSE,16.28
 ERIE,251.25,245.63,2.29,2.51,20,2026-12-31,True,True,-0.64,[],0.48,,,,,,,Erie Indemnity Company,NasdaqGS,13.22
-UVE,44.43,43.43,2.3,1.95,20,2026-12-31,True,True,-0.13,[],0.34,,,,,,,UNIVERSAL INSURANCE HOLDINGS IN,NYSE,1.23
-HG,35.83,35.03,2.3,1.88,18,2026-12-31,True,True,-0.79,[],0.69,,,,,,,"Hamilton Insurance Group, Ltd.",NYSE,3.56
-NLY-PG,24.93,24.36,2.35,0.59,20,2026-12-31,True,True,-0.08,[],0.46,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
+CL,94.06,91.91,2.34,1.29,20,2026-12-31,True,True,-0.15,[],0.5,,,,,,,Colgate-Palmolive Company,NYSE,74.88
+UVE,44.45,43.43,2.35,1.95,20,2026-12-31,True,True,-0.09,[],0.34,,,,,,,UNIVERSAL INSURANCE HOLDINGS IN,NYSE,1.23
 ASND,256.6,250.68,2.36,1.64,20,2026-12-31,True,True,-0.66,[],0.47,,,,,,,Ascendis Pharma A/S,NasdaqGS,16.99
-RDN,36.65,35.79,2.39,0.29,18,2026-12-31,True,True,0.19,[],0.44,,,,,,,Radian Group Inc.,NYSE,4.63
-PKX,53.7,55.02,-2.4,-6.42,0,2026-12-31,False,True,0.6,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 53.13, ""d"": 1.08, ""tg"": 62.62, ""info"": ""תורן +21% ב-12 ימים · דגל 11 ימים, תיקון 7.5%""}]",0.86,,,,,,,POSCO Holdings Inc.,NYSE,16.15
-ALH,24.9,24.31,2.42,0.69,20,2026-12-31,True,True,-2.41,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 27.1, ""d"": -8.14, ""tg"": 34.17, ""info"": ""ספל 19.2 שבועות בעומק 26.1% · ידית 8.1%""}]",0.7,handle,27.1,-8.14,26.1,19.2,8.1,Alliance Laundry Holdings Inc.,NYSE,4.98
+RDN,36.64,35.79,2.37,0.29,18,2026-12-31,True,True,0.16,[],0.44,,,,,,,Radian Group Inc.,NYSE,4.63
+PKX,53.72,55.02,-2.37,-6.42,0,2026-12-31,False,True,0.64,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 53.71, ""d"": 0.01, ""tg"": 63.2, ""info"": ""תורן +21% ב-12 ימים · דגל 12 ימים, תיקון 7.5%""}]",0.86,,,,,,,POSCO Holdings Inc.,NYSE,16.15
+ALH,24.89,24.31,2.4,0.69,20,2026-12-31,True,True,-2.43,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 27.1, ""d"": -8.15, ""tg"": 34.17, ""info"": ""ספל 19.2 שבועות בעומק 26.1% · ידית 8.2%""}]",0.7,handle,27.1,-8.15,26.1,19.2,8.2,Alliance Laundry Holdings Inc.,NYSE,4.98
 MIDD,127.23,124.21,2.43,1.26,20,2026-12-31,True,True,-1.17,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 136.21, ""d"": -6.59, ""tg"": 171.62, ""info"": ""ספל 16.2 שבועות בעומק 26.0% · ידית 8.8%""}]",0.41,handle,136.21,-6.59,26.0,16.2,8.8,The Middleby Corporation,NasdaqGS,5.61
-SOBO,36.06,35.21,2.43,0.09,14,2026-12-31,True,True,-1.78,[],0.71,,,,,,,South Bow Corporation,NYSE,7.66
 CBC,33.48,32.68,2.44,2.8,20,2026-12-31,True,True,-0.89,[],0.57,,,,,,,"Central Bancompany, Inc.",NasdaqGS,8.09
-GLOP-PB,25.6,24.99,2.45,1.02,20,2026-12-31,True,True,0.0,[],0.2,,,,,,,GasLog Partners LP 8.200% Serie,NYSE,0.0
+GLOP-PB,25.6,24.99,2.45,1.02,20,2026-12-31,True,True,-0.0,[],0.2,,,,,,,GasLog Partners LP 8.200% Serie,NYSE,0.0
 TXNM,59.2,57.78,2.47,0.17,20,2026-12-31,True,True,0.03,[],1.01,,,,,,,"TXNM Energy, Inc.",NYSE,6.52
-CROX,136.05,132.66,2.56,4.56,20,2026-12-31,True,True,-0.52,[],0.7,,,,,,,"Crocs, Inc.",NasdaqGS,6.25
+SOBO,36.08,35.21,2.48,0.09,14,2026-12-31,True,True,-1.74,[],0.71,,,,,,,South Bow Corporation,NYSE,7.66
 CASY,766.35,747.17,2.57,-1.56,12,2026-12-31,False,True,-0.58,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 792.37, ""d"": -3.28, ""tg"": 1052.27, ""info"": ""ספל 18.0 שבועות בעומק 32.8% · ידית 3.3%""}]",0.39,handle,792.37,-3.28,32.8,18.0,3.3,"Caseys General Stores, Inc.",NasdaqGS,28.43
-SHO,12.06,11.76,2.57,2.88,20,2026-12-31,True,True,-1.59,[],0.49,,,,,,,"Sunstone Hotel Investors, Inc. ",NYSE,2.16
-AWI,172.35,167.9,2.65,1.45,20,2026-12-31,True,True,-2.37,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 185.68, ""d"": -7.18, ""tg"": 216.87, ""info"": ""ספל 15.2 שבועות בעומק 16.8% · ידית 7.6%""}]",0.4,handle,185.68,-7.18,16.8,15.2,7.6,Armstrong World Industries Inc,NYSE,7.38
-IR,82.12,80.0,2.66,1.96,20,2026-12-31,True,True,-1.87,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 88.47, ""d"": -7.17, ""tg"": 106.69, ""info"": ""ספל 16.8 שבועות בעומק 20.6% · ידית 8.6%""}]",0.37,handle,88.47,-7.17,20.6,16.8,8.6,Ingersoll Rand Inc.,NYSE,32.14
+CROX,136.08,132.66,2.58,4.56,20,2026-12-31,True,True,-0.5,[],0.7,,,,,,,"Crocs, Inc.",NasdaqGS,6.25
+SHO,12.07,11.76,2.61,2.88,20,2026-12-31,True,True,-1.55,[],0.49,,,,,,,"Sunstone Hotel Investors, Inc. ",NYSE,2.16
+FSK,10.6,10.33,2.63,1.39,18,2026-12-31,True,True,-1.03,[],1.68,,,,,,,FS KKR Capital Corp.,NYSE,2.93
+AWI,172.35,167.9,2.65,1.45,20,2026-12-31,True,True,-2.36,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 185.68, ""d"": -7.18, ""tg"": 216.87, ""info"": ""ספל 15.2 שבועות בעומק 16.8% · ידית 7.6%""}]",0.4,handle,185.68,-7.18,16.8,15.2,7.6,Armstrong World Industries Inc,NYSE,7.38
 SENEA,35.72,34.79,2.66,2.92,20,2026-12-31,True,True,-0.58,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 36.8, ""d"": -2.94, ""tg"": 44.61, ""info"": ""תורן +27% ב-20 ימים · דגל 18 ימים, תיקון 5.2%""}]",0.33,,,,,,,Seneca Foods Corp.,NasdaqGS,1.22
-SLG-PI,21.08,20.53,2.68,0.22,11,2026-12-31,True,True,0.89,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 21.25, ""d"": -0.8, ""tg"": 23.34, ""info"": ""3 נגיעות בהתנגדות · 3 שפלים עולים · 48.0 שבועות""}]",1.38,,,,,,,SL Green Realty Corporation Pre,NYSE,0.0
-HCXY,25.01,24.36,2.69,0.22,13,2026-12-31,True,True,0.66,[],0.9,,,,,,,"Hercules Capital, Inc. 6.25% No",NYSE,0.0
+IR,82.15,80.0,2.69,1.96,20,2026-12-31,True,True,-1.84,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 88.47, ""d"": -7.14, ""tg"": 106.69, ""info"": ""ספל 16.8 שבועות בעומק 20.6% · ידית 8.6%""}]",0.37,handle,88.47,-7.14,20.6,16.8,8.6,Ingersoll Rand Inc.,NYSE,32.14
+HCXY,25.02,24.36,2.69,0.22,13,2026-12-31,True,True,0.66,[],0.9,,,,,,,"Hercules Capital, Inc. 6.25% No",NYSE,0.0
 PAA,24.38,23.74,2.71,1.16,14,2026-12-31,True,True,-1.46,[],0.72,,,,,,,"Plains All American Pipeline, L",NasdaqGS,17.51
+MHK,131.0,127.54,2.72,4.11,20,2026-12-31,True,True,-1.73,[],0.58,,,,,,,"Mohawk Industries, Inc.",NYSE,7.75
 TCOM,41.53,42.7,-2.72,-2.57,5,2026-12-31,False,True,-0.4,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 42.78, ""d"": -2.9, ""tg"": 50.09, ""info"": ""ראש 4.5% מתחת לכתפיים · 21.8 שבועות""}]",0.56,,,,,,,Trip.com Group Limited,NasdaqGS,26.26
-SAP,205.24,199.73,2.76,2.04,15,2026-12-31,True,True,-0.7,[],0.32,,,,,,,SAP  SE,NYSE,238.55
-TDY,653.53,635.87,2.78,0.72,20,2026-12-31,True,True,-1.51,[],0.39,,,,,,,Teledyne Technologies Incorpora,NYSE,30.55
+TDY,653.41,635.87,2.76,0.72,20,2026-12-31,True,True,-1.53,[],0.39,,,,,,,Teledyne Technologies Incorpora,NYSE,30.55
 CINF,179.17,174.33,2.78,1.4,18,2026-12-31,True,True,-0.56,[],0.57,,,,,,,Cincinnati Financial Corporatio,NasdaqGS,27.66
-NPK,146.45,142.48,2.79,1.83,20,2026-12-31,True,True,-3.75,[],0.66,,,,,,,"National Presto Industries, Inc",NYSE,1.09
 SUNB,78.87,76.71,2.81,1.09,19,2026-12-31,True,True,-2.29,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 84.87, ""d"": -7.07, ""tg"": 103.97, ""info"": ""ספל 24.0 שבועות בעומק 22.5% · ידית 10.3%""}]",0.93,handle,84.87,-7.07,22.5,24.0,10.3,"Sunbelt Rentals Holdings, Inc.",NYSE,33.08
-ALSN,122.62,119.27,2.81,0.67,20,2026-12-31,True,True,-0.98,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 132.19, ""d"": -7.24, ""tg"": 157.31, ""info"": ""ספל 12.4 שבועות בעומק 19.0% · ידית 10.1%""}]",0.51,handle,132.19,-7.24,19.0,12.4,10.1,"Allison Transmission Holdings, ",NYSE,10.17
 MPWR,1384.31,1346.23,2.83,-1.85,13,2026-12-31,False,True,-1.54,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 1539.97, ""d"": -10.11, ""tg"": 1901.86, ""info"": ""ספל 10.4 שבועות בעומק 23.5% · ידית 10.1%""}, {""k"": ""bf"", ""s"": ""breakout"", ""lv"": 1322.46, ""d"": 4.68, ""tg"": 1720.38, ""info"": ""תורן +35% ב-18 ימים · דגל 5 ימים, תיקון 7.9%""}]",0.44,handle,1539.97,-10.11,23.5,10.4,10.1,"Monolithic Power Systems, Inc.",NasdaqGS,68.57
-UL,64.25,62.45,2.88,1.9,20,2026-12-31,True,True,-0.6,[],0.66,,,,,,,Unilever PLC,NYSE,139.17
+ALSN,122.64,119.27,2.83,0.67,20,2026-12-31,True,True,-0.96,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 132.19, ""d"": -7.22, ""tg"": 157.31, ""info"": ""ספל 12.4 שבועות בעומק 19.0% · ידית 10.1%""}]",0.51,handle,132.19,-7.22,19.0,12.4,10.1,"Allison Transmission Holdings, ",NYSE,10.17
+SKY,89.1,86.62,2.87,3.74,20,2026-12-31,True,True,-2.01,[],0.39,,,,,,,"Champion Homes, Inc.",NYSE,4.89
 GPN,86.5,84.08,2.88,3.16,20,2026-12-31,True,True,-0.84,[],0.4,,,,,,,Global Payments Inc.,NYSE,23.08
+ASIC,25.52,24.81,2.88,3.32,20,2026-12-31,True,True,-2.3,[],0.5,,,,,,,Ategrity Specialty Insurance Co,NYSE,1.25
 LQDA,61.73,63.58,-2.91,2.39,13,2026-12-31,False,True,0.75,"[{""k"": ""htf"", ""s"": ""setup"", ""lv"": 63.21, ""d"": -2.34, ""tg"": 96.84, ""info"": ""זינוק +99% ב-40 ימים · דגל 11 ימים, תיקון 9.6%""}]",0.9,,,,,,,Liquidia Corporation,NasdaqCM,5.52
-ASH,71.72,69.69,2.92,3.47,20,2026-12-31,True,True,0.15,[],0.47,,,,,,,Ashland Inc.,NYSE,3.29
+UL,64.26,62.45,2.91,1.9,20,2026-12-31,True,True,-0.57,[],0.66,,,,,,,Unilever PLC,NYSE,139.17
+ASH,71.73,69.69,2.93,3.47,20,2026-12-31,True,True,0.17,[],0.47,,,,,,,Ashland Inc.,NYSE,3.29
+AAPL,336.75,327.13,2.94,1.91,20,2026-12-31,True,True,-0.95,[],0.62,,,,,,,Apple Inc.,NasdaqGS,4940.65
+WCN,173.25,168.29,2.94,1.6,20,2026-12-31,True,True,-0.36,[],0.45,,,,,,,"Waste Connections, Inc.",NYSE,43.41
 MGRC,121.03,117.57,2.94,1.42,20,2026-12-31,True,True,-1.21,[],0.29,,,,,,,McGrath RentCorp,NasdaqGS,2.98
-SKY,89.16,86.62,2.94,3.74,20,2026-12-31,True,True,-1.95,[],0.39,,,,,,,"Champion Homes, Inc.",NYSE,4.89
-AAPL,336.84,327.13,2.97,1.91,20,2026-12-31,True,True,-0.92,[],0.62,,,,,,,Apple Inc.,NasdaqGS,4940.65
-TX,52.36,50.85,2.97,2.09,16,2026-12-31,True,True,-0.95,[],0.35,,,,,,,Ternium S.A. Ternium S.A.,NYSE,0.0
 PAYX,113.9,110.59,2.99,2.59,15,2026-12-31,True,True,-0.35,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 119.5, ""d"": -4.69, ""tg"": 132.62, ""info"": ""שתי תחתיות בהפרש 1.7% · 6.6 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 119.5, ""d"": -4.69, ""tg"": 132.62, ""info"": ""טווח 10.5% · 2 נגיעות למעלה, 2 למטה · 9.6 שבועות""}]",0.7,,,,,,,"Paychex, Inc.",NasdaqGS,40.69
-WCN,173.34,168.29,3.0,1.6,20,2026-12-31,True,True,-0.31,[],0.45,,,,,,,"Waste Connections, Inc.",NYSE,43.41
+OGE,49.34,47.9,3.01,0.99,20,2026-12-31,True,True,-1.02,[],1.06,,,,,,,OGE Energy Corp,NYSE,10.31
 KRYS,347.34,337.17,3.02,2.22,20,2026-12-31,True,True,-0.18,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 362.46, ""d"": -4.17, ""tg"": 436.04, ""info"": ""ספל 14.2 שבועות בעומק 20.3% · ידית 6.4%""}]",0.68,handle,362.46,-4.17,20.3,14.2,6.4,"Krystal Biotech, Inc.",NasdaqGS,10.31
+ALX,242.74,250.29,-3.02,0.42,0,2026-12-31,False,True,-1.88,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 251.74, ""d"": -3.58, ""tg"": 274.83, ""info"": ""שתי תחתיות בהפרש 1.1% · 5.0 שבועות""}]",0.41,,,,,,,"Alexander's, Inc.",NYSE,1.26
+SAP,205.8,199.73,3.04,2.04,15,2026-12-31,True,True,-0.43,[],0.32,,,,,,,SAP  SE,NYSE,238.55
+PBT,31.36,30.43,3.04,0.86,4,2026-12-31,True,True,1.69,[],1.74,,,,,,,"PBT Land and Minerals, Inc.",NYSE,1.57
 FTS,58.01,56.3,3.04,0.92,20,2026-12-31,True,True,-1.19,[],0.74,,,,,,,Fortis Inc.,NYSE,30.28
-ENLT,75.83,78.21,-3.04,-2.31,6,2026-12-31,False,True,-2.29,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 84.49, ""d"": -10.24, ""tg"": 110.6, ""info"": ""ספל 17.6 שבועות בעומק 30.9% · ידית 10.2%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 77.25, ""d"": -1.83, ""tg"": 102.33, ""info"": ""תורן +42% ב-18 ימים · דגל 9 ימים, תיקון 8.1%""}]",1.01,handle,84.49,-10.24,30.9,17.6,10.2,Enlight Renewable Energy Ltd.,NasdaqGS,10.87
-ALX,242.66,250.29,-3.05,0.42,0,2026-12-31,False,True,-1.91,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 251.74, ""d"": -3.6, ""tg"": 274.83, ""info"": ""שתי תחתיות בהפרש 1.1% · 5.0 שבועות""}]",0.41,,,,,,,"Alexander's, Inc.",NYSE,1.26
+IHG,170.78,165.69,3.07,2.24,20,2026-12-31,True,True,-1.77,[],0.92,,,,,,,Intercontinental Hotels Group,NYSE,25.13
 APA,42.63,41.36,3.08,1.3,13,2026-12-31,True,True,-0.75,[],0.79,,,,,,,APA Corporation,NasdaqGS,14.42
-IHG,170.79,165.69,3.08,2.24,20,2026-12-31,True,True,-1.77,[],0.92,,,,,,,Intercontinental Hotels Group,NYSE,25.13
-MHK,131.47,127.54,3.08,4.11,20,2026-12-31,True,True,-1.38,[],0.58,,,,,,,"Mohawk Industries, Inc.",NYSE,7.75
-OGE,49.38,47.9,3.09,0.99,20,2026-12-31,True,True,-0.94,[],1.06,,,,,,,OGE Energy Corp,NYSE,10.31
+CHH,113.8,110.4,3.08,1.53,20,2026-12-31,True,True,-2.74,[],0.42,,,,,,,"Choice Hotels International, In",NYSE,5.21
 ZLAB,23.37,22.67,3.1,2.74,20,2026-12-31,True,True,1.74,[],0.93,,,,,,,Zai Lab Limited,NasdaqGM,2.87
-CHH,113.88,110.4,3.15,1.53,20,2026-12-31,True,True,-2.67,[],0.42,,,,,,,"Choice Hotels International, In",NYSE,5.21
-KBR,37.08,35.94,3.15,1.35,17,2026-12-31,True,True,-0.6,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 37.88, ""d"": -2.13, ""tg"": 46.14, ""info"": ""ספל 7.8 שבועות בעומק 21.8% · ידית 5.4%""}]",0.64,handle,37.88,-2.13,21.8,7.8,5.4,"KBR, Inc.",NYSE,4.7
+ENLT,75.76,78.21,-3.13,-2.31,6,2026-12-31,False,True,-2.38,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 84.49, ""d"": -10.33, ""tg"": 110.6, ""info"": ""ספל 17.6 שבועות בעומק 30.9% · ידית 10.3%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 77.25, ""d"": -1.93, ""tg"": 102.33, ""info"": ""תורן +42% ב-18 ימים · דגל 9 ימים, תיקון 8.1%""}]",1.01,handle,84.49,-10.33,30.9,17.6,10.3,Enlight Renewable Energy Ltd.,NasdaqGS,10.87
 RDVT,72.2,70.0,3.15,4.82,16,2026-12-31,True,True,-2.3,[],0.8,,,,,,,"Red Violet, Inc.",NasdaqCM,1.19
-MPLX,58.22,56.43,3.16,1.13,18,2026-12-31,True,True,-1.46,[],0.69,,,,,,,MPLX LP,NYSE,59.85
-REXR-PB,20.55,21.23,-3.2,-0.16,0,2026-12-31,False,True,0.1,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 20.6, ""d"": -0.22, ""tg"": 22.07, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.4 שבועות""}]",0.8,,,,,,,"Rexford Industrial Realty, Inc.",NYSE,0.0
-PEB-PF,19.89,19.27,3.24,0.78,20,2026-12-31,True,True,0.58,[],2.82,,,,,,,Pebblebrook Hotel Trust 6.3% Se,NYSE,0.0
-GWW,1393.15,1349.01,3.27,2.12,20,2026-12-31,True,True,-1.85,[],0.56,,,,,,,"W.W. Grainger, Inc.",NYSE,66.45
-LION,13.3,12.88,3.29,0.39,16,2026-12-31,True,True,1.22,[],0.3,,,,,,,Lionsgate Studios Corp,NYSE,3.91
+KBR,37.09,35.94,3.19,1.35,17,2026-12-31,True,True,-0.56,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 37.88, ""d"": -2.09, ""tg"": 46.14, ""info"": ""ספל 7.8 שבועות בעומק 21.8% · ידית 5.4%""}]",0.64,handle,37.88,-2.09,21.8,7.8,5.4,"KBR, Inc.",NYSE,4.7
+MPLX,58.26,56.44,3.23,1.13,18,2026-12-31,True,True,-1.39,[],0.69,,,,,,,MPLX LP,NYSE,59.85
 ACGL,103.16,99.87,3.29,1.08,18,2026-12-31,True,True,-0.3,[],0.59,,,,,,,Arch Capital Group Ltd.,NasdaqGS,33.68
-DUK,127.06,123.0,3.3,0.62,20,2026-12-31,True,True,-0.73,[],0.75,,,,,,,Duke Energy Corporation (Holdin,NYSE,99.79
-PBT,31.44,30.44,3.3,0.86,4,2026-12-31,True,True,1.95,[],1.74,,,,,,,"PBT Land and Minerals, Inc.",NYSE,1.57
-TREX,49.13,47.56,3.31,3.54,20,2026-12-31,True,True,-2.42,[],0.41,,,,,,,"Trex Company, Inc.",NYSE,5.03
-NLY-PF,25.58,24.76,3.31,0.54,20,2026-12-31,True,True,0.04,[],0.7,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
-R,270.31,261.59,3.33,2.23,20,2026-12-31,True,True,-1.74,[],0.5,,,,,,,"Ryder System, Inc.",NYSE,10.51
-APPF,204.85,198.21,3.35,3.14,20,2026-12-31,True,True,-0.15,[],0.49,,,,,,,"AppFolio, Inc.",NasdaqGM,7.27
+LION,13.3,12.88,3.29,0.39,16,2026-12-31,True,True,1.22,[],0.3,,,,,,,Lionsgate Studios Corp,NYSE,3.91
+APPF,204.77,198.21,3.31,3.14,20,2026-12-31,True,True,-0.19,[],0.49,,,,,,,"AppFolio, Inc.",NasdaqGM,7.27
+TREX,49.14,47.56,3.33,3.54,20,2026-12-31,True,True,-2.4,[],0.41,,,,,,,"Trex Company, Inc.",NYSE,5.03
+DUK,127.1,123.0,3.34,0.62,20,2026-12-31,True,True,-0.69,[],0.75,,,,,,,Duke Energy Corporation (Holdin,NYSE,99.79
+NLY-PF,25.59,24.76,3.35,0.54,20,2026-12-31,True,True,0.08,[],0.7,,,,,,,Annaly Capital Management Inc 6,NYSE,0.0
 CSWC,23.66,22.89,3.36,0.65,15,2026-12-31,True,True,0.94,[],0.71,,,,,,,Capital Southwest Corporation,NasdaqGS,1.56
-ASIC,25.64,24.81,3.36,3.33,20,2026-12-31,True,True,-1.84,[],0.5,,,,,,,Ategrity Specialty Insurance Co,NYSE,1.25
+CCEC,20.42,21.13,-3.37,-0.24,0,2026-12-31,False,True,0.39,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 20.75, ""d"": -1.59, ""tg"": 25.44, ""info"": ""ספל 16.0 שבועות בעומק 22.6% · ידית 2.0%""}]",0.13,handle,20.75,-1.59,22.6,16.0,2.0,Capital Clean Energy Carriers C,NasdaqGS,1.23
+GWW,1394.47,1349.02,3.37,2.12,20,2026-12-31,True,True,-1.76,[],0.56,,,,,,,"W.W. Grainger, Inc.",NYSE,66.45
 HTFL,43.17,41.76,3.37,4.65,20,2026-12-31,True,True,-0.03,[],0.4,,,,,,,"Heartflow, Inc.",NasdaqGS,3.79
 MMSI,85.55,82.76,3.37,4.03,20,2026-12-31,True,True,0.78,[],0.74,,,,,,,"Merit Medical Systems, Inc.",NasdaqGS,5.09
 ATRO,71.97,69.62,3.38,1.46,14,2026-12-31,True,True,-1.49,[],0.45,,,,,,,Astronics Corporation,NasdaqGS,3.15
 PLNT,54.23,52.46,3.38,0.08,17,2026-12-31,True,True,-1.09,[],0.6,,,,,,,"Planet Fitness, Inc.",NYSE,4.09
+R,270.43,261.6,3.38,2.23,20,2026-12-31,True,True,-1.69,[],0.5,,,,,,,"Ryder System, Inc.",NYSE,10.51
 CIGI,92.1,95.33,-3.39,-0.62,3,2026-12-31,False,True,-1.15,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 96.85, ""d"": -4.9, ""tg"": 105.74, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.2 שבועות""}]",0.41,,,,,,,Colliers International Group In,NasdaqGS,4.76
+NPK,147.34,142.48,3.41,1.83,20,2026-12-31,True,True,-3.16,[],0.66,,,,,,,"National Presto Industries, Inc",NYSE,1.09
 SBUX,105.68,102.17,3.43,0.31,19,2026-12-31,True,True,-1.57,[],0.51,,,,,,,Starbucks Corporation,NasdaqGS,122.41
-FTV,63.29,61.18,3.45,1.19,20,2026-12-31,True,True,-1.4,[],0.54,,,,,,,Fortive Corporation,NYSE,19.11
+PEB-PF,19.93,19.27,3.45,0.78,20,2026-12-31,True,True,0.78,[],2.82,,,,,,,Pebblebrook Hotel Trust 6.3% Se,NYSE,0.0
 MS-PE,25.28,24.44,3.46,0.39,20,2026-12-31,True,True,0.66,[],1.17,,,,,,,Morgan Stanley DEPOSITARY SHARE,NYSE,0.0
-WST,375.67,363.07,3.47,2.36,20,2026-12-31,True,True,-0.39,[],0.4,,,,,,,"West Pharmaceutical Services, I",NYSE,26.27
-FSK,10.69,10.33,3.49,1.39,18,2026-12-31,True,True,-0.19,[],1.68,,,,,,,FS KKR Capital Corp.,NYSE,2.93
+FTV,63.3,61.18,3.47,1.19,20,2026-12-31,True,True,-1.39,[],0.54,,,,,,,Fortive Corporation,NYSE,19.11
+WST,375.83,363.07,3.51,2.36,20,2026-12-31,True,True,-0.35,[],0.4,,,,,,,"West Pharmaceutical Services, I",NYSE,26.27
 TARS,73.32,70.83,3.52,2.99,20,2026-12-31,True,True,1.06,[],1.14,,,,,,,"Tarsus Pharmaceuticals, Inc.",NasdaqGS,3.58
-PEB,20.04,19.36,3.53,4.53,20,2026-12-31,True,True,-1.72,[],0.59,,,,,,,Pebblebrook Hotel Trust,NYSE,2.28
-HLT,350.26,338.29,3.54,1.6,20,2026-12-31,True,True,-2.0,[],0.44,,,,,,,Hilton Worldwide Holdings Inc.,NasdaqGS,79.53
-RACE,408.4,394.39,3.55,2.39,18,2026-12-31,True,True,-0.78,[],0.41,,,,,,,Ferrari N.V.,NYSE,72.03
+VTMX,35.7,34.48,3.53,0.32,18,2026-12-31,True,True,-0.72,[],0.54,,,,,,,"Corporacion Inmobiliaria Vesta,",NYSE,3.34
+RACE,408.39,394.39,3.55,2.39,18,2026-12-31,True,True,-0.78,[],0.41,,,,,,,Ferrari N.V.,NYSE,72.03
+HLT,350.32,338.29,3.56,1.6,20,2026-12-31,True,True,-1.99,[],0.44,,,,,,,Hilton Worldwide Holdings Inc.,NasdaqGS,79.53
 HRMY,38.43,37.1,3.57,2.42,11,2026-12-31,True,True,-1.71,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 41.35, ""d"": -7.06, ""tg"": 51.27, ""info"": ""ספל 13.6 שבועות בעומק 24.0% · ידית 7.1%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 39.11, ""d"": -1.73, ""tg"": 46.26, ""info"": ""תורן +21% ב-9 ימים · דגל 5 ימים, תיקון 5.4%""}]",0.64,handle,41.35,-7.06,24.0,13.6,7.1,"Harmony Biosciences Holdings, I",NasdaqGM,2.3
-BYD,76.14,78.96,-3.57,-0.85,0,2026-12-31,False,True,-0.54,"[{""k"": ""st"", ""s"": ""breakout"", ""lv"": 75.73, ""d"": 0.55, ""tg"": 100.61, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 20.8 שבועות""}]",0.71,,,,,,,Boyd Gaming Corporation,NYSE,5.41
-NCLH,17.06,17.69,-3.59,1.22,18,2026-12-31,False,True,-5.06,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.51, ""d"": -12.56, ""tg"": 24.93, ""info"": ""ספל 17.8 שבועות בעומק 27.8% · ידית 12.6%""}]",0.89,handle,19.51,-12.56,27.8,17.8,12.6,Norwegian Cruise Line Holdings ,NYSE,8.25
-BALL,64.03,61.8,3.6,1.65,20,2026-12-31,True,True,-1.16,[],0.52,,,,,,,Ball Corporation,NYSE,16.86
-VTMX,35.73,34.48,3.61,0.32,18,2026-12-31,True,True,-0.64,[],0.54,,,,,,,"Corporacion Inmobiliaria Vesta,",NYSE,3.34
+PEB,20.05,19.36,3.58,4.53,20,2026-12-31,True,True,-1.67,[],0.59,,,,,,,Pebblebrook Hotel Trust,NYSE,2.28
+BALL,64.02,61.8,3.59,1.65,20,2026-12-31,True,True,-1.17,[],0.52,,,,,,,Ball Corporation,NYSE,16.86
+BYD,76.12,78.96,-3.6,-0.85,0,2026-12-31,False,True,-0.56,"[{""k"": ""st"", ""s"": ""breakout"", ""lv"": 75.73, ""d"": 0.52, ""tg"": 100.61, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 20.8 שבועות""}]",0.71,,,,,,,Boyd Gaming Corporation,NYSE,5.41
+EMR,159.42,153.86,3.61,2.16,19,2026-12-31,True,True,-2.08,[],0.4,,,,,,,Emerson Electric Company,NYSE,89.39
+SLG-PI,21.28,20.53,3.65,0.23,11,2026-12-31,True,True,1.85,"[{""k"": ""at"", ""s"": ""breakout"", ""lv"": 21.25, ""d"": 0.14, ""tg"": 23.34, ""info"": ""3 נגיעות בהתנגדות · 3 שפלים עולים · 47.8 שבועות""}]",1.38,,,,,,,SL Green Realty Corporation Pre,NYSE,0.0
 TEM,64.14,61.87,3.66,3.11,15,2026-12-31,True,True,-0.95,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 62.43, ""d"": 2.73, ""tg"": 79.61, ""info"": ""תורן +32% ב-20 ימים · דגל 5 ימים, תיקון 7.6%""}]",0.43,,,,,,,"Tempus AI, Inc.",NasdaqGS,12.95
-EMR,159.49,153.86,3.66,2.16,19,2026-12-31,True,True,-2.04,[],0.4,,,,,,,Emerson Electric Company,NYSE,89.39
-EOG,149.3,144.02,3.67,0.91,14,2026-12-31,True,True,-0.11,[],0.59,,,,,,,"EOG Resources, Inc.",NYSE,77.49
 OKE,92.98,89.68,3.68,0.52,15,2026-12-31,True,True,-2.02,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 96.44, ""d"": -3.58, ""tg"": 109.23, ""info"": ""טווח 12.8% · 3 נגיעות למעלה, 3 למטה · 16.0 שבועות""}]",0.68,,,,,,,"ONEOK, Inc.",NYSE,59.83
 BEAM,26.44,27.45,-3.69,-1.3,5,2026-12-31,False,True,-0.04,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 29.49, ""d"": -10.34, ""tg"": 38.45, ""info"": ""ספל 13.2 שבועות בעומק 30.4% · ידית 11.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 27.16, ""d"": -2.64, ""tg"": 36.0, ""info"": ""תורן +43% ב-15 ימים · דגל 15 ימים, תיקון 11.6%""}]",0.51,handle,29.49,-10.34,30.4,13.2,11.6,Beam Therapeutics Inc.,NasdaqGS,2.74
-CRI,33.9,35.21,-3.72,-0.55,1,2026-12-31,False,True,-0.96,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 35.37, ""d"": -4.17, ""tg"": 49.26, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.69,,,,,,,"Carter's, Inc.",NYSE,1.26
-WPM,134.43,129.6,3.73,0.45,20,2026-12-31,True,True,1.2,[],0.48,,,,,,,Wheaton Precious Metals Corp,NYSE,60.33
-XOM,163.52,157.59,3.76,0.66,13,2026-12-31,True,True,1.06,[],0.78,,,,,,,ExxonMobil Holdings Corporation,NYSE,660.06
+NCLH,17.04,17.69,-3.7,1.22,18,2026-12-31,False,True,-5.17,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.51, ""d"": -12.66, ""tg"": 24.93, ""info"": ""ספל 17.8 שבועות בעומק 27.8% · ידית 12.7%""}]",0.89,handle,19.51,-12.66,27.8,17.8,12.7,Norwegian Cruise Line Holdings ,NYSE,8.25
 COLM,65.75,63.36,3.77,1.65,20,2026-12-31,True,True,-0.87,[],0.53,,,,,,,Columbia Sportswear Company,NasdaqGS,3.34
+CRI,33.88,35.21,-3.78,-0.55,1,2026-12-31,False,True,-1.02,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 35.37, ""d"": -4.22, ""tg"": 49.26, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 26.0 שבועות""}]",0.69,,,,,,,"Carter's, Inc.",NYSE,1.26
+EHC,125.25,120.68,3.79,2.76,20,2026-12-31,True,True,-0.54,[],0.57,,,,,,,Encompass Health Corporation,NYSE,12.36
 PDD,86.45,83.28,3.8,-1.4,19,2026-12-31,False,True,0.5,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 91.52, ""d"": -5.54, ""tg"": 106.53, ""info"": ""ספל 16.0 שבועות בעומק 16.4% · ידית 6.0%""}]",0.69,handle,91.52,-5.54,16.4,16.0,6.0,PDD Holdings Inc.,NasdaqGS,122.44
-EHC,125.28,120.68,3.81,2.76,20,2026-12-31,True,True,-0.52,[],0.57,,,,,,,Encompass Health Corporation,NYSE,12.36
-PEB-PE,20.06,19.32,3.83,0.8,20,2026-12-31,True,True,0.29,[],0.33,,,,,,,Pebblebrook Hotel Trust 6.375% ,NYSE,0.0
+REXR-PB,20.42,21.23,-3.81,-0.17,0,2026-12-31,False,True,-0.54,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 20.6, ""d"": -0.85, ""tg"": 22.07, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.4 שבועות""}]",0.8,,,,,,,"Rexford Industrial Realty, Inc.",NYSE,0.0
 NGL-PC,25.47,24.52,3.87,0.9,20,2026-12-31,True,True,1.28,[],0.3,,,,,,,NGL ENERGY PARTNERS LP 9.625%,NYSE,0.0
 SYRE,98.33,94.65,3.89,4.43,20,2026-12-31,True,True,-0.91,[],0.76,,,,,,,"Spyre Therapeutics, Inc.",NasdaqGS,9.42
-VFC,17.14,16.49,3.97,0.52,20,2026-12-31,True,True,-1.1,[],0.62,,,,,,,V.F. Corporation,NYSE,6.82
-LTM,48.97,51.01,-4.0,0.29,7,2026-12-31,False,True,-3.07,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 53.57, ""d"": -8.59, ""tg"": 65.62, ""info"": ""ספל 15.2 שבועות בעומק 22.5% · ידית 8.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 51.42, ""d"": -4.77, ""tg"": 60.61, ""info"": ""תורן +21% ב-14 ימים · דגל 13 ימים, תיקון 6.6%""}]",0.41,handle,53.57,-8.59,22.5,15.2,8.6,LATAM Airlines Group S.A.,NYSE,14.41
-ELAN,25.59,24.6,4.01,2.75,20,2026-12-31,True,True,-0.62,[],0.59,,,,,,,Elanco Animal Health Incorporat,NYSE,12.87
-SOLV,88.36,84.93,4.03,2.24,19,2026-12-31,True,True,0.17,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 90.43, ""d"": -2.29, ""tg"": 99.53, ""info"": ""שתי תחתיות בהפרש 2.9% · 5.8 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 88.86, ""d"": -0.56, ""tg"": 99.97, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 16.4 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 92.44, ""d"": -4.41, ""tg"": 103.55, ""info"": ""טווח 10.8% · 2 נגיעות למעלה, 2 למטה · 16.4 שבועות""}]",0.55,,,,,,,Solventum Corporation,NYSE,14.99
-MICC,19.64,18.87,4.04,3.36,20,2026-12-31,True,True,-0.43,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 20.42, ""d"": -3.84, ""tg"": 23.88, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 17.0 שבועות""}]",0.46,,,,,,,The Magnum Ice Cream Company N.,NYSE,11.91
-JLL,352.44,338.67,4.06,2.06,20,2026-12-31,True,True,-0.38,[],0.59,,,,,,,Jones Lang LaSalle Incorporated,NYSE,16.16
+VFC,17.13,16.49,3.91,0.52,20,2026-12-31,True,True,-1.15,[],0.62,,,,,,,V.F. Corporation,NYSE,6.82
+JLL,352.15,338.67,3.98,2.06,20,2026-12-31,True,True,-0.46,[],0.59,,,,,,,Jones Lang LaSalle Incorporated,NYSE,16.16
+RKT,14.23,13.69,4.0,1.14,20,2026-12-31,True,True,-2.58,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 15.79, ""d"": -9.86, ""tg"": 21.1, ""info"": ""ספל 24.0 שבועות בעומק 33.6% · ידית 9.9%""}]",0.5,handle,15.79,-9.86,33.6,24.0,9.9,"Rocket Companies, Inc.",NYSE,41.46
+XOM,163.92,157.59,4.02,0.66,13,2026-12-31,True,True,1.31,[],0.78,,,,,,,ExxonMobil Holdings Corporation,NYSE,660.06
+SOLV,88.35,84.93,4.02,2.24,19,2026-12-31,True,True,0.16,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 90.43, ""d"": -2.3, ""tg"": 99.53, ""info"": ""שתי תחתיות בהפרש 2.9% · 5.8 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 88.86, ""d"": -0.57, ""tg"": 99.97, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 16.4 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 92.44, ""d"": -4.42, ""tg"": 103.55, ""info"": ""טווח 10.8% · 2 נגיעות למעלה, 2 למטה · 16.4 שבועות""}]",0.55,,,,,,,Solventum Corporation,NYSE,14.99
+LTM,48.95,51.01,-4.04,0.29,7,2026-12-31,False,True,-3.11,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 53.57, ""d"": -8.62, ""tg"": 65.62, ""info"": ""ספל 15.2 שבועות בעומק 22.5% · ידית 8.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 51.42, ""d"": -4.81, ""tg"": 60.61, ""info"": ""תורן +21% ב-14 ימים · דגל 13 ימים, תיקון 6.6%""}]",0.41,handle,53.57,-8.62,22.5,15.2,8.6,LATAM Airlines Group S.A.,NYSE,14.41
+ELAN,25.6,24.6,4.05,2.75,20,2026-12-31,True,True,-0.58,[],0.59,,,,,,,Elanco Animal Health Incorporat,NYSE,12.87
+TGT,156.95,150.81,4.07,3.83,20,2026-12-31,True,True,-0.92,[],0.73,,,,,,,Target Corporation,NYSE,71.72
+MICC,19.64,18.87,4.07,3.36,20,2026-12-31,True,True,-0.41,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 20.42, ""d"": -3.82, ""tg"": 23.88, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 17.0 שבועות""}]",0.46,,,,,,,The Magnum Ice Cream Company N.,NYSE,11.91
 BTSG,66.93,64.31,4.07,2.63,20,2026-12-31,True,True,-2.72,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 69.88, ""d"": -4.22, ""tg"": 86.37, ""info"": ""ספל 18.6 שבועות בעומק 23.6% · ידית 5.9%""}]",0.31,handle,69.88,-4.22,23.6,18.6,5.9,"BrightSpring Health Services, I",NasdaqGS,13.69
 AFG,147.33,141.55,4.08,1.81,20,2026-12-31,True,True,-0.41,[],0.76,,,,,,,"American Financial Group, Inc.",NYSE,12.24
-L,105.42,109.91,-4.09,-0.11,0,2026-12-31,False,True,-0.25,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 109.17, ""d"": -3.43, ""tg"": 119.27, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 21.8 שבועות""}]",0.6,,,,,,,Loews Corporation,NYSE,21.37
-TGT,157.01,150.81,4.11,3.83,20,2026-12-31,True,True,-0.88,[],0.73,,,,,,,Target Corporation,NYSE,71.72
-KYN,14.38,13.8,4.22,0.36,13,2026-12-31,True,True,-0.83,[],1.19,,,,,,,Kayne Anderson MLP/Midstream In,NYSE,2.45
-PAG,212.76,203.95,4.32,3.37,20,2026-12-31,True,True,-0.31,[],0.44,,,,,,,"Penske Automotive Group, Inc.",NYSE,14.01
-NIQ,15.96,15.3,4.32,6.62,20,2026-12-31,True,True,-0.37,[],0.65,,,,,,,NIQ Global Intelligence plc,NYSE,4.73
+L,105.41,109.91,-4.1,-0.11,0,2026-12-31,False,True,-0.26,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 109.17, ""d"": -3.44, ""tg"": 119.27, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 21.8 שבועות""}]",0.6,,,,,,,Loews Corporation,NYSE,21.37
+EOG,149.96,144.02,4.12,0.91,14,2026-12-31,True,True,0.33,[],0.59,,,,,,,"EOG Resources, Inc.",NYSE,77.49
+BAM,50.35,48.35,4.13,1.28,20,2026-12-31,True,True,-2.53,[],0.47,,,,,,,Brookfield Asset Management Inc,NYSE,82.53
+KYN,14.37,13.8,4.15,0.36,13,2026-12-31,True,True,-0.9,[],1.19,,,,,,,Kayne Anderson MLP/Midstream In,NYSE,2.45
+ESTC,82.28,78.98,4.18,4.93,16,2026-12-31,True,True,-0.71,[],0.94,,,,,,,Elastic N.V.,NYSE,8.76
+PAG,212.7,203.95,4.29,3.37,20,2026-12-31,True,True,-0.34,[],0.44,,,,,,,"Penske Automotive Group, Inc.",NYSE,14.01
 ASO,56.15,53.8,4.37,1.9,20,2026-12-31,True,True,-1.29,[],0.51,,,,,,,"Academy Sports and Outdoors, In",NasdaqGS,3.45
-MDT,92.61,88.71,4.4,2.64,20,2026-12-31,True,True,-0.41,[],0.53,,,,,,,Medtronic plc.,NYSE,114.04
-AMX,25.26,24.19,4.43,-0.67,18,2026-12-31,False,True,-0.51,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.37, ""d"": -0.45, ""tg"": 31.04, ""info"": ""ראש 14.2% מתחת לכתפיים · 26.8 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 25.37, ""d"": -0.45, ""tg"": 31.99, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 27.8 שבועות""}]",0.47,,,,,,,"America Movil, S.A.B. de C.V.",NYSE,75.76
+MDT,92.6,88.71,4.39,2.64,20,2026-12-31,True,True,-0.42,[],0.53,,,,,,,Medtronic plc.,NYSE,114.04
+MSA,185.99,178.06,4.45,1.33,20,2026-12-31,True,True,-1.09,[],0.51,,,,,,,MSA Safety Incorporated,NYSE,7.24
 CWST,96.29,92.19,4.45,1.68,20,2026-12-31,True,True,-0.61,[],0.43,,,,,,,"Casella Waste Systems, Inc.",NasdaqGS,6.17
-MSA,186.0,178.06,4.46,1.33,20,2026-12-31,True,True,-1.08,[],0.51,,,,,,,MSA Safety Incorporated,NYSE,7.24
-GSL,42.92,41.07,4.5,0.9,14,2026-12-31,True,True,-0.12,[],0.63,,,,,,,Global Ship Lease Inc New,NYSE,1.55
+AMX,25.27,24.19,4.47,-0.67,18,2026-12-31,False,True,-0.47,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.37, ""d"": -0.41, ""tg"": 31.04, ""info"": ""ראש 14.2% מתחת לכתפיים · 26.8 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 25.37, ""d"": -0.41, ""tg"": 31.99, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 27.8 שבועות""}]",0.47,,,,,,,"America Movil, S.A.B. de C.V.",NYSE,75.76
+GSL,42.91,41.07,4.47,0.9,14,2026-12-31,True,True,-0.14,[],0.63,,,,,,,Global Ship Lease Inc New,NYSE,1.55
+CXT,53.12,50.84,4.49,3.47,20,2026-12-31,True,True,-1.88,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 54.4, ""d"": -2.35, ""tg"": 61.42, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 7.8 שבועות""}]",0.8,,,,,,,"Crane NXT, Co.",NYSE,3.12
 STOK,31.22,29.87,4.51,1.1,20,2026-12-31,True,True,0.58,[],0.96,,,,,,,"Stoke Therapeutics, Inc.",NasdaqGS,2.03
-HRB,46.75,44.73,4.51,4.19,20,2026-12-31,True,True,-0.53,[],0.45,,,,,,,"H&R Block, Inc.",NYSE,5.71
-CB,363.76,347.98,4.53,1.62,20,2026-12-31,True,True,-0.13,[],0.71,,,,,,,Chubb Limited,NYSE,139.16
-GNK,25.29,24.18,4.57,0.76,13,2026-12-31,True,True,-0.82,[],0.9,,,,,,,Genco Shipping & Trading Limite,NYSE,1.11
-CXT,53.16,50.84,4.57,3.47,20,2026-12-31,True,True,-1.81,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 54.4, ""d"": -2.28, ""tg"": 61.42, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 7.8 שבועות""}]",0.8,,,,,,,"Crane NXT, Co.",NYSE,3.12
-LYV,186.77,178.56,4.6,2.15,20,2026-12-31,True,True,-3.32,[],0.56,,,,,,,"Live Nation Entertainment, Inc.",NYSE,45.53
-MAA,118.42,124.16,-4.63,-0.84,0,2026-12-31,False,True,-1.24,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 122.15, ""d"": -3.05, ""tg"": 131.6, ""info"": ""שתי תחתיות בהפרש 0.2% · 6.4 שבועות""}]",0.62,,,,,,,Mid-America Apartment Communiti,NYSE,14.26
-TRV,383.15,366.04,4.67,3.36,20,2026-12-31,True,True,-0.59,[],0.48,,,,,,,"The Travelers Companies, Inc.",NYSE,78.99
+GNK,25.28,24.18,4.53,0.76,13,2026-12-31,True,True,-0.86,[],0.9,,,,,,,Genco Shipping & Trading Limite,NYSE,1.11
+CB,363.74,347.98,4.53,1.62,20,2026-12-31,True,True,-0.13,[],0.71,,,,,,,Chubb Limited,NYSE,139.16
+HRB,46.77,44.73,4.56,4.19,20,2026-12-31,True,True,-0.49,[],0.45,,,,,,,"H&R Block, Inc.",NYSE,5.71
+LYV,186.73,178.56,4.58,2.15,20,2026-12-31,True,True,-3.34,[],0.56,,,,,,,"Live Nation Entertainment, Inc.",NYSE,45.53
+T,24.2,23.15,4.58,-0.72,9,2026-12-31,False,True,-0.02,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.34, ""d"": -4.5, ""tg"": 32.53, ""info"": ""ראש 3.5% מתחת לכתפיים · 38.0 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 25.34, ""d"": -4.5, ""tg"": 33.46, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 38.4 שבועות""}]",0.53,,,,,,,AT&T Inc.,NYSE,163.09
+MAA,118.41,124.16,-4.63,-0.84,0,2026-12-31,False,True,-1.25,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 122.15, ""d"": -3.06, ""tg"": 131.6, ""info"": ""שתי תחתיות בהפרש 0.2% · 6.4 שבועות""}]",0.62,,,,,,,Mid-America Apartment Communiti,NYSE,14.26
+TRV,383.08,366.04,4.65,3.36,20,2026-12-31,True,True,-0.61,[],0.48,,,,,,,"The Travelers Companies, Inc.",NYSE,78.99
+TDG,1263.37,1207.1,4.66,0.7,19,2026-12-31,True,True,-2.31,[],0.66,,,,,,,Transdigm Group Incorporated,NYSE,70.6
 KMX,57.44,54.88,4.67,3.98,10,2026-12-31,True,True,0.03,[],1.08,,,,,,,CarMax Inc,NYSE,8.09
-TDG,1263.61,1207.1,4.68,0.7,19,2026-12-31,True,True,-2.29,[],0.66,,,,,,,Transdigm Group Incorporated,NYSE,70.6
-VGNT,46.28,44.2,4.7,1.27,14,2026-12-31,True,True,-3.4,[],0.6,,,,,,,Versigent PLC,NYSE,3.39
 MTCH,41.9,40.02,4.7,2.18,20,2026-12-31,True,True,-1.49,[],0.81,,,,,,,"Match Group, Inc.",NasdaqGS,9.68
 BMRN,63.78,60.91,4.71,2.78,20,2026-12-31,True,True,0.11,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 68.86, ""d"": -7.38, ""tg"": 81.81, ""info"": ""ספל 11.8 שבועות בעומק 18.8% · ידית 8.2%""}]",0.32,handle,68.86,-7.38,18.8,11.8,8.2,BioMarin Pharmaceutical Inc.,NasdaqGS,12.34
-SU,68.85,65.73,4.74,0.31,15,2026-12-31,True,True,0.53,[],0.8,,,,,,,Suncor Energy  Inc.,NYSE,78.84
-PFGC,109.56,104.58,4.76,2.33,20,2026-12-31,True,True,-1.63,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 113.17, ""d"": -3.19, ""tg"": 138.75, ""info"": ""ספל 17.6 שבועות בעומק 22.6% · ידית 3.2%""}]",0.34,handle,113.17,-3.19,22.6,17.6,3.2,Performance Food Group Company,NYSE,17.57
-BAM,50.68,48.35,4.82,1.28,20,2026-12-31,True,True,-1.88,[],0.47,,,,,,,Brookfield Asset Management Inc,NYSE,82.53
-BAX,25.49,24.3,4.88,4.58,20,2026-12-31,True,True,-1.22,[],0.51,,,,,,,Baxter International Inc.,NYSE,13.35
-EL,100.81,96.12,4.88,3.6,20,2026-12-31,True,True,-0.32,[],0.54,,,,,,,"Estee Lauder Companies, Inc. (T",NYSE,36.64
-WEC,116.03,110.56,4.94,0.73,20,2026-12-31,True,True,-0.48,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 121.66, ""d"": -4.63, ""tg"": 135.51, ""info"": ""ראש 4.2% מתחת לכתפיים · 18.0 שבועות""}]",1.1,,,,,,,"WEC Energy Group, Inc.",NYSE,38.36
-PRLB,74.99,78.9,-4.96,0.55,1,2026-12-31,False,True,-1.92,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 74.52, ""d"": 0.64, ""tg"": 96.12, ""info"": ""תורן +38% ב-20 ימים · דגל 5 ימים, תיקון 4.3%""}]",0.72,,,,,,,"Proto Labs, Inc.",NYSE,1.83
-T,24.3,23.15,4.96,-0.72,9,2026-12-31,False,True,0.35,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.34, ""d"": -4.14, ""tg"": 32.53, ""info"": ""ראש 3.5% מתחת לכתפיים · 38.0 שבועות""}, {""k"": ""st"", ""s"": ""setup"", ""lv"": 25.34, ""d"": -4.14, ""tg"": 33.46, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 38.4 שבועות""}]",0.53,,,,,,,AT&T Inc.,NYSE,163.09
-CCK,119.74,114.05,4.99,2.83,20,2026-12-31,True,True,-0.84,[],0.67,,,,,,,"Crown Holdings, Inc.",NYSE,13.05
-RLI,62.18,59.2,5.04,3.89,20,2026-12-31,True,True,0.08,[],0.81,,,,,,,RLI Corp.,NYSE,5.7
-GRMN,285.35,271.65,5.04,2.34,20,2026-12-31,True,True,-0.86,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 294.28, ""d"": -3.04, ""tg"": 322.82, ""info"": ""טווח 9.7% · 3 נגיעות למעלה, 3 למטה · 13.6 שבועות""}]",0.64,,,,,,,Garmin Ltd.,NYSE,55.46
-TRP,67.42,64.18,5.05,0.08,17,2026-12-31,True,True,-1.69,[],3.07,,,,,,,TC Energy Corporation,NYSE,71.44
+SU,68.85,65.73,4.74,0.31,15,2026-12-31,True,True,0.54,[],0.8,,,,,,,Suncor Energy  Inc.,NYSE,78.84
+PFGC,109.55,104.58,4.75,2.33,20,2026-12-31,True,True,-1.64,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 113.17, ""d"": -3.2, ""tg"": 138.75, ""info"": ""ספל 17.6 שבועות בעומק 22.6% · ידית 3.2%""}]",0.34,handle,113.17,-3.2,22.6,17.6,3.2,Performance Food Group Company,NYSE,17.57
+VGNT,46.3,44.2,4.75,1.27,14,2026-12-31,True,True,-3.36,[],0.6,,,,,,,Versigent PLC,NYSE,3.39
+EL,100.78,96.12,4.85,3.6,20,2026-12-31,True,True,-0.35,[],0.54,,,,,,,"Estee Lauder Companies, Inc. (T",NYSE,36.64
+WEC,115.93,110.56,4.85,0.73,20,2026-12-31,True,True,-0.57,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 121.66, ""d"": -4.71, ""tg"": 135.51, ""info"": ""ראש 4.2% מתחת לכתפיים · 18.0 שבועות""}]",1.1,,,,,,,"WEC Energy Group, Inc.",NYSE,38.36
+BAX,25.48,24.3,4.86,4.58,20,2026-12-31,True,True,-1.24,[],0.51,,,,,,,Baxter International Inc.,NYSE,13.35
+WPM,136.0,129.61,4.93,0.46,20,2026-12-31,True,True,2.39,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 142.94, ""d"": -4.86, ""tg"": 176.65, ""info"": ""תורן +31% ב-12 ימים · דגל 15 ימים, תיקון 9.8%""}]",0.48,,,,,,,Wheaton Precious Metals Corp,NYSE,60.33
+KVYO,19.21,18.3,4.95,2.99,20,2026-12-31,True,True,-0.36,[],0.39,,,,,,,"Klaviyo, Inc. Series A",NYSE,5.43
+PEB-PE,20.28,19.32,4.97,0.81,20,2026-12-31,True,True,1.39,[],0.33,,,,,,,Pebblebrook Hotel Trust 6.375% ,NYSE,0.0
+CCK,119.73,114.05,4.98,2.83,20,2026-12-31,True,True,-0.84,[],0.67,,,,,,,"Crown Holdings, Inc.",NYSE,13.05
+ED,115.8,110.26,5.02,1.43,20,2026-12-31,True,True,-0.69,[],0.37,,,,,,,"Consolidated Edison, Inc.",NYSE,43.28
+PRLB,74.94,78.9,-5.02,0.55,1,2026-12-31,False,True,-1.99,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 74.52, ""d"": 0.57, ""tg"": 96.12, ""info"": ""תורן +38% ב-20 ימים · דגל 5 ימים, תיקון 4.3%""}]",0.72,,,,,,,"Proto Labs, Inc.",NYSE,1.83
+RLI,62.19,59.2,5.06,3.89,20,2026-12-31,True,True,0.1,[],0.81,,,,,,,RLI Corp.,NYSE,5.7
 ULTA,583.24,555.13,5.06,2.81,20,2026-12-31,True,True,-1.21,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 673.89, ""d"": -13.45, ""tg"": 911.1, ""info"": ""ספל 39.0 שבועות בעומק 35.2% · ידית 13.5%""}]",0.92,handle,673.89,-13.45,35.2,39.0,13.5,"Ulta Beauty, Inc.",NasdaqGS,24.79
-ED,115.84,110.26,5.06,1.43,20,2026-12-31,True,True,-0.66,[],0.37,,,,,,,"Consolidated Edison, Inc.",NYSE,43.28
-RKT,14.38,13.69,5.06,1.15,20,2026-12-31,True,True,-1.57,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 15.79, ""d"": -8.93, ""tg"": 21.1, ""info"": ""ספל 24.0 שבועות בעומק 33.6% · ידית 8.9%""}]",0.5,handle,15.79,-8.93,33.6,24.0,8.9,"Rocket Companies, Inc.",NYSE,41.46
-SGHC,11.75,12.38,-5.07,-1.66,0,2026-12-31,False,True,2.53,"[{""k"": ""at"", ""s"": ""breakout"", ""lv"": 11.7, ""d"": 0.42, ""tg"": 13.29, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.6 שבועות""}]",1.46,,,,,,,Super Group (SGHC) Limited,NYSE,5.82
 IRON,79.61,75.76,5.08,2.78,20,2026-12-31,True,True,-1.03,[],0.46,,,,,,,"Disc Medicine, Inc.",NasdaqGM,3.66
-PGR,230.13,218.99,5.09,1.81,20,2026-12-31,True,True,-0.7,[],0.98,,,,,,,Progressive Corporation (The),NYSE,133.79
+TRP,67.45,64.18,5.1,0.08,17,2026-12-31,True,True,-1.65,[],3.07,,,,,,,TC Energy Corporation,NYSE,71.44
+GRMN,285.51,271.66,5.1,2.34,20,2026-12-31,True,True,-0.8,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 294.28, ""d"": -2.98, ""tg"": 322.82, ""info"": ""טווח 9.7% · 3 נגיעות למעלה, 3 למטה · 13.6 שבועות""}]",0.64,,,,,,,Garmin Ltd.,NYSE,55.46
+PGR,230.18,218.99,5.11,1.81,20,2026-12-31,True,True,-0.68,[],0.98,,,,,,,Progressive Corporation (The),NYSE,133.79
 FNF,41.98,44.24,-5.11,-1.61,0,2026-12-31,False,True,-0.59,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 42.91, ""d"": -2.17, ""tg"": 57.52, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 21.8 שבועות""}]",0.63,,,,,,,"Fidelity National Financial, In",NYSE,11.33
+KMI,33.37,31.74,5.13,0.26,16,2026-12-31,True,True,-1.97,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 33.5, ""d"": -0.39, ""tg"": 37.04, ""info"": ""שתי תחתיות בהפרש 2.9% · 5.2 שבועות""}]",0.56,,,,,,,"Kinder Morgan, Inc.",NYSE,75.83
+SARO,27.5,26.15,5.15,1.5,20,2026-12-31,True,True,-2.49,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 29.71, ""d"": -7.45, ""tg"": 40.49, ""info"": ""ספל 16.8 שבועות בעומק 36.3% · ידית 7.4%""}]",0.52,handle,29.71,-7.45,36.3,16.8,7.4,"StandardAero, Inc.",NYSE,9.26
+SGHC,11.74,12.38,-5.15,-1.66,0,2026-12-31,False,True,2.44,"[{""k"": ""at"", ""s"": ""breakout"", ""lv"": 11.7, ""d"": 0.34, ""tg"": 13.29, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.6 שבועות""}]",1.46,,,,,,,Super Group (SGHC) Limited,NYSE,5.82
 SPNT,26.0,24.73,5.15,1.5,17,2026-12-31,True,True,-0.73,[],0.46,,,,,,,SiriusPoint Ltd.,NYSE,3.01
-TEVA,39.36,37.43,5.15,1.57,20,2026-12-31,True,True,-0.13,[],0.41,,,,,,,Teva Pharmaceutical Industries ,NYSE,45.98
-RTX,207.63,197.45,5.15,2.14,20,2026-12-31,True,True,-0.8,[],0.91,,,,,,,RTX Corporation,NYSE,282.44
-KMI,33.38,31.74,5.16,0.26,16,2026-12-31,True,True,-1.94,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 33.5, ""d"": -0.36, ""tg"": 37.04, ""info"": ""שתי תחתיות בהפרש 2.9% · 5.2 שבועות""}]",0.56,,,,,,,"Kinder Morgan, Inc.",NYSE,75.83
-LB,81.72,77.72,5.16,1.7,14,2026-12-31,True,True,-3.66,[],0.7,,,,,,,LandBridge Corporation,NYSE,6.53
+RTX,207.66,197.45,5.17,2.14,20,2026-12-31,True,True,-0.78,[],0.91,,,,,,,RTX Corporation,NYSE,282.44
 DOLE,14.17,13.47,5.17,-0.68,14,2026-12-31,False,True,-0.91,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 14.23, ""d"": -0.43, ""tg"": 16.19, ""info"": ""שתי תחתיות בהפרש 2.3% · 7.4 שבועות""}]",0.85,,,,,,,Dole plc,NYSE,1.34
 MAR,399.65,379.97,5.18,1.83,20,2026-12-31,True,True,-2.14,[],0.42,,,,,,,Marriott International,NasdaqGS,105.16
 AXTA,36.7,34.87,5.24,3.67,20,2026-12-31,True,True,-0.86,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 38.19, ""d"": -3.9, ""tg"": 44.53, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 20.2 שבועות""}]",1.08,,,,,,,Axalta Coating Systems Ltd.,NYSE,7.92
 PHG,28.45,27.03,5.24,1.39,20,2026-12-31,True,True,-0.56,[],0.55,,,,,,,Koninklijke Philips N.V. NY Reg,NYSE,27.97
-CUBE,43.08,40.91,5.29,1.66,20,2026-12-31,True,True,-1.05,[],0.72,,,,,,,CubeSmart,NYSE,9.77
-GLOB,40.91,38.86,5.29,1.1,20,2026-12-31,True,True,0.66,[],0.56,,,,,,,Globant S.A.,NYSE,1.75
+CUBE,43.06,40.91,5.25,1.66,20,2026-12-31,True,True,-1.08,[],0.72,,,,,,,CubeSmart,NYSE,9.77
+GLOB,40.9,38.86,5.26,1.1,20,2026-12-31,True,True,0.64,[],0.56,,,,,,,Globant S.A.,NYSE,1.75
+VOD,16.05,15.24,5.29,0.35,13,2026-12-31,True,True,-0.22,[],0.8,,,,,,,Vodafone Group Plc,NasdaqGS,37.26
 HOG,29.14,27.67,5.3,3.07,19,2026-12-31,True,True,-1.62,[],0.4,,,,,,,"Harley-Davidson, Inc.",NYSE,2.99
-WRB,74.6,70.84,5.3,1.74,20,2026-12-31,True,True,-0.26,[],0.41,,,,,,,W.R. Berkley Corporation,NYSE,27.79
-GD,380.49,361.23,5.33,1.26,20,2026-12-31,True,True,-0.62,"[{""k"": ""at"", ""s"": ""breakout"", ""lv"": 379.42, ""d"": 0.28, ""tg"": 417.34, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 7.0 שבועות""}]",1.04,,,,,,,General Dynamics Corporation,NYSE,103.46
-VOD,16.05,15.24,5.33,0.35,13,2026-12-31,True,True,-0.19,[],0.8,,,,,,,Vodafone Group Plc,NasdaqGS,37.26
-CHD,107.29,101.84,5.35,2.17,20,2026-12-31,True,True,-0.04,[],0.53,,,,,,,"Church & Dwight Company, Inc.",NYSE,25.33
-ZWS,44.73,47.26,-5.35,-0.92,0,2026-12-31,False,True,-1.89,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 46.22, ""d"": -3.22, ""tg"": 52.91, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.8 שבועות""}]",0.59,,,,,,,Zurn Elkay Water Solutions Corp,NYSE,7.53
+WRB,74.6,70.84,5.31,1.74,20,2026-12-31,True,True,-0.25,[],0.41,,,,,,,W.R. Berkley Corporation,NYSE,27.79
+PS,37.72,39.84,-5.33,-1.11,0,2026-12-31,False,True,-1.02,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 38.32, ""d"": -1.55, ""tg"": 46.45, ""info"": ""תורן +27% ב-7 ימים · דגל 5 ימים, תיקון 2.2%""}]",0.6,,,,,,,Pershing Square Inc.,NYSE,15.24
+CHD,107.3,101.84,5.36,2.17,20,2026-12-31,True,True,-0.03,[],0.53,,,,,,,"Church & Dwight Company, Inc.",NYSE,25.33
 GSAT,87.55,83.09,5.36,0.75,20,2026-12-31,True,True,0.08,[],0.41,,,,,,,"Globalstar, Inc.",NasdaqGS,11.34
-ARMK,59.45,56.43,5.36,2.61,20,2026-12-31,True,True,-1.36,[],0.57,,,,,,,Aramark,NYSE,15.88
 BOBS,17.59,16.69,5.37,6.21,20,2026-12-31,True,True,-3.83,[],1.12,,,,,,,"Bob's Discount Furniture, Inc.",NYSE,2.39
-PS,37.7,39.84,-5.38,-1.11,0,2026-12-31,False,True,-1.08,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 38.32, ""d"": -1.61, ""tg"": 46.45, ""info"": ""תורן +27% ב-7 ימים · דגל 5 ימים, תיקון 2.2%""}]",0.6,,,,,,,Pershing Square Inc.,NYSE,15.24
-SNOW,312.84,296.65,5.46,6.26,14,2026-12-31,True,True,1.94,[],0.52,,,,,,,Snowflake Inc.,NYSE,109.31
+ARMK,59.46,56.43,5.38,2.61,20,2026-12-31,True,True,-1.34,[],0.57,,,,,,,Aramark,NYSE,15.88
+ZWS,44.71,47.26,-5.39,-0.92,0,2026-12-31,False,True,-1.93,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 46.22, ""d"": -3.26, ""tg"": 52.91, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.8 שבועות""}]",0.59,,,,,,,Zurn Elkay Water Solutions Corp,NYSE,7.53
+LB,81.93,77.72,5.42,1.7,14,2026-12-31,True,True,-3.42,[],0.7,,,,,,,LandBridge Corporation,NYSE,6.53
+GD,380.81,361.23,5.42,1.26,20,2026-12-31,True,True,-0.54,"[{""k"": ""at"", ""s"": ""breakout"", ""lv"": 379.42, ""d"": 0.37, ""tg"": 417.34, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 7.0 שבועות""}]",1.04,,,,,,,General Dynamics Corporation,NYSE,103.46
+SNOW,312.75,296.65,5.43,6.26,14,2026-12-31,True,True,1.91,[],0.52,,,,,,,Snowflake Inc.,NYSE,109.31
 HALO,102.95,97.61,5.47,4.89,20,2026-12-31,True,True,-0.09,[],0.3,,,,,,,"Halozyme Therapeutics, Inc.",NasdaqGS,11.75
-ALL,262.03,248.42,5.48,2.54,19,2026-12-31,True,True,-0.51,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 272.88, ""d"": -3.98, ""tg"": 324.79, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 20.4 שבועות""}]",0.6,,,,,,,Allstate Corporation (The),NYSE,65.17
-KVYO,19.31,18.31,5.49,3.0,20,2026-12-31,True,True,0.16,[],0.39,,,,,,,"Klaviyo, Inc. Series A",NYSE,5.43
-ECL,299.66,283.87,5.56,2.5,20,2026-12-31,True,True,-1.49,[],0.44,,,,,,,Ecolab Inc.,NYSE,85.32
+ALL,262.09,248.42,5.5,2.54,19,2026-12-31,True,True,-0.49,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 272.88, ""d"": -3.96, ""tg"": 324.79, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 20.4 שבועות""}]",0.6,,,,,,,Allstate Corporation (The),NYSE,65.17
+ECL,299.56,283.87,5.53,2.5,20,2026-12-31,True,True,-1.52,[],0.44,,,,,,,Ecolab Inc.,NYSE,85.32
+TEVA,39.5,37.43,5.53,1.57,20,2026-12-31,True,True,0.23,[],0.41,,,,,,,Teva Pharmaceutical Industries ,NYSE,45.98
 OMER,15.73,14.9,5.56,1.56,16,2026-12-31,True,True,1.35,[],1.45,,,,,,,Omeros Corporation,NasdaqGM,1.16
 CELH,31.91,30.22,5.58,1.46,20,2026-12-31,True,True,-2.36,[],0.59,,,,,,,"Celsius Holdings, Inc.",NasdaqCM,8.19
-PK,16.09,15.24,5.59,5.12,20,2026-12-31,True,True,-3.13,[],0.74,,,,,,,Park Hotels & Resorts Inc.,NYSE,3.36
+PK,16.1,15.24,5.66,5.12,20,2026-12-31,True,True,-3.07,[],0.74,,,,,,,Park Hotels & Resorts Inc.,NYSE,3.36
 MDLN,39.31,37.19,5.69,0.5,20,2026-12-31,True,True,-3.18,[],0.74,,,,,,,Medline Inc.,NasdaqGS,53.17
 TSCO,35.22,33.31,5.72,1.92,20,2026-12-31,True,True,-2.57,[],0.31,,,,,,,Tractor Supply Company,NasdaqGS,18.75
 AEO,19.06,18.02,5.77,2.63,20,2026-12-31,True,True,0.79,[],0.42,,,,,,,"American Eagle Outfitters, Inc.",NYSE,3.17
-ACEL,13.03,12.32,5.77,1.68,20,2026-12-31,True,True,-1.06,[],0.41,,,,,,,"Accel Entertainment, Inc.",NYSE,1.06
-KO,93.26,88.15,5.8,2.44,20,2026-12-31,True,True,-0.9,[],0.47,,,,,,,Coca-Cola Company (The),NYSE,404.85
-SARO,27.67,26.15,5.81,1.5,20,2026-12-31,True,True,-1.88,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 29.71, ""d"": -6.87, ""tg"": 40.49, ""info"": ""ספל 16.8 שבועות בעומק 36.3% · ידית 6.9%""}]",0.52,handle,29.71,-6.87,36.3,16.8,6.9,"StandardAero, Inc.",NYSE,9.26
+KO,93.23,88.15,5.77,2.44,20,2026-12-31,True,True,-0.94,[],0.47,,,,,,,Coca-Cola Company (The),NYSE,404.85
+CLX,101.58,96.0,5.82,2.7,20,2026-12-31,True,True,-1.13,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 114.94, ""d"": -11.62, ""tg"": 155.4, ""info"": ""ספל 39.4 שבועות בעומק 35.2% · ידית 11.6%""}]",0.46,handle,114.94,-11.62,35.2,39.4,11.6,Clorox Company (The),NYSE,12.45
 GEO,32.32,30.54,5.83,5.51,20,2026-12-31,True,True,-0.25,[],0.57,,,,,,,Geo Group Inc (The) REIT,NYSE,4.26
-CLX,101.6,96.0,5.84,2.7,20,2026-12-31,True,True,-1.11,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 114.94, ""d"": -11.61, ""tg"": 155.4, ""info"": ""ספל 39.4 שבועות בעומק 35.2% · ידית 11.6%""}]",0.46,handle,114.94,-11.61,35.2,39.4,11.6,Clorox Company (The),NYSE,12.45
-FNV,252.05,238.12,5.85,1.59,20,2026-12-31,True,True,0.47,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 271.67, ""d"": -7.22, ""tg"": 351.0, ""info"": ""ספל 39.6 שבועות בעומק 29.2% · ידית 9.2%""}]",0.81,handle,271.67,-7.22,29.2,39.6,9.2,Franco-Nevada Corporation,NYSE,48.4
+ACEL,13.04,12.32,5.85,1.68,20,2026-12-31,True,True,-0.99,[],0.41,,,,,,,"Accel Entertainment, Inc.",NYSE,1.06
 FTDR,86.04,81.27,5.88,4.55,20,2026-12-31,True,True,-1.07,[],0.48,,,,,,,"frontdoor, inc.",NasdaqGS,5.88
-USFD,107.87,101.83,5.93,3.51,20,2026-12-31,True,True,-1.46,[],0.39,,,,,,,US Foods Holding Corp.,NYSE,23.5
-MH,12.86,12.14,5.94,1.22,20,2026-12-31,True,True,0.27,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 13.46, ""d"": -4.43, ""tg"": 16.11, ""info"": ""תורן +25% ב-20 ימים · דגל 16 ימים, תיקון 5.8%""}]",0.57,,,,,,,"McGraw Hill, Inc.",NYSE,2.45
-HR,20.42,19.27,5.96,0.7,20,2026-12-31,True,True,-1.11,[],0.42,,,,,,,Healthcare Realty Trust Incorpo,NYSE,7.17
+HR,20.41,19.27,5.91,0.7,20,2026-12-31,True,True,-1.16,[],0.42,,,,,,,Healthcare Realty Trust Incorpo,NYSE,7.17
+USFD,107.89,101.83,5.95,3.51,20,2026-12-31,True,True,-1.44,[],0.39,,,,,,,US Foods Holding Corp.,NYSE,23.5
 MZTI,114.21,107.77,5.98,0.06,20,2026-12-31,True,True,-0.77,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 118.75, ""d"": -3.83, ""tg"": 136.91, ""info"": ""ראש 5.1% מתחת לכתפיים · 21.6 שבועות""}]",0.44,,,,,,,The Marzetti Company,NasdaqGS,3.14
+FLS,81.12,76.54,5.98,2.36,20,2026-12-31,True,True,-1.54,[],0.53,,,,,,,Flowserve Corporation,NYSE,10.45
 TOST,33.43,31.54,5.99,3.7,20,2026-12-31,True,True,-0.86,[],0.5,,,,,,,"Toast, Inc.",NYSE,19.59
 PTGX,144.6,136.42,6.0,4.68,20,2026-12-31,True,True,-2.34,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 152.92, ""d"": -5.44, ""tg"": 188.86, ""info"": ""ספל 17.2 שבועות בעומק 23.5% · ידית 5.4%""}]",0.46,handle,152.92,-5.44,23.5,17.2,5.4,"Protagonist Therapeutics, Inc.",NasdaqGM,9.66
 MAZE,31.07,29.3,6.02,3.52,20,2026-12-31,True,True,-1.18,[],0.66,,,,,,,"Maze Therapeutics, Inc.",NasdaqGM,1.72
 ITRI,98.32,92.73,6.03,2.73,20,2026-12-31,True,True,-1.02,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 105.98, ""d"": -7.23, ""tg"": 130.57, ""info"": ""ספל 18.0 שבועות בעומק 23.2% · ידית 7.5%""}]",0.34,handle,105.98,-7.23,23.2,18.0,7.5,"Itron, Inc.",NasdaqGS,4.36
-FLS,81.17,76.54,6.05,2.36,20,2026-12-31,True,True,-1.48,[],0.53,,,,,,,Flowserve Corporation,NYSE,10.45
+CVCO,629.28,592.97,6.12,4.03,20,2026-12-31,True,True,-2.17,[],1.06,,,,,,,"Cavco Industries, Inc.",NasdaqGS,4.91
 SSNC,80.93,76.26,6.13,2.17,17,2026-12-31,True,True,-0.61,[],0.38,,,,,,,"SS&C Technologies Holdings, Inc",NasdaqGS,19.12
+MH,12.89,12.14,6.15,1.23,20,2026-12-31,True,True,0.47,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 13.46, ""d"": -4.25, ""tg"": 16.11, ""info"": ""תורן +25% ב-20 ימים · דגל 16 ימים, תיקון 5.8%""}]",0.57,,,,,,,"McGraw Hill, Inc.",NYSE,2.45
 SNN,31.53,29.7,6.15,0.73,20,2026-12-31,True,True,-0.57,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 32.56, ""d"": -3.17, ""tg"": 38.69, ""info"": ""ראש 7.5% מתחת לכתפיים · 19.8 שבועות""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 32.46, ""d"": -2.87, ""tg"": 38.65, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 21.6 שבועות""}]",0.65,,,,,,,"Smith & Nephew SNATS, Inc.",NYSE,13.14
-WM,240.23,226.25,6.18,1.36,20,2026-12-31,True,True,-0.24,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 246.32, ""d"": -2.47, ""tg"": 291.54, ""info"": ""3 נגיעות בהתנגדות · 3 שפלים עולים · 23.4 שבועות""}]",0.47,,,,,,,"Waste Management, Inc.",NYSE,95.75
-SJM,128.49,121.0,6.19,3.57,20,2026-12-31,True,True,0.24,[],0.7,,,,,,,The J.M. Smucker Company,NYSE,13.71
-OGS,83.24,78.36,6.22,0.32,20,2026-12-31,True,True,-0.93,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 87.02, ""d"": -4.34, ""tg"": 98.49, ""info"": ""ראש 4.5% מתחת לכתפיים · 23.0 שבועות""}]",0.68,,,,,,,"ONE Gas, Inc.",NYSE,5.28
-JBL,286.88,305.96,-6.24,-3.37,2,2026-12-31,False,True,-2.39,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 293.6, ""d"": -2.29, ""tg"": 380.79, ""info"": ""תורן +39% ב-19 ימים · דגל 8 ימים, תיקון 6.1%""}]",0.51,,,,,,,Jabil Inc.,NYSE,30.17
-CVCO,630.1,592.97,6.26,4.04,20,2026-12-31,True,True,-2.04,[],1.06,,,,,,,"Cavco Industries, Inc.",NasdaqGS,4.91
-DAC,153.59,144.53,6.27,2.05,18,2026-12-31,True,True,-0.65,[],0.73,,,,,,,Danaos Corporation,NYSE,2.81
-DEO,95.65,89.99,6.3,2.79,20,2026-12-31,True,True,-0.71,[],0.59,,,,,,,Diageo plc,NYSE,53.57
+WM,240.21,226.25,6.17,1.36,20,2026-12-31,True,True,-0.25,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 246.32, ""d"": -2.48, ""tg"": 291.54, ""info"": ""3 נגיעות בהתנגדות · 3 שפלים עולים · 23.4 שבועות""}]",0.47,,,,,,,"Waste Management, Inc.",NYSE,95.75
+SJM,128.47,121.0,6.17,3.57,20,2026-12-31,True,True,0.22,[],0.7,,,,,,,The J.M. Smucker Company,NYSE,13.71
+OGS,83.25,78.36,6.24,0.32,20,2026-12-31,True,True,-0.92,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 87.02, ""d"": -4.33, ""tg"": 98.49, ""info"": ""ראש 4.5% מתחת לכתפיים · 23.0 שבועות""}]",0.68,,,,,,,"ONE Gas, Inc.",NYSE,5.28
+DAC,153.56,144.53,6.24,2.05,18,2026-12-31,True,True,-0.67,[],0.73,,,,,,,Danaos Corporation,NYSE,2.81
+JBL,286.8,305.96,-6.26,-3.37,2,2026-12-31,False,True,-2.41,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 293.6, ""d"": -2.32, ""tg"": 380.79, ""info"": ""תורן +39% ב-19 ימים · דגל 8 ימים, תיקון 6.1%""}]",0.51,,,,,,,Jabil Inc.,NYSE,30.17
+FNV,253.08,238.13,6.28,1.6,20,2026-12-31,True,True,0.88,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 271.67, ""d"": -6.84, ""tg"": 351.0, ""info"": ""ספל 39.6 שבועות בעומק 29.2% · ידית 9.2%""}]",0.81,handle,271.67,-6.84,29.2,39.6,9.2,Franco-Nevada Corporation,NYSE,48.4
 FSV,152.34,143.32,6.3,2.34,20,2026-12-31,True,True,-0.45,[],0.44,,,,,,,FirstService Corporation,NasdaqGS,6.41
 WMT,123.19,115.89,6.3,-0.47,20,2026-12-31,False,True,-0.09,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 132.87, ""d"": -7.28, ""tg"": 163.83, ""info"": ""ספל 26.6 שבועות בעומק 23.3% · ידית 10.1%""}]",0.58,handle,132.87,-7.28,23.3,26.6,10.1,Walmart Inc.,NasdaqGS,976.35
-IGIC,23.71,25.31,-6.32,-0.82,0,2026-12-31,False,True,-0.34,"[{""k"": ""fw"", ""s"": ""breakout"", ""lv"": 23.58, ""d"": 0.57, ""tg"": 28.76, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.8 שבועות""}]",1.19,,,,,,,International General Insurance,NasdaqCM,1.01
+DEO,95.67,89.99,6.32,2.79,20,2026-12-31,True,True,-0.69,[],0.59,,,,,,,Diageo plc,NYSE,53.57
 MIRM,107.01,100.64,6.33,0.85,20,2026-12-31,True,True,0.28,[],0.65,,,,,,,"Mirum Pharmaceuticals, Inc.",NasdaqGM,6.97
 LTC,43.31,40.73,6.34,2.11,20,2026-12-31,True,True,-2.06,[],0.58,,,,,,,"LTC Properties, Inc.",NYSE,2.48
-CNK,38.35,36.05,6.37,4.63,20,2026-12-31,True,True,-1.55,[],0.82,,,,,,,Cinemark Holdings Inc Cinemark ,NYSE,4.51
+ARLO,14.17,13.33,6.37,0.76,20,2026-12-31,True,True,-3.71,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 15.15, ""d"": -6.44, ""tg"": 19.06, ""info"": ""ספל 19.2 שבועות בעומק 25.8% · ידית 6.4%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 14.71, ""d"": -3.66, ""tg"": 18.01, ""info"": ""תורן +28% ב-20 ימים · דגל 7 ימים, תיקון 3.8%""}]",0.28,handle,15.15,-6.44,25.8,19.2,6.4,"Arlo Technologies, Inc.",NYSE,1.58
 BLKB,45.96,43.19,6.41,5.01,20,2026-12-31,True,True,-0.54,[],0.76,,,,,,,"Blackbaud, Inc.",NasdaqGS,1.71
-MMYT,54.93,51.62,6.42,2.59,20,2026-12-31,True,True,-0.94,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 60.2, ""d"": -8.75, ""tg"": 79.89, ""info"": ""ספל 16.0 שבועות בעומק 32.7% · ידית 8.8%""}]",0.51,handle,60.2,-8.75,32.7,16.0,8.8,MakeMyTrip Limited,NasdaqGS,5.22
+CNK,38.36,36.05,6.41,4.63,20,2026-12-31,True,True,-1.51,[],0.82,,,,,,,Cinemark Holdings Inc Cinemark ,NYSE,4.51
 AERO,17.18,16.14,6.42,1.36,19,2026-12-31,True,True,-3.86,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 17.91, ""d"": -4.08, ""tg"": 22.85, ""info"": ""ספל 21.4 שבועות בעומק 27.6% · ידית 11.2%""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 17.92, ""d"": -4.13, ""tg"": 20.54, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 7.2 שבועות""}]",0.34,handle,17.91,-4.08,27.6,21.4,11.2,"Grupo Aeromexico, S.A.B. de C.V",NYSE,2.78
+MMYT,54.93,51.62,6.42,2.59,20,2026-12-31,True,True,-0.94,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 60.2, ""d"": -8.75, ""tg"": 79.89, ""info"": ""ספל 16.0 שבועות בעומק 32.7% · ידית 8.8%""}]",0.51,handle,60.2,-8.75,32.7,16.0,8.8,MakeMyTrip Limited,NasdaqGS,5.22
 RMBS,92.91,99.3,-6.44,-5.44,0,2026-12-31,False,True,0.3,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 93.64, ""d"": -0.78, ""tg"": 124.76, ""info"": ""תורן +47% ב-19 ימים · דגל 8 ימים, תיקון 5.0%""}]",0.5,,,,,,,"Rambus, Inc.",NasdaqGS,9.92
-EAT,212.85,199.96,6.45,5.25,20,2026-12-31,True,True,-3.29,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 220.74, ""d"": -3.57, ""tg"": 258.78, ""info"": ""שתי תחתיות בהפרש 2.2% · 4.0 שבועות""}]",0.45,,,,,,,"Brinker International, Inc.",NYSE,9.14
 NNN,40.26,43.04,-6.45,-0.76,0,2026-12-31,False,True,-1.4,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 40.51, ""d"": -0.62, ""tg"": 49.49, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 23.2 שבועות""}]",0.69,,,,,,,"NNN REIT, Inc.",NYSE,7.92
-BBY,93.44,87.72,6.52,6.13,20,2026-12-31,True,True,-0.71,[],0.63,,,,,,,"Best Buy Co., Inc.",NYSE,19.64
-PVH,88.75,83.29,6.55,0.8,20,2026-12-31,True,True,1.59,[],0.6,,,,,,,PVH Corp.,NYSE,3.82
-WBI,32.45,30.45,6.58,0.18,9,2026-12-31,True,True,-1.99,[],0.83,,,,,,,WaterBridge Infrastructure LLC,NYSE,4.09
+IGIC,23.67,25.31,-6.47,-0.82,0,2026-12-31,False,True,-0.5,"[{""k"": ""fw"", ""s"": ""breakout"", ""lv"": 23.58, ""d"": 0.4, ""tg"": 28.76, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.8 שבועות""}]",1.19,,,,,,,International General Insurance,NasdaqCM,1.01
+MMM,182.92,171.8,6.47,3.27,20,2026-12-31,True,True,-2.93,[],0.46,,,,,,,3M Company,NYSE,97.37
+PVH,88.76,83.29,6.57,0.8,20,2026-12-31,True,True,1.6,[],0.6,,,,,,,PVH Corp.,NYSE,3.82
+EAT,213.09,199.96,6.57,5.25,20,2026-12-31,True,True,-3.18,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 220.74, ""d"": -3.47, ""tg"": 258.78, ""info"": ""שתי תחתיות בהפרש 2.2% · 4.0 שבועות""}]",0.45,,,,,,,"Brinker International, Inc.",NYSE,9.14
 MRCY,86.27,92.36,-6.6,-0.54,1,2026-12-31,False,True,-1.68,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 86.96, ""d"": -0.8, ""tg"": 107.69, ""info"": ""תורן +29% ב-20 ימים · דגל 7 ימים, תיקון 7.2%""}]",0.55,,,,,,,Mercury Systems Inc,NasdaqGS,5.35
-EXR,154.53,144.93,6.62,1.79,20,2026-12-31,True,True,-1.4,[],0.7,,,,,,,Extra Space Storage Inc,NYSE,34.19
+EXR,154.52,144.93,6.61,1.79,20,2026-12-31,True,True,-1.4,[],0.7,,,,,,,Extra Space Storage Inc,NYSE,34.19
+ZTS,82.11,77.0,6.64,-0.81,19,2026-12-31,False,True,-0.89,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 85.57, ""d"": -4.04, ""tg"": 94.77, ""info"": ""טווח 9.8% · 2 נגיעות למעלה, 2 למטה · 5.8 שבועות""}]",0.5,,,,,,,Zoetis Inc.,NYSE,33.66
+WBI,32.47,30.45,6.65,0.18,9,2026-12-31,True,True,-1.93,[],0.83,,,,,,,WaterBridge Infrastructure LLC,NYSE,4.09
 LLYVK,110.59,103.69,6.65,2.2,20,2026-12-31,True,True,-3.18,[],0.57,,,,,,,"Liberty Live Holdings, Inc. - S",NasdaqGS,10.51
-MPC,379.08,355.41,6.66,4.43,17,2026-12-31,True,True,0.78,[],0.35,,,,,,,Marathon Petroleum Corporation,NYSE,102.41
-ZTS,82.13,77.0,6.67,-0.81,19,2026-12-31,False,True,-0.87,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 85.57, ""d"": -4.02, ""tg"": 94.77, ""info"": ""טווח 9.8% · 2 נגיעות למעלה, 2 למטה · 5.8 שבועות""}]",0.5,,,,,,,Zoetis Inc.,NYSE,33.66
-NOMD,11.99,11.23,6.75,2.87,20,2026-12-31,True,True,0.84,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 12.37, ""d"": -3.07, ""tg"": 15.96, ""info"": ""ספל 40.0 שבועות בעומק 29.0% · ידית 7.0%""}]",0.54,handle,12.37,-3.07,29.0,40.0,7.0,Nomad Foods Limited,NYSE,1.66
-BSTZ,24.35,26.13,-6.81,-0.15,0,2026-12-31,False,True,0.75,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.55, ""d"": -4.7, ""tg"": 29.71, ""info"": ""ראש 8.0% מתחת לכתפיים · 5.4 שבועות""}]",0.95,,,,,,,BlackRock Science and Technolog,NYSE,1.66
-MTG,26.07,27.99,-6.86,0.11,0,2026-12-31,False,True,0.39,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 27.35, ""d"": -4.68, ""tg"": 31.28, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.57,,,,,,,MGIC Investment Corporation,NYSE,5.17
-RMD,237.47,222.2,6.87,2.07,20,2026-12-31,True,True,-0.13,[],1.12,,,,,,,ResMed Inc.,NYSE,33.45
+MPC,379.12,355.41,6.67,4.43,17,2026-12-31,True,True,0.79,[],0.35,,,,,,,Marathon Petroleum Corporation,NYSE,102.41
+CCL,28.95,27.11,6.8,1.97,20,2026-12-31,True,True,-4.23,[],0.64,,,,,,,Carnival Corporation Ltd.,NYSE,40.36
+BBY,93.7,87.72,6.82,6.13,20,2026-12-31,True,True,-0.44,[],0.63,,,,,,,"Best Buy Co., Inc.",NYSE,19.64
+NOMD,12.0,11.23,6.84,2.87,20,2026-12-31,True,True,0.93,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 12.37, ""d"": -2.99, ""tg"": 15.96, ""info"": ""ספל 40.0 שבועות בעומק 29.0% · ידית 7.0%""}]",0.54,handle,12.37,-2.99,29.0,40.0,7.0,Nomad Foods Limited,NYSE,1.66
+RMD,237.44,222.2,6.86,2.07,20,2026-12-31,True,True,-0.15,[],1.12,,,,,,,ResMed Inc.,NYSE,33.45
 HQY,103.29,96.65,6.87,2.28,20,2026-12-31,True,True,0.25,[],0.68,,,,,,,"HealthEquity, Inc.",NasdaqGS,8.43
+ATAT,36.61,34.26,6.87,1.25,20,2026-12-31,True,True,-1.61,[],1.71,,,,,,,Atour Lifestyle Holdings Limite,NasdaqGS,5.14
+BRO,72.91,68.22,6.87,3.39,20,2026-12-31,True,True,-0.44,[],0.59,,,,,,,"Brown & Brown, Inc.",NYSE,24.29
 DBX,35.58,33.3,6.87,4.22,20,2026-12-31,True,True,-1.04,[],0.38,,,,,,,"Dropbox, Inc.",NasdaqGS,7.74
 CCEP,114.2,106.85,6.88,3.4,20,2026-12-31,True,True,-1.01,[],0.41,,,,,,,Coca-Cola Europacific Partners ,NasdaqGS,50.52
 AIZ,303.61,284.07,6.88,2.96,20,2026-12-31,True,True,-0.72,[],0.65,,,,,,,"Assurant, Inc.",NYSE,15.0
-BRO,72.92,68.22,6.88,3.39,20,2026-12-31,True,True,-0.43,[],0.59,,,,,,,"Brown & Brown, Inc.",NYSE,24.29
-ATAT,36.62,34.26,6.9,1.25,20,2026-12-31,True,True,-1.59,[],1.71,,,,,,,Atour Lifestyle Holdings Limite,NasdaqGS,5.14
-VIPS,11.61,12.5,-7.06,-2.1,0,2026-12-31,False,True,0.13,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 12.14, ""d"": -4.35, ""tg"": 14.72, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.2 שבועות""}]",0.63,,,,,,,Vipshop Holdings Limited,NYSE,5.38
+BSTZ,24.33,26.13,-6.89,-0.15,0,2026-12-31,False,True,0.66,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 25.55, ""d"": -4.78, ""tg"": 29.71, ""info"": ""ראש 8.0% מתחת לכתפיים · 5.4 שבועות""}]",0.95,,,,,,,BlackRock Science and Technolog,NYSE,1.66
+MTG,26.06,27.99,-6.89,0.11,0,2026-12-31,False,True,0.35,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 27.35, ""d"": -4.72, ""tg"": 31.28, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.57,,,,,,,MGIC Investment Corporation,NYSE,5.17
+NGL-PB,26.07,24.38,6.94,0.97,20,2026-12-31,True,True,2.94,[],0.81,,,,,,,NGL ENERGY PARTNERS LP 9.00%,NYSE,0.0
+CR,224.79,210.19,6.95,3.16,20,2026-12-31,True,True,-1.78,[],0.38,,,,,,,Crane Company,NYSE,13.24
+VIPS,11.62,12.5,-7.02,-2.1,0,2026-12-31,False,True,0.17,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 12.14, ""d"": -4.31, ""tg"": 14.72, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 20.2 שבועות""}]",0.63,,,,,,,Vipshop Holdings Limited,NYSE,5.38
 MMED,19.62,18.33,7.07,6.51,20,2026-12-31,False,True,-1.53,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 20.4, ""d"": -3.79, ""tg"": 25.39, ""info"": ""תורן +31% ב-17 ימים · דגל 10 ימים, תיקון 5.1%""}]",0.38,,,,,,,"MiniMed Group, Inc.",NasdaqGS,5.61
-NBXG,13.55,14.58,-7.09,-0.85,0,2026-12-31,False,True,-0.51,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 14.01, ""d"": -3.27, ""tg"": 15.64, ""info"": ""ראש 4.6% מתחת לכתפיים · 5.6 שבועות""}]",1.11,,,,,,,Neuberger Berman Income Funds - Neuberger Next Generation Connectivity Fund Inc.,NYSE,1.07
-QSR,79.68,74.21,7.36,0.63,20,2026-12-31,False,True,-0.67,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 80.18, ""d"": -0.63, ""tg"": 91.5, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 18.0 שבועות""}]",0.54,,,,,,,Restaurant Brands International,NYSE,36.71
-NVO,39.72,42.95,-7.51,-1.36,0,2026-12-31,False,True,-0.28,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 41.58, ""d"": -4.47, ""tg"": 45.34, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.0 שבועות""}]",0.63,,,,,,,Novo Nordisk A/S,NYSE,175.31
+QSR,79.68,74.21,7.37,0.63,20,2026-12-31,False,True,-0.66,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 80.18, ""d"": -0.62, ""tg"": 91.5, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 18.0 שבועות""}]",0.54,,,,,,,Restaurant Brands International,NYSE,36.71
 ERAS,17.68,16.44,7.52,6.8,20,2026-12-31,False,True,-1.83,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.64, ""d"": -9.98, ""tg"": 27.02, ""info"": ""ספל 22.6 שבועות בעומק 37.6% · ידית 10.0%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 17.79, ""d"": -0.64, ""tg"": 21.61, ""info"": ""תורן +24% ב-19 ימים · דגל 5 ימים, תיקון 8.3%""}]",0.46,handle,19.64,-9.98,37.6,22.6,10.0,"Erasca, Inc.",NasdaqGS,6.82
-PAM,71.6,77.5,-7.61,-2.35,0,2026-12-31,False,True,0.45,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 71.09, ""d"": 0.71, ""tg"": 83.38, ""info"": ""תורן +20% ב-10 ימים · דגל 5 ימים, תיקון 2.6%""}]",0.74,,,,,,,Pampa Energia S.A.,NYSE,3.82
+CM,103.0,111.47,-7.6,-0.67,0,2026-12-31,False,True,-1.0,"[{""k"": ""fw"", ""s"": ""breakout"", ""lv"": 102.32, ""d"": 0.67, ""tg"": 118.86, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 6.8 שבועות""}]",0.69,,,,,,,Canadian Imperial Bank of Comme,NYSE,93.45
 ABNB,178.1,165.49,7.62,3.99,20,2026-12-31,False,True,-1.99,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 189.61, ""d"": -6.07, ""tg"": 230.38, ""info"": ""ספל 15.2 שבועות בעומק 21.5% · ידית 6.1%""}]",0.41,handle,189.61,-6.07,21.5,15.2,6.1,"Airbnb, Inc.",NasdaqGS,108.43
-BEKE,18.51,17.18,7.75,0.59,20,2026-12-31,False,True,0.24,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.16, ""d"": -3.37, ""tg"": 24.37, ""info"": ""ספל 29.4 שבועות בעומק 27.2% · ידית 5.9%""}]",0.51,handle,19.16,-3.37,27.2,29.4,5.9,KE Holdings Inc,NYSE,20.22
+PAM,71.58,77.5,-7.63,-2.35,0,2026-12-31,False,True,0.42,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 71.09, ""d"": 0.68, ""tg"": 83.38, ""info"": ""תורן +20% ב-10 ימים · דגל 5 ימים, תיקון 2.6%""}]",0.74,,,,,,,Pampa Energia S.A.,NYSE,3.82
+BEKE,18.52,17.18,7.78,0.59,20,2026-12-31,False,True,0.27,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.16, ""d"": -3.34, ""tg"": 24.37, ""info"": ""ספל 29.4 שבועות בעומק 27.2% · ידית 5.9%""}]",0.51,handle,19.16,-3.34,27.2,29.4,5.9,KE Holdings Inc,NYSE,20.22
 PVLA,156.36,145.07,7.78,4.44,20,2026-12-31,False,True,-1.14,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 154.87, ""d"": 0.96, ""tg"": 194.51, ""info"": ""תורן +28% ב-19 ימים · דגל 5 ימים, תיקון 8.4%""}]",0.7,,,,,,,"Palvella Therapeutics, Inc.",NasdaqGM,2.31
-UNFI,52.37,48.59,7.78,0.79,20,2026-12-31,False,True,-1.5,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 54.94, ""d"": -4.68, ""tg"": 64.33, ""info"": ""תורן +20% ב-7 ימים · דגל 14 ימים, תיקון 5.5%""}]",1.18,,,,,,,"United Natural Foods, Inc.",NYSE,3.19
-KLAR,14.4,15.63,-7.87,-0.38,0,2026-12-31,False,True,0.21,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 14.55, ""d"": -1.03, ""tg"": 17.93, ""info"": ""תורן +28% ב-19 ימים · דגל 8 ימים, תיקון 6.6%""}]",0.6,,,,,,,Klarna Group plc,NYSE,5.47
-CM,102.64,111.47,-7.92,-0.67,0,2026-12-31,False,True,-1.35,"[{""k"": ""fw"", ""s"": ""breakout"", ""lv"": 102.32, ""d"": 0.32, ""tg"": 118.86, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 6.8 שבועות""}]",0.69,,,,,,,Canadian Imperial Bank of Comme,NYSE,93.45
-OUT,33.35,30.87,8.03,0.91,20,2026-12-31,False,True,-2.06,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 34.01, ""d"": -1.94, ""tg"": 37.17, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.8 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 34.01, ""d"": -1.94, ""tg"": 37.17, ""info"": ""טווח 7.3% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.52,,,,,,,OUTFRONT Media Inc.,NYSE,6.0
-MMM,185.67,171.82,8.06,3.28,20,2026-12-31,False,True,-1.47,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 193.14, ""d"": -3.87, ""tg"": 208.29, ""info"": ""טווח 8.3% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.46,,,,,,,3M Company,NYSE,97.37
-NUE,273.93,253.26,8.16,1.85,17,2026-12-31,False,True,-1.52,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 277.65, ""d"": -1.34, ""tg"": 315.68, ""info"": ""טווח 14.8% · 2 נגיעות למעלה, 2 למטה · 8.2 שבועות""}]",0.5,,,,,,,Nucor Corporation,NYSE,62.57
+UNFI,52.39,48.59,7.82,0.79,20,2026-12-31,False,True,-1.47,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 54.94, ""d"": -4.64, ""tg"": 64.33, ""info"": ""תורן +20% ב-7 ימים · דגל 14 ימים, תיקון 5.5%""}]",1.18,,,,,,,"United Natural Foods, Inc.",NYSE,3.19
+OUT,33.33,30.87,7.97,0.91,20,2026-12-31,False,True,-2.11,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 34.01, ""d"": -2.0, ""tg"": 37.17, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.8 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 34.01, ""d"": -2.0, ""tg"": 37.17, ""info"": ""טווח 7.3% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.52,,,,,,,OUTFRONT Media Inc.,NYSE,6.0
+KLAR,14.35,15.63,-8.18,-0.39,0,2026-12-31,False,True,-0.14,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 14.55, ""d"": -1.37, ""tg"": 17.93, ""info"": ""תורן +28% ב-19 ימים · דגל 8 ימים, תיקון 6.6%""}]",0.6,,,,,,,Klarna Group plc,NYSE,5.47
+NUE,273.97,253.26,8.18,1.85,17,2026-12-31,False,True,-1.5,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 277.65, ""d"": -1.33, ""tg"": 315.68, ""info"": ""טווח 14.8% · 2 נגיעות למעלה, 2 למטה · 8.2 שבועות""}]",0.5,,,,,,,Nucor Corporation,NYSE,62.57
 CTSH,61.59,56.93,8.19,2.71,20,2026-12-31,False,True,0.93,"[{""k"": ""st"", ""s"": ""setup"", ""lv"": 61.63, ""d"": -0.06, ""tg"": 78.66, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 9.6 שבועות""}]",0.45,,,,,,,Cognizant Technology Solutions ,NasdaqGS,27.28
-LOAR,75.67,69.93,8.2,3.24,20,2026-12-31,False,True,-2.54,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 80.95, ""d"": -6.53, ""tg"": 101.19, ""info"": ""ספל 23.8 שבועות בעומק 25.0% · ידית 6.5%""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 79.61, ""d"": -4.96, ""tg"": 98.22, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 19.0 שבועות""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 77.49, ""d"": -2.35, ""tg"": 95.11, ""info"": ""תורן +28% ב-19 ימים · דגל 6 ימים, תיקון 4.1%""}]",0.77,handle,80.95,-6.53,25.0,23.8,6.5,Loar Holdings Inc.,NYSE,7.27
-KFY,68.19,74.32,-8.25,0.63,0,2026-12-31,False,True,-0.12,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 70.44, ""d"": -3.19, ""tg"": 84.96, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 17.2 שבועות""}]",0.52,,,,,,,Korn Ferry,NYSE,3.73
-RGLD,253.33,233.78,8.36,1.67,20,2026-12-31,False,True,1.04,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 252.99, ""d"": 0.13, ""tg"": 302.2, ""info"": ""תורן +22% ב-12 ימים · דגל 10 ימים, תיקון 7.2%""}]",0.54,,,,,,,"Royal Gold, Inc.",NasdaqGS,21.2
+KFY,68.17,74.32,-8.28,0.63,0,2026-12-31,False,True,-0.15,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 70.44, ""d"": -3.22, ""tg"": 84.96, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 17.2 שבועות""}]",0.52,,,,,,,Korn Ferry,NYSE,3.73
+WOR,63.67,58.77,8.34,1.76,14,2026-12-31,False,True,-1.71,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 65.4, ""d"": -2.65, ""tg"": 78.11, ""info"": ""תורן +23% ב-6 ימים · דגל 5 ימים, תיקון 3.3%""}]",0.61,,,,,,,"Worthington Enterprises, Inc.",NYSE,3.19
+RGLD,253.34,233.78,8.37,1.67,20,2026-12-31,False,True,1.04,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 252.99, ""d"": 0.14, ""tg"": 302.2, ""info"": ""תורן +22% ב-12 ימים · דגל 10 ימים, תיקון 7.2%""}]",0.54,,,,,,,"Royal Gold, Inc.",NasdaqGS,21.2
 RGEN,176.87,163.18,8.39,5.29,20,2026-12-31,False,True,-0.58,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 177.05, ""d"": -0.1, ""tg"": 194.57, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 13.0 שבועות""}]",0.59,,,,,,,Repligen Corporation,NasdaqGS,11.37
-ARLO,14.45,13.33,8.42,0.77,20,2026-12-31,False,True,-1.83,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 15.15, ""d"": -4.62, ""tg"": 19.06, ""info"": ""ספל 19.2 שבועות בעומק 25.8% · ידית 4.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 14.71, ""d"": -1.78, ""tg"": 18.01, ""info"": ""תורן +28% ב-20 ימים · דגל 7 ימים, תיקון 3.8%""}]",0.28,handle,15.15,-4.62,25.8,19.2,4.6,"Arlo Technologies, Inc.",NYSE,1.58
-MO,76.56,70.57,8.49,1.36,20,2026-12-31,False,True,-0.91,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 78.14, ""d"": -2.03, ""tg"": 83.71, ""info"": ""טווח 7.3% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.48,,,,,,,"Altria Group, Inc.",NYSE,128.52
-WOR,63.76,58.77,8.5,1.76,14,2026-12-31,False,True,-1.57,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 65.4, ""d"": -2.5, ""tg"": 78.11, ""info"": ""תורן +23% ב-6 ימים · דגל 5 ימים, תיקון 3.3%""}]",0.61,,,,,,,"Worthington Enterprises, Inc.",NYSE,3.19
+LOAR,75.8,69.93,8.4,3.25,20,2026-12-31,False,True,-2.37,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 80.95, ""d"": -6.36, ""tg"": 101.19, ""info"": ""ספל 23.8 שבועות בעומק 25.0% · ידית 6.4%""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 79.61, ""d"": -4.79, ""tg"": 98.22, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 19.0 שבועות""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 77.49, ""d"": -2.18, ""tg"": 95.11, ""info"": ""תורן +28% ב-19 ימים · דגל 6 ימים, תיקון 4.1%""}]",0.77,handle,80.95,-6.36,25.0,23.8,6.4,Loar Holdings Inc.,NYSE,7.27
+MO,76.53,70.57,8.45,1.36,20,2026-12-31,False,True,-0.94,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 78.14, ""d"": -2.06, ""tg"": 83.71, ""info"": ""טווח 7.3% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.48,,,,,,,"Altria Group, Inc.",NYSE,128.52
 AXON,422.92,462.91,-8.64,0.38,0,2026-12-31,False,True,-2.34,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 437.07, ""d"": -3.24, ""tg"": 591.69, ""info"": ""תורן +53% ב-20 ימים · דגל 7 ימים, תיקון 4.9%""}]",0.57,,,,,,,"Axon Enterprise, Inc.",NasdaqGS,35.27
-APG,45.41,41.77,8.71,0.67,20,2026-12-31,False,True,-2.18,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 48.24, ""d"": -5.87, ""tg"": 60.59, ""info"": ""ספל 30.6 שבועות בעומק 25.6% · ידית 10.6%""}]",0.59,handle,48.24,-5.87,25.6,30.6,10.6,APi Group Corporation,NYSE,19.74
+APG,45.42,41.77,8.73,0.67,20,2026-12-31,False,True,-2.15,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 48.24, ""d"": -5.85, ""tg"": 60.59, ""info"": ""ספל 30.6 שבועות בעומק 25.6% · ידית 10.6%""}]",0.59,handle,48.24,-5.85,25.6,30.6,10.6,APi Group Corporation,NYSE,19.74
 SKWD,63.68,58.56,8.74,3.97,20,2026-12-31,False,True,-1.36,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 64.91, ""d"": -1.89, ""tg"": 77.57, ""info"": ""ספל 15.4 שבועות בעומק 19.5% · ידית 8.1%""}, {""k"": ""db"", ""s"": ""setup"", ""lv"": 65.04, ""d"": -2.09, ""tg"": 72.12, ""info"": ""שתי תחתיות בהפרש 3.0% · 6.8 שבועות""}]",0.96,handle,64.91,-1.89,19.5,15.4,8.1,Skyward Specialty Insurance Gro,NasdaqGS,2.87
-SPGI,466.76,429.19,8.75,2.26,20,2026-12-31,False,True,-0.63,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 480.66, ""d"": -2.89, ""tg"": 522.69, ""info"": ""טווח 9.2% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.5,,,,,,,S&P Global Inc.,NYSE,136.18
 AMD,466.25,510.94,-8.75,0.74,1,2026-12-31,False,True,-1.44,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 474.79, ""d"": -1.8, ""tg"": 581.6, ""info"": ""תורן +26% ב-16 ימים · דגל 8 ימים, תיקון 7.8%""}]",0.4,,,,,,,"Advanced Micro Devices, Inc.",NasdaqGS,782.93
+SPGI,466.76,429.19,8.75,2.26,20,2026-12-31,False,True,-0.63,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 480.66, ""d"": -2.89, ""tg"": 522.69, ""info"": ""טווח 9.2% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.5,,,,,,,S&P Global Inc.,NYSE,136.18
 GH,174.46,159.85,9.14,6.01,20,2026-12-31,False,True,0.4,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 178.01, ""d"": -1.99, ""tg"": 219.84, ""info"": ""ספל 10.4 שבועות בעומק 23.5% · ידית 2.5%""}]",0.66,handle,178.01,-1.99,23.5,10.4,2.5,"Guardant Health, Inc.",NasdaqGS,23.51
-ALC,76.64,70.18,9.21,1.71,20,2026-12-31,False,True,-0.82,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 78.59, ""d"": -2.47, ""tg"": 85.35, ""info"": ""טווח 8.2% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.59,,,,,,,Alcon Inc.,NYSE,37.13
-AVEX,18.44,16.88,9.25,-7.01,10,2026-12-31,False,True,-3.76,"[{""k"": ""htf"", ""s"": ""setup"", ""lv"": 19.36, ""d"": -4.74, ""tg"": 31.2, ""info"": ""זינוק +128% ב-32 ימים · דגל 6 ימים, תיקון 9.5%""}]",0.64,,,,,,,AEVEX Corp.,NYSE,1.33
+ALC,76.64,70.18,9.2,1.71,20,2026-12-31,False,True,-0.83,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 78.59, ""d"": -2.48, ""tg"": 85.35, ""info"": ""טווח 8.2% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.59,,,,,,,Alcon Inc.,NYSE,37.13
 PRVA,25.58,23.41,9.25,1.94,20,2026-12-31,False,True,-1.58,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 27.22, ""d"": -6.02, ""tg"": 35.93, ""info"": ""ספל 21.8 שבועות בעומק 32.0% · ידית 6.0%""}]",0.61,handle,27.22,-6.02,32.0,21.8,6.0,"Privia Health Group, Inc.",NasdaqGS,3.32
-KEYS,295.17,325.44,-9.3,-1.86,3,2026-12-31,False,True,-1.49,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 296.26, ""d"": -0.37, ""tg"": 367.53, ""info"": ""תורן +27% ב-19 ימים · דגל 8 ימים, תיקון 10.0%""}]",0.43,,,,,,,Keysight Technologies Inc.,NYSE,51.05
+KEYS,295.01,325.44,-9.35,-1.86,3,2026-12-31,False,True,-1.54,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 296.26, ""d"": -0.42, ""tg"": 367.53, ""info"": ""תורן +27% ב-19 ימים · דגל 8 ימים, תיקון 10.0%""}]",0.43,,,,,,,Keysight Technologies Inc.,NYSE,51.05
+AVEX,18.46,16.88,9.37,-7.01,10,2026-12-31,False,True,-3.65,"[{""k"": ""htf"", ""s"": ""setup"", ""lv"": 19.36, ""d"": -4.64, ""tg"": 31.2, ""info"": ""זינוק +128% ב-32 ימים · דגל 6 ימים, תיקון 9.5%""}]",0.64,,,,,,,AEVEX Corp.,NYSE,1.33
 HLIT,10.7,11.83,-9.58,-2.69,0,2026-12-31,False,True,-3.95,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 11.39, ""d"": -6.06, ""tg"": 13.94, ""info"": ""ספל 14.2 שבועות בעומק 22.4% · ידית 6.1%""}]",0.72,handle,11.39,-6.06,22.4,14.2,6.1,Harmonic Inc.,NasdaqGS,1.2
 MDGL,439.87,487.64,-9.8,-1.74,0,2026-12-31,False,True,-0.23,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 448.74, ""d"": -1.98, ""tg"": 541.41, ""info"": ""תורן +24% ב-14 ימים · דגל 13 ימים, תיקון 6.6%""}]",0.56,,,,,,,"Madrigal Pharmaceuticals, Inc.",NasdaqGS,10.24
-TRGP,311.28,283.36,9.85,2.24,20,2026-12-31,False,True,-2.32,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 314.99, ""d"": -1.18, ""tg"": 365.39, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.4 שבועות""}]",0.57,,,,,,,"Targa Resources, Inc.",NYSE,68.35
-EXPD,203.6,185.01,10.05,3.65,20,2026-12-31,False,True,-0.12,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 207.94, ""d"": -2.09, ""tg"": 232.02, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.0 שבועות""}]",0.49,,,,,,,Expeditors International of Was,NYSE,26.32
+TRGP,311.31,283.36,9.86,2.24,20,2026-12-31,False,True,-2.31,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 314.99, ""d"": -1.17, ""tg"": 365.39, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.4 שבועות""}]",0.57,,,,,,,"Targa Resources, Inc.",NYSE,68.35
+EXPD,203.53,185.01,10.01,3.65,20,2026-12-31,False,True,-0.16,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 207.94, ""d"": -2.12, ""tg"": 232.02, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 8.0 שבועות""}]",0.49,,,,,,,Expeditors International of Was,NYSE,26.32
+HESM,31.35,34.86,-10.08,-2.62,0,2026-12-31,False,True,-0.57,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 31.89, ""d"": -1.69, ""tg"": 34.73, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.2 שבועות""}]",0.54,,,,,,,Hess Midstream LP,NYSE,6.5
 TK,14.21,12.9,10.16,1.19,17,2026-12-31,False,True,0.42,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 14.22, ""d"": -0.07, ""tg"": 16.31, ""info"": ""שתי תחתיות בהפרש 2.9% · 5.4 שבועות""}, {""k"": ""fw"", ""s"": ""breakout"", ""lv"": 13.68, ""d"": 3.84, ""tg"": 15.56, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 10.2 שבועות""}]",0.93,,,,,,,Teekay Corporation Ltd.,NYSE,1.24
-HESM,31.3,34.86,-10.22,-2.62,0,2026-12-31,False,True,-0.73,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 31.89, ""d"": -1.84, ""tg"": 34.73, ""info"": ""שתי תחתיות בהפרש 0.8% · 4.2 שבועות""}]",0.54,,,,,,,Hess Midstream LP,NYSE,6.5
-PDS,97.16,88.1,10.28,0.1,16,2026-12-31,False,True,1.23,"[{""k"": ""st"", ""s"": ""breakout"", ""lv"": 95.99, ""d"": 1.22, ""tg"": 118.33, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 8.4 שבועות""}]",0.25,,,,,,,Precision Drilling Corporation,NYSE,1.21
-KR,68.11,61.75,10.31,0.59,20,2026-12-31,False,True,0.03,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 70.32, ""d"": -3.14, ""tg"": 87.41, ""info"": ""ספל 34.8 שבועות בעומק 24.3% · ידית 5.9%""}]",0.46,handle,70.32,-3.14,24.3,34.8,5.9,Kroger Company (The),NYSE,39.69
-SKM,30.42,33.93,-10.32,-2.86,0,2026-12-31,False,True,-0.11,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 31.19, ""d"": -2.45, ""tg"": 36.4, ""info"": ""תורן +20% ב-10 ימים · דגל 15 ימים, תיקון 4.6%""}]",0.36,,,,,,,"SK Telecom Co., Ltd.",NYSE,11.69
-FORTY,128.0,116.02,10.33,0.2,20,2026-12-30,False,,,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 125.71, ""d"": 1.82, ""tg"": 153.22, ""info"": ""תורן +25% ב-15 ימים · דגל 5 ימים, תיקון 6.1%""}]",1.64,,,,,,,Formula Systems (1985) Ltd.,NasdaqGS,1.89
+KR,68.1,61.75,10.29,0.59,20,2026-12-31,False,True,0.01,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 70.32, ""d"": -3.16, ""tg"": 87.41, ""info"": ""ספל 34.8 שבועות בעומק 24.3% · ידית 5.9%""}]",0.46,handle,70.32,-3.16,24.3,34.8,5.9,Kroger Company (The),NYSE,39.69
+SKM,30.42,33.93,-10.34,-2.86,0,2026-12-31,False,True,-0.13,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 31.19, ""d"": -2.47, ""tg"": 36.4, ""info"": ""תורן +20% ב-10 ימים · דגל 15 ימים, תיקון 4.6%""}]",0.36,,,,,,,"SK Telecom Co., Ltd.",NYSE,11.69
+PDS,97.29,88.1,10.43,0.1,16,2026-12-31,False,True,1.36,"[{""k"": ""st"", ""s"": ""breakout"", ""lv"": 95.99, ""d"": 1.35, ""tg"": 118.33, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 8.4 שבועות""}]",0.25,,,,,,,Precision Drilling Corporation,NYSE,1.21
 AMTM,23.95,21.67,10.52,0.55,20,2026-12-31,False,True,-1.6,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 25.7, ""d"": -6.81, ""tg"": 34.64, ""info"": ""ספל 31.4 שבועות בעומק 34.8% · ידית 6.8%""}]",0.51,handle,25.7,-6.81,34.8,31.4,6.8,"Amentum Holdings, Inc.",NYSE,5.96
 AKAM,122.59,110.82,10.62,-2.74,10,2026-12-31,False,True,-2.18,"[{""k"": ""rb"", ""s"": ""breakout"", ""lv"": 118.34, ""d"": 3.59, ""tg"": 158.84, ""info"": ""עומק 34.2% · 13.0 שבועות · התאמה לקשת 83%""}]",0.94,,,,,,,"Akamai Technologies, Inc.",NasdaqGS,18.07
 FRHC,180.87,163.44,10.66,3.29,18,2026-12-31,False,True,-2.4,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 184.02, ""d"": -1.71, ""tg"": 249.68, ""info"": ""תורן +50% ב-10 ימים · דגל 8 ימים, תיקון 9.3%""}]",0.79,,,,,,,Freedom Holding Corp.,NasdaqCM,11.82
 ESLT,839.18,757.62,10.77,0.06,15,2026-12-31,False,True,-1.52,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 856.68, ""d"": -2.04, ""tg"": 1066.57, ""info"": ""ספל 19.2 שבועות בעומק 24.5% · ידית 2.6%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 850.87, ""d"": -1.37, ""tg"": 1052.43, ""info"": ""תורן +31% ב-20 ימים · דגל 7 ימים, תיקון 2.6%""}]",1.82,handle,856.68,-2.04,24.5,19.2,2.6,Elbit Systems Ltd.,NasdaqGS,39.96
-IX,33.37,37.43,-10.86,-1.18,0,2026-12-31,False,True,-0.86,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 33.77, ""d"": -1.18, ""tg"": 41.19, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.62,,,,,,,ORIX Corporation,NYSE,35.95
+IX,33.38,37.43,-10.83,-1.18,0,2026-12-31,False,True,-0.83,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 33.77, ""d"": -1.15, ""tg"": 41.19, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.62,,,,,,,ORIX Corporation,NYSE,35.95
+FORTY,128.72,116.02,10.95,0.14,20,2026-12-31,False,True,0.56,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 124.6, ""d"": 3.31, ""tg"": 152.11, ""info"": ""תורן +25% ב-15 ימים · דגל 5 ימים, תיקון 6.1%""}]",1.64,,,,,,,Formula Systems (1985) Ltd.,NasdaqGS,1.89
 LDOS,140.02,126.13,11.01,1.0,20,2026-12-31,False,True,-1.5,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 142.84, ""d"": -1.97, ""tg"": 174.41, ""info"": ""ספל 15.8 שבועות בעומק 22.1% · ידית 6.6%""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 145.37, ""d"": -3.68, ""tg"": 177.55, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 18.6 שבועות""}]",0.67,handle,142.84,-1.97,22.1,15.8,6.6,"Leidos Holdings, Inc.",NYSE,17.34
 JBHT,223.55,251.38,-11.07,-1.43,0,2026-12-31,False,True,-0.28,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 227.42, ""d"": -1.7, ""tg"": 297.3, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 23.4 שבועות""}]",0.57,,,,,,,"J.B. Hunt Transport Services, I",NasdaqGS,20.9
-SMFG,21.81,24.53,-11.1,0.08,0,2026-12-31,False,True,-0.52,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 22.56, ""d"": -3.35, ""tg"": 27.56, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",1.25,,,,,,,Sumitomo Mitsui Financial Group,NYSE,138.17
-BKD,10.5,11.82,-11.19,-3.67,0,2026-12-31,False,True,-1.22,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 10.73, ""d"": -2.16, ""tg"": 12.57, ""info"": ""תורן +20% ב-12 ימים · דגל 5 ימים, תיקון 2.0%""}]",0.38,,,,,,,Brookdale Senior Living Inc.,NYSE,2.54
-MOH,230.57,206.93,11.42,2.11,20,2026-12-31,False,True,-0.83,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 233.09, ""d"": -1.08, ""tg"": 268.95, ""info"": ""טווח 14.7% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.64,,,,,,,Molina Healthcare Inc,NYSE,12.14
+BKD,10.51,11.82,-11.11,-3.67,0,2026-12-31,False,True,-1.13,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 10.73, ""d"": -2.07, ""tg"": 12.57, ""info"": ""תורן +20% ב-12 ימים · דגל 5 ימים, תיקון 2.0%""}]",0.38,,,,,,,Brookdale Senior Living Inc.,NYSE,2.54
+SMFG,21.8,24.53,-11.12,0.08,0,2026-12-31,False,True,-0.55,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 22.56, ""d"": -3.37, ""tg"": 27.56, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",1.25,,,,,,,Sumitomo Mitsui Financial Group,NYSE,138.17
+MOH,230.55,206.93,11.41,2.11,20,2026-12-31,False,True,-0.84,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 233.09, ""d"": -1.09, ""tg"": 268.95, ""info"": ""טווח 14.7% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.64,,,,,,,Molina Healthcare Inc,NYSE,12.14
 SFD,18.77,21.2,-11.44,-3.87,0,2026-12-31,False,True,0.4,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 19.4, ""d"": -3.21, ""tg"": 20.87, ""info"": ""שתי תחתיות בהפרש 0.9% · 8.4 שבועות""}]",0.84,,,,,,,"Smithfield Foods, Inc.",NasdaqGS,7.36
-ATHM,23.36,20.95,11.51,3.59,20,2026-12-31,False,True,0.93,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 23.49, ""d"": -0.53, ""tg"": 27.12, ""info"": ""טווח 15.3% · 2 נגיעות למעלה, 2 למטה · 20.0 שבועות""}]",0.72,,,,,,,Autohome Inc.,NYSE,2.67
+ATHM,23.37,20.95,11.53,3.59,20,2026-12-31,False,True,0.95,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 23.49, ""d"": -0.51, ""tg"": 27.12, ""info"": ""טווח 15.3% · 2 נגיעות למעלה, 2 למטה · 20.0 שבועות""}]",0.72,,,,,,,Autohome Inc.,NYSE,2.67
 AVAV,127.41,144.19,-11.64,-4.01,0,2026-12-31,False,True,-0.98,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 123.67, ""d"": 3.02, ""tg"": 180.15, ""info"": ""תורן +65% ב-20 ימים · דגל 5 ימים, תיקון 8.8%""}]",0.6,,,,,,,"AeroVironment, Inc.",NasdaqGS,6.54
-DG,140.81,125.82,11.91,3.49,20,2026-12-31,False,True,-0.78,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 141.64, ""d"": -0.59, ""tg"": 157.11, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 9.6 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 141.64, ""d"": -0.59, ""tg"": 157.11, ""info"": ""טווח 9.4% · 2 נגיעות למעלה, 2 למטה · 9.6 שבועות""}]",0.97,,,,,,,Dollar General Corporation,NYSE,30.99
+DG,140.92,125.82,12.0,3.49,20,2026-12-31,False,True,-0.7,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 141.64, ""d"": -0.51, ""tg"": 157.11, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 9.6 שבועות""}, {""k"": ""rect"", ""s"": ""setup"", ""lv"": 141.64, ""d"": -0.51, ""tg"": 157.11, ""info"": ""טווח 9.4% · 2 נגיעות למעלה, 2 למטה · 9.6 שבועות""}]",0.97,,,,,,,Dollar General Corporation,NYSE,30.99
 CPRT,33.94,30.3,12.01,-0.5,16,2026-12-31,False,True,0.83,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 34.33, ""d"": -1.14, ""tg"": 42.39, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 18.4 שבועות""}]",0.83,,,,,,,"Copart, Inc.",NasdaqGS,29.36
 WTW,351.26,313.58,12.02,4.35,20,2026-12-31,False,True,-0.82,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 360.07, ""d"": -2.45, ""tg"": 432.53, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 18.0 שבועות""}]",0.38,,,,,,,Willis Towers Watson Public Lim,NasdaqGS,32.66
-CCI,88.88,79.24,12.16,0.11,20,2026-12-31,False,True,-0.3,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 91.07, ""d"": -2.4, ""tg"": 116.77, ""info"": ""ראש 11.8% מתחת לכתפיים · 33.6 שבועות""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 91.03, ""d"": -2.36, ""tg"": 116.75, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 28.8 שבועות""}]",0.48,,,,,,,Crown Castle Inc.,NYSE,37.93
-MUFG,18.76,21.37,-12.18,0.35,0,2026-12-31,False,True,-0.61,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 19.42, ""d"": -3.38, ""tg"": 24.13, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.64,,,,,,,"Mitsubishi UFJ Financial Group,",NYSE,212.26
+MUFG,18.78,21.37,-12.11,0.35,0,2026-12-31,False,True,-0.53,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 19.42, ""d"": -3.3, ""tg"": 24.13, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 16.4 שבועות""}]",0.64,,,,,,,"Mitsubishi UFJ Financial Group,",NYSE,212.26
+CCI,88.85,79.24,12.12,0.11,20,2026-12-31,False,True,-0.34,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 91.07, ""d"": -2.43, ""tg"": 116.77, ""info"": ""ראש 11.8% מתחת לכתפיים · 33.6 שבועות""}, {""k"": ""at"", ""s"": ""setup"", ""lv"": 91.03, ""d"": -2.39, ""tg"": 116.75, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 28.8 שבועות""}]",0.48,,,,,,,Crown Castle Inc.,NYSE,37.93
 NEO,17.97,16.01,12.24,8.2,20,2026-12-31,False,True,-1.48,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 19.06, ""d"": -5.72, ""tg"": 24.02, ""info"": ""ספל 13.0 שבועות בעומק 26.0% · ידית 5.7%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 18.14, ""d"": -0.95, ""tg"": 22.46, ""info"": ""תורן +29% ב-17 ימים · דגל 7 ימים, תיקון 4.8%""}]",0.4,handle,19.06,-5.72,26.0,13.0,5.7,"NeoGenomics, Inc.",NasdaqCM,2.36
-CVNA,77.42,68.78,12.56,1.07,20,2026-12-31,False,True,-0.77,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 81.49, ""d"": -4.99, ""tg"": 107.65, ""info"": ""ספל 34.0 שבועות בעומק 32.1% · ידית 5.0%""}]",0.44,handle,81.49,-4.99,32.1,34.0,5.0,Carvana Co.,NYSE,86.08
+CVNA,77.31,68.78,12.4,1.07,20,2026-12-31,False,True,-0.91,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 81.49, ""d"": -5.13, ""tg"": 107.65, ""info"": ""ספל 34.0 שבועות בעומק 32.1% · ידית 5.1%""}]",0.44,handle,81.49,-5.13,32.1,34.0,5.1,Carvana Co.,NYSE,86.08
+IBM,278.88,247.73,12.58,2.68,20,2026-12-31,False,True,-2.35,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 278.47, ""d"": 0.15, ""tg"": 340.78, ""info"": ""תורן +28% ב-12 ימים · דגל 11 ימים, תיקון 7.2%""}]",0.47,,,,,,,International Business Machines,NYSE,269.92
 FRNM,10.64,12.17,-12.59,-1.28,0,2026-12-31,False,True,-2.12,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 10.34, ""d"": 2.87, ""tg"": 13.04, ""info"": ""תורן +32% ב-6 ימים · דגל 7 ימים, תיקון 8.1%""}]",1.03,,,,,,,"Freenome, Inc.",NasdaqCM,1.21
-IBM,279.2,247.73,12.7,2.68,20,2026-12-31,False,True,-2.24,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 278.47, ""d"": 0.26, ""tg"": 340.78, ""info"": ""תורן +28% ב-12 ימים · דגל 11 ימים, תיקון 7.2%""}]",0.47,,,,,,,International Business Machines,NYSE,269.92
-CAE,29.32,25.98,12.85,1.79,20,2026-12-31,False,True,-1.79,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 30.03, ""d"": -2.38, ""tg"": 37.57, ""info"": ""ספל 38.8 שבועות בעומק 25.1% · ידית 5.5%""}]",1.83,handle,30.03,-2.38,25.1,38.8,5.5,CAE Inc,NasdaqGS,9.53
-LMT,628.57,556.65,12.92,2.53,20,2026-12-31,False,True,-0.9,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 627.11, ""d"": 0.23, ""tg"": 795.8, ""info"": ""ספל 38.6 שבועות בעומק 26.9% · ידית 7.8%""}, {""k"": ""rect"", ""s"": ""breakout"", ""lv"": 627.11, ""d"": 0.23, ""tg"": 692.05, ""info"": ""טווח 8.2% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.69,breakout,627.11,0.23,26.9,38.6,7.8,Lockheed Martin Corporation,NYSE,146.53
-KNTK,58.71,51.99,12.92,2.73,20,2026-12-31,False,True,-1.34,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 58.17, ""d"": 0.94, ""tg"": 69.29, ""info"": ""תורן +23% ב-17 ימים · דגל 15 ימים, תיקון 5.5%""}]",0.46,,,,,,,Kinetik Holdings Inc.,NYSE,10.25
+LMT,628.04,556.64,12.83,2.53,20,2026-12-31,False,True,-0.99,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 627.11, ""d"": 0.15, ""tg"": 795.8, ""info"": ""ספל 38.6 שבועות בעומק 26.9% · ידית 7.8%""}, {""k"": ""rect"", ""s"": ""breakout"", ""lv"": 627.11, ""d"": 0.15, ""tg"": 692.05, ""info"": ""טווח 8.2% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.69,breakout,627.11,0.15,26.9,38.6,7.8,Lockheed Martin Corporation,NYSE,146.53
+CAE,29.31,25.98,12.83,1.79,20,2026-12-31,False,True,-1.81,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 30.03, ""d"": -2.4, ""tg"": 37.57, ""info"": ""ספל 38.8 שבועות בעומק 25.1% · ידית 5.5%""}]",1.83,handle,30.03,-2.4,25.1,38.8,5.5,CAE Inc,NasdaqGS,9.53
+SEB,3625.82,4160.94,-12.86,-4.43,0,2026-12-31,False,True,2.09,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 3781.44, ""d"": -4.12, ""tg"": 4244.02, ""info"": ""שתי תחתיות בהפרש 2.7% · 5.8 שבועות""}]",0.9,,,,,,,Seaboard Corporation,NYSE American,3.4
+WD,48.0,42.53,12.87,-0.96,20,2026-12-31,False,True,-0.06,"[{""k"": ""rb"", ""s"": ""setup"", ""lv"": 50.37, ""d"": -4.7, ""tg"": 69.6, ""info"": ""עומק 38.2% · 21.0 שבועות · התאמה לקשת 83%""}]",1.25,,,,,,,"Walker & Dunlop, Inc",NYSE,1.66
+KNTK,58.72,51.99,12.93,2.73,20,2026-12-31,False,True,-1.33,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 58.17, ""d"": 0.95, ""tg"": 69.29, ""info"": ""תורן +23% ב-17 ימים · דגל 15 ימים, תיקון 5.5%""}]",0.46,,,,,,,Kinetik Holdings Inc.,NYSE,10.25
 REAL,12.69,11.23,12.93,2.69,20,2026-12-31,False,True,-1.59,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 13.28, ""d"": -4.48, ""tg"": 16.38, ""info"": ""תורן +29% ב-19 ימים · דגל 8 ימים, תיקון 7.1%""}]",0.71,,,,,,,"The RealReal, Inc.",NasdaqGS,1.61
-SEB,3621.46,4160.91,-12.96,-4.43,0,2026-12-31,False,True,1.97,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 3781.44, ""d"": -4.23, ""tg"": 4244.02, ""info"": ""שתי תחתיות בהפרש 2.7% · 5.8 שבועות""}]",0.9,,,,,,,Seaboard Corporation,NYSE American,3.4
-WD,48.04,42.53,12.96,-0.96,20,2026-12-31,False,True,0.02,"[{""k"": ""rb"", ""s"": ""setup"", ""lv"": 50.37, ""d"": -4.62, ""tg"": 69.6, ""info"": ""עומק 38.2% · 21.0 שבועות · התאמה לקשת 83%""}]",1.25,,,,,,,"Walker & Dunlop, Inc",NYSE,1.66
 VSTS,16.2,14.33,13.05,5.48,20,2026-12-31,False,True,-1.16,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 16.64, ""d"": -2.65, ""tg"": 20.01, ""info"": ""תורן +25% ב-18 ימים · דגל 9 ימים, תיקון 3.9%""}]",0.92,,,,,,,Vestis Corporation,NYSE,2.17
-GXO,57.37,50.69,13.16,2.0,20,2026-12-31,False,True,-1.49,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 59.83, ""d"": -4.12, ""tg"": 75.09, ""info"": ""ספל 31.6 שבועות בעומק 25.5% · ידית 9.7%""}]",0.54,handle,59.83,-4.12,25.5,31.6,9.7,"GXO Logistics, Inc.",NYSE,6.58
-AER,173.56,153.22,13.28,2.91,20,2026-12-31,False,True,-2.3,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 177.62, ""d"": -2.29, ""tg"": 191.15, ""info"": ""טווח 7.0% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.41,,,,,,,AerCap Holdings N.V.,NYSE,26.98
+GXO,57.36,50.69,13.15,2.0,20,2026-12-31,False,True,-1.49,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 59.83, ""d"": -4.13, ""tg"": 75.09, ""info"": ""ספל 31.6 שבועות בעומק 25.5% · ידית 9.7%""}]",0.54,handle,59.83,-4.13,25.5,31.6,9.7,"GXO Logistics, Inc.",NYSE,6.58
+AER,173.55,153.22,13.27,2.91,20,2026-12-31,False,True,-2.31,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 177.62, ""d"": -2.29, ""tg"": 191.15, ""info"": ""טווח 7.0% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.41,,,,,,,AerCap Holdings N.V.,NYSE,26.98
 DDOG,200.7,231.55,-13.32,-0.17,0,2026-12-31,False,True,-0.86,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 202.13, ""d"": -0.71, ""tg"": 248.9, ""info"": ""תורן +30% ב-20 ימים · דגל 7 ימים, תיקון 4.7%""}]",0.84,,,,,,,"Datadog, Inc.",NasdaqGS,73.09
-COR,363.89,320.79,13.44,3.82,20,2026-12-31,False,True,-0.51,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 363.36, ""d"": 0.15, ""tg"": 480.36, ""info"": ""ספל 39.0 שבועות בעומק 32.2% · ידית 3.9%""}]",0.48,breakout,363.36,0.15,32.2,39.0,3.9,"Cencora, Inc.",NYSE,69.63
+COR,363.84,320.79,13.42,3.82,20,2026-12-31,False,True,-0.52,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 363.36, ""d"": 0.13, ""tg"": 480.36, ""info"": ""ספל 39.0 שבועות בעומק 32.2% · ידית 3.9%""}]",0.48,breakout,363.36,0.13,32.2,39.0,3.9,"Cencora, Inc.",NYSE,69.63
 RIVN,12.7,14.68,-13.46,-1.82,0,2026-12-31,False,True,-0.24,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 12.56, ""d"": 1.15, ""tg"": 16.09, ""info"": ""תורן +34% ב-20 ימים · דגל 6 ימים, תיקון 8.3%""}]",0.82,,,,,,,"Rivian Automotive, Inc.",NasdaqGS,18.84
-MA,663.79,584.2,13.62,4.05,20,2026-12-31,False,True,-1.88,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 677.43, ""d"": -2.01, ""tg"": 729.27, ""info"": ""טווח 6.7% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.65,,,,,,,Mastercard Incorporated,NYSE,589.37
-UHS,194.88,171.33,13.74,1.67,20,2026-12-31,False,True,-0.18,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 198.38, ""d"": -1.77, ""tg"": 222.1, ""info"": ""טווח 11.9% · 2 נגיעות למעלה, 2 למטה · 7.6 שבועות""}]",0.7,,,,,,,"Universal Health Services, Inc.",NYSE,11.26
-CPNG,18.3,16.07,13.85,0.51,20,2026-12-31,False,True,0.83,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 18.46, ""d"": -0.87, ""tg"": 23.67, ""info"": ""ספל 23.0 שבועות בעומק 28.2% · ידית 1.7%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 18.31, ""d"": -0.05, ""tg"": 22.5, ""info"": ""תורן +29% ב-20 ימים · דגל 7 ימים, תיקון 1.7%""}]",0.64,handle,18.46,-0.87,28.2,23.0,1.7,"Coupang, Inc.",NYSE,32.53
+MA,663.0,584.2,13.49,4.05,20,2026-12-31,False,True,-2.0,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 677.43, ""d"": -2.13, ""tg"": 729.27, ""info"": ""טווח 6.7% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.65,,,,,,,Mastercard Incorporated,NYSE,589.37
+CPNG,18.28,16.07,13.73,0.51,20,2026-12-31,False,True,0.72,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 18.46, ""d"": -0.98, ""tg"": 23.67, ""info"": ""ספל 23.0 שבועות בעומק 28.2% · ידית 1.7%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 18.31, ""d"": -0.16, ""tg"": 22.5, ""info"": ""תורן +29% ב-20 ימים · דגל 7 ימים, תיקון 1.7%""}]",0.64,handle,18.46,-0.98,28.2,23.0,1.7,"Coupang, Inc.",NYSE,32.53
+UHS,194.96,171.33,13.79,1.67,20,2026-12-31,False,True,-0.14,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 198.38, ""d"": -1.72, ""tg"": 222.1, ""info"": ""טווח 11.9% · 2 נגיעות למעלה, 2 למטה · 7.6 שבועות""}]",0.7,,,,,,,"Universal Health Services, Inc.",NYSE,11.26
 ODFL,168.55,195.75,-13.89,-2.09,0,2026-12-31,False,True,-1.4,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 175.55, ""d"": -3.99, ""tg"": 236.41, ""info"": ""3 שיאים ו-3 שפלים יורדים, מתכנסים · 23.4 שבועות""}]",0.44,,,,,,,"Old Dominion Freight Line, Inc.",NasdaqGS,35.22
-ACM,79.0,69.34,13.93,1.4,20,2026-12-31,False,True,-0.88,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 81.31, ""d"": -2.84, ""tg"": 100.86, ""info"": ""תורן +29% ב-20 ימים · דגל 17 ימים, תיקון 7.6%""}]",0.47,,,,,,,AECOM,NYSE,10.27
-V,434.08,380.44,14.1,3.99,20,2026-12-31,False,True,-2.04,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 439.72, ""d"": -1.28, ""tg"": 477.57, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 7.8 שבועות""}]",0.52,,,,,,,Visa Inc.,NYSE,826.09
-CPAY,462.11,403.65,14.48,4.37,20,2026-12-31,False,True,-0.77,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 465.63, ""d"": -0.76, ""tg"": 501.42, ""info"": ""טווח 7.6% · 2 נגיעות למעלה, 2 למטה · 6.4 שבועות""}]",0.55,,,,,,,"Corpay, Inc.",NYSE,29.79
-IOT,44.67,39.0,14.53,4.53,20,2026-12-31,False,True,0.27,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 43.4, ""d"": 2.93, ""tg"": 50.56, ""info"": ""ספל 7.8 שבועות בעומק 16.5% · ידית 1.5%""}, {""k"": ""db"", ""s"": ""setup"", ""lv"": 44.92, ""d"": -0.56, ""tg"": 52.35, ""info"": ""שתי תחתיות בהפרש 1.2% · 7.8 שבועות""}]",0.82,breakout,43.4,2.93,16.5,7.8,1.5,Samsara Inc.,NYSE,26.17
-WOLF,25.77,30.16,-14.54,-12.02,0,2026-12-31,False,True,-6.44,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 25.04, ""d"": 2.94, ""tg"": 37.61, ""info"": ""תורן +70% ב-5 ימים · דגל 6 ימים, תיקון 11.5%""}]",0.86,,,,,,,"Wolfspeed, Inc.",NYSE,1.48
-GIC,44.7,39.02,14.55,5.87,20,2026-12-31,False,True,-1.02,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 46.42, ""d"": -3.71, ""tg"": 50.11, ""info"": ""טווח 8.0% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.58,,,,,,,Global Industrial Company,NYSE,1.73
-ANRO,31.89,27.79,14.75,4.7,20,2026-12-31,False,True,-3.66,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.86, ""d"": -2.94, ""tg"": 39.53, ""info"": ""תורן +23% ב-11 ימים · דגל 5 ימים, תיקון 5.9%""}]",0.85,,,,,,,"Alto Neuroscience, Inc.",NYSE,1.33
-TNK,98.94,86.2,14.78,2.37,17,2026-12-31,False,True,0.44,"[{""k"": ""db"", ""s"": ""breakout"", ""lv"": 94.6, ""d"": 4.59, ""tg"": 107.47, ""info"": ""שתי תחתיות בהפרש 0.4% · 5.4 שבועות""}]",0.59,,,,,,,Teekay Tankers Ltd.,NYSE,3.42
-BWLP,24.34,21.2,14.8,3.04,19,2026-12-31,False,True,0.0,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 24.87, ""d"": -2.12, ""tg"": 29.46, ""info"": ""טווח 19.6% · 2 נגיעות למעלה, 2 למטה · 11.6 שבועות""}, {""k"": ""st"", ""s"": ""breakout"", ""lv"": 24.06, ""d"": 1.16, ""tg"": 28.65, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 11.0 שבועות""}]",0.83,,,,,,,BW LPG Limited,NYSE,3.7
+ACM,78.99,69.34,13.92,1.4,20,2026-12-31,False,True,-0.89,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 81.31, ""d"": -2.85, ""tg"": 100.86, ""info"": ""תורן +29% ב-20 ימים · דגל 17 ימים, תיקון 7.6%""}]",0.47,,,,,,,AECOM,NYSE,10.27
+V,434.24,380.44,14.14,3.99,20,2026-12-31,False,True,-2.0,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 439.72, ""d"": -1.25, ""tg"": 477.57, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 7.8 שבועות""}]",0.52,,,,,,,Visa Inc.,NYSE,826.09
+CPAY,461.87,403.65,14.42,4.37,20,2026-12-31,False,True,-0.82,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 465.63, ""d"": -0.81, ""tg"": 501.42, ""info"": ""טווח 7.6% · 2 נגיעות למעלה, 2 למטה · 6.4 שבועות""}]",0.55,,,,,,,"Corpay, Inc.",NYSE,29.79
+GIC,44.68,39.02,14.5,5.87,20,2026-12-31,False,True,-1.06,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 46.42, ""d"": -3.75, ""tg"": 50.11, ""info"": ""טווח 8.0% · 2 נגיעות למעלה, 2 למטה · 7.8 שבועות""}]",0.58,,,,,,,Global Industrial Company,NYSE,1.73
+WOLF,25.78,30.16,-14.52,-12.02,0,2026-12-31,False,True,-6.42,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 25.04, ""d"": 2.96, ""tg"": 37.61, ""info"": ""תורן +70% ב-5 ימים · דגל 6 ימים, תיקון 11.5%""}]",0.86,,,,,,,"Wolfspeed, Inc.",NYSE,1.48
+TNK,98.85,86.2,14.67,2.37,17,2026-12-31,False,True,0.35,"[{""k"": ""db"", ""s"": ""breakout"", ""lv"": 94.6, ""d"": 4.49, ""tg"": 107.47, ""info"": ""שתי תחתיות בהפרש 0.4% · 5.4 שבועות""}]",0.59,,,,,,,Teekay Tankers Ltd.,NYSE,3.42
+ANRO,31.91,27.79,14.82,4.7,20,2026-12-31,False,True,-3.6,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.86, ""d"": -2.88, ""tg"": 39.53, ""info"": ""תורן +23% ב-11 ימים · דגל 5 ימים, תיקון 5.9%""}]",0.85,,,,,,,"Alto Neuroscience, Inc.",NYSE,1.33
+LMND,42.65,50.1,-14.88,-3.84,0,2026-12-31,False,True,0.28,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 42.55, ""d"": 0.24, ""tg"": 52.57, ""info"": ""תורן +29% ב-7 ימים · דגל 6 ימים, תיקון 5.6%""}]",0.53,,,,,,,"Lemonade, Inc.",NYSE,3.31
 ICE,179.72,156.36,14.94,2.27,20,2026-12-31,False,True,-0.68,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 183.54, ""d"": -2.08, ""tg"": 197.59, ""info"": ""טווח 6.0% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.42,,,,,,,Intercontinental Exchange Inc.,NYSE,101.13
+IOT,44.91,39.01,15.13,4.54,20,2026-12-31,False,True,0.81,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 43.4, ""d"": 3.48, ""tg"": 50.56, ""info"": ""ספל 7.8 שבועות בעומק 16.5% · ידית 1.5%""}, {""k"": ""db"", ""s"": ""setup"", ""lv"": 44.92, ""d"": -0.02, ""tg"": 52.35, ""info"": ""שתי תחתיות בהפרש 1.2% · 7.8 שבועות""}]",0.82,breakout,43.4,3.48,16.5,7.8,1.5,Samsara Inc.,NYSE,26.17
 PI,191.11,165.79,15.27,4.07,20,2026-12-31,False,True,-2.95,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 195.33, ""d"": -2.16, ""tg"": 266.13, ""info"": ""תורן +49% ב-19 ימים · דגל 8 ימים, תיקון 8.3%""}]",0.53,,,,,,,"Impinj, Inc.",NasdaqGS,6.08
+TPC,99.72,86.5,15.28,2.73,20,2026-12-31,False,True,-2.49,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 101.25, ""d"": -1.51, ""tg"": 125.7, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 20.2 שבועות""}]",0.62,,,,,,,Tutor Perini Corporation,NYSE,5.38
 RELY,26.99,23.4,15.34,1.9,20,2026-12-31,False,True,1.35,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 27.07, ""d"": -0.3, ""tg"": 34.73, ""info"": ""תורן +39% ב-20 ימים · דגל 7 ימים, תיקון 3.7%""}, {""k"": ""db"", ""s"": ""setup"", ""lv"": 27.08, ""d"": -0.33, ""tg"": 34.33, ""info"": ""שתי תחתיות בהפרש 1.8% · 8.4 שבועות""}]",0.66,,,,,,,"Remitly Global, Inc.",NasdaqGS,5.7
-TPC,99.8,86.5,15.37,2.73,20,2026-12-31,False,True,-2.42,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 101.25, ""d"": -1.43, ""tg"": 125.7, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 20.2 שבועות""}]",0.62,,,,,,,Tutor Perini Corporation,NYSE,5.38
-MIR,19.47,16.85,15.53,0.51,20,2026-12-31,False,True,-1.64,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 20.08, ""d"": -3.08, ""tg"": 24.44, ""info"": ""תורן +27% ב-20 ימים · דגל 7 ימים, תיקון 3.1%""}]",0.46,,,,,,,"Mirion Technologies, Inc.",NYSE,4.97
 SANM,166.16,196.74,-15.54,-4.5,0,2026-12-31,False,True,-3.39,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 171.72, ""d"": -3.24, ""tg"": 218.2, ""info"": ""תורן +34% ב-16 ימים · דגל 9 ימים, תיקון 6.9%""}]",0.42,,,,,,,Sanmina Corporation,NasdaqGS,9.08
-GPGI,16.02,13.85,15.72,3.03,20,2026-12-31,False,True,-1.02,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 17.35, ""d"": -7.64, ""tg"": 24.1, ""info"": ""ספל 32.0 שבועות בעומק 38.9% · ידית 7.6%""}]",0.77,handle,17.35,-7.64,38.9,32.0,7.6,"GPGI, Inc.",NYSE,4.69
+MIR,19.47,16.85,15.56,0.51,20,2026-12-31,False,True,-1.62,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 20.08, ""d"": -3.06, ""tg"": 24.44, ""info"": ""תורן +27% ב-20 ימים · דגל 7 ימים, תיקון 3.1%""}]",0.46,,,,,,,"Mirion Technologies, Inc.",NYSE,4.97
+GPGI,16.03,13.85,15.75,3.03,20,2026-12-31,False,True,-0.99,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 17.35, ""d"": -7.61, ""tg"": 24.1, ""info"": ""ספל 32.0 שבועות בעומק 38.9% · ידית 7.6%""}]",0.77,handle,17.35,-7.61,38.9,32.0,7.6,"GPGI, Inc.",NYSE,4.69
 FFIV,465.99,402.55,15.76,2.22,17,2026-12-31,False,True,0.04,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 453.9, ""d"": 2.66, ""tg"": 608.68, ""info"": ""ספל 7.6 שבועות בעומק 34.1% · ידית 2.0%""}, {""k"": ""bf"", ""s"": ""breakout"", ""lv"": 444.86, ""d"": 4.75, ""tg"": 594.77, ""info"": ""תורן +49% ב-19 ימים · דגל 5 ימים, תיקון 2.0%""}, {""k"": ""rb"", ""s"": ""breakout"", ""lv"": 457.26, ""d"": 1.91, ""tg"": 610.53, ""info"": ""עומק 33.5% · 10.0 שבועות · התאמה לקשת 81%""}]",0.68,breakout,453.9,2.66,34.1,7.6,2.0,"F5, Inc.",NasdaqGS,26.52
 ALMR,33.33,28.77,15.85,4.66,17,2026-12-31,False,True,-3.14,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 34.84, ""d"": -4.33, ""tg"": 45.23, ""info"": ""תורן +42% ב-7 ימים · דגל 6 ימים, תיקון 2.9%""}]",0.87,,,,,,,"Alamar Biosciences, Inc.",NasdaqGS,2.39
-GRND,17.37,14.97,16.01,3.19,20,2026-12-31,False,True,-0.57,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 17.29, ""d"": 0.47, ""tg"": 22.54, ""info"": ""תורן +39% ב-20 ימים · דגל 6 ימים, תיקון 7.5%""}]",0.72,,,,,,,Grindr Inc.,NYSE,3.09
 XMTR,114.65,98.81,16.04,4.88,20,2026-12-31,False,True,-0.36,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 117.61, ""d"": -2.51, ""tg"": 140.66, ""info"": ""תורן +23% ב-7 ימים · דגל 7 ימים, תיקון 6.9%""}]",0.58,,,,,,,"Xometry, Inc.",NasdaqGS,6.63
-GRDN,50.25,43.29,16.08,4.88,20,2026-12-31,False,True,-1.35,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 52.68, ""d"": -4.62, ""tg"": 67.91, ""info"": ""תורן +38% ב-20 ימים · דגל 18 ימים, תיקון 8.2%""}]",0.31,,,,,,,"Guardian Pharmacy Services, Inc",NYSE,3.23
-LMND,41.93,50.1,-16.3,-3.85,0,2026-12-31,False,True,-1.41,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 42.65, ""d"": -1.68, ""tg"": 52.67, ""info"": ""תורן +29% ב-7 ימים · דגל 7 ימים, תיקון 5.6%""}]",0.53,,,,,,,"Lemonade, Inc.",NYSE,3.31
+TMO,718.0,618.74,16.04,5.65,20,2026-12-31,False,True,-0.94,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 721.13, ""d"": -0.43, ""tg"": 779.58, ""info"": ""טווח 7.7% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",0.67,,,,,,,Thermo Fisher Scientific Inc,NYSE,268.55
+GRND,17.38,14.97,16.08,3.19,20,2026-12-31,False,True,-0.52,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 17.29, ""d"": 0.53, ""tg"": 22.54, ""info"": ""תורן +39% ב-20 ימים · דגל 6 ימים, תיקון 7.5%""}]",0.72,,,,,,,Grindr Inc.,NYSE,3.09
+GRDN,50.26,43.29,16.11,4.88,20,2026-12-31,False,True,-1.33,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 52.68, ""d"": -4.6, ""tg"": 67.91, ""info"": ""תורן +38% ב-20 ימים · דגל 18 ימים, תיקון 8.2%""}]",0.31,,,,,,,"Guardian Pharmacy Services, Inc",NYSE,3.23
+BWLP,24.63,21.2,16.17,3.05,19,2026-12-31,False,True,1.2,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 24.87, ""d"": -0.95, ""tg"": 29.46, ""info"": ""טווח 19.6% · 2 נגיעות למעלה, 2 למטה · 11.6 שבועות""}, {""k"": ""st"", ""s"": ""breakout"", ""lv"": 24.06, ""d"": 2.37, ""tg"": 28.65, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 11.0 שבועות""}]",0.83,,,,,,,BW LPG Limited,NYSE,3.7
 TAP-A,49.6,42.63,16.34,0.58,17,2026-12-31,False,True,5.51,"[{""k"": ""db"", ""s"": ""breakout"", ""lv"": 47.43, ""d"": 4.57, ""tg"": 56.21, ""info"": ""שתי תחתיות בהפרש 1.1% · 8.8 שבועות""}, {""k"": ""rect"", ""s"": ""breakout"", ""lv"": 47.43, ""d"": 4.57, ""tg"": 56.21, ""info"": ""טווח 21.4% · 2 נגיעות למעלה, 2 למטה · 26.2 שבועות""}]",4.07,,,,,,,Molson Coors Beverage Company,NYSE,8.71
-TMO,720.32,618.75,16.42,5.65,20,2026-12-31,False,True,-0.62,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 721.13, ""d"": -0.11, ""tg"": 779.58, ""info"": ""טווח 7.7% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",0.67,,,,,,,Thermo Fisher Scientific Inc,NYSE,268.55
 VIAV,31.84,38.21,-16.67,-6.22,0,2026-12-31,False,True,-2.21,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 31.61, ""d"": 0.74, ""tg"": 41.84, ""info"": ""תורן +38% ב-18 ימים · דגל 7 ימים, תיקון 10.8%""}]",0.58,,,,,,,Viavi Solutions Inc.,NasdaqGS,8.01
-NSIT,172.36,147.65,16.74,8.08,20,2026-12-31,False,True,-2.63,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 178.72, ""d"": -3.56, ""tg"": 207.17, ""info"": ""טווח 16.0% · 2 נגיעות למעלה, 2 למטה · 9.2 שבועות""}]",0.37,,,,,,,"Insight Enterprises, Inc.",NasdaqGS,5.1
+NSIT,172.31,147.65,16.7,8.08,20,2026-12-31,False,True,-2.66,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 178.72, ""d"": -3.59, ""tg"": 207.17, ""info"": ""טווח 16.0% · 2 נגיעות למעלה, 2 למטה · 9.2 שבועות""}]",0.37,,,,,,,"Insight Enterprises, Inc.",NasdaqGS,5.1
 CORT,78.27,94.03,-16.76,3.05,0,2026-12-31,False,True,0.26,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 79.22, ""d"": -1.21, ""tg"": 99.59, ""info"": ""תורן +32% ב-20 ימים · דגל 7 ימים, תיקון 7.0%""}]",0.5,,,,,,,Corcept Therapeutics Incorporat,NasdaqCM,8.54
-DELL,357.77,430.53,-16.9,3.05,0,2026-12-31,False,True,-0.44,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 376.18, ""d"": -4.89, ""tg"": 474.34, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.8 שבועות""}]",0.42,,,,,,,Dell Technologies Inc.,NYSE,224.07
 PRG,45.96,39.2,17.24,3.58,20,2026-12-31,False,True,-0.54,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 47.2, ""d"": -2.64, ""tg"": 65.85, ""info"": ""שתי תחתיות בהפרש 2.8% · 25.0 שבועות""}, {""k"": ""rb"", ""s"": ""breakout"", ""lv"": 45.48, ""d"": 1.06, ""tg"": 61.58, ""info"": ""עומק 35.4% · 20.0 שבועות · התאמה לקשת 82%""}]",0.64,,,,,,,"PROG Holdings, Inc.",NYSE,1.8
-YUMC,53.53,45.61,17.37,2.02,20,2026-12-31,False,True,0.09,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 52.94, ""d"": 1.11, ""tg"": 66.28, ""info"": ""ספל 36.8 שבועות בעומק 25.2% · ידית 2.8%""}]",0.55,breakout,52.94,1.11,25.2,36.8,2.8,"Yum China Holdings, Inc.",NYSE,17.73
-HCA,508.67,433.14,17.44,2.34,20,2026-12-31,False,True,-0.69,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 510.95, ""d"": -0.45, ""tg"": 565.72, ""info"": ""טווח 10.4% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.37,,,,,,,"HCA Healthcare, Inc.",NYSE,106.99
+YUMC,53.53,45.61,17.36,2.02,20,2026-12-31,False,True,0.08,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 52.94, ""d"": 1.11, ""tg"": 66.28, ""info"": ""ספל 36.8 שבועות בעומק 25.2% · ידית 2.8%""}]",0.55,breakout,52.94,1.11,25.2,36.8,2.8,"Yum China Holdings, Inc.",NYSE,17.73
+CHWY,25.4,21.63,17.41,1.79,16,2026-12-31,False,True,-1.05,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 28.1, ""d"": -9.61, ""tg"": 39.14, ""info"": ""ספל 34.0 שבועות בעומק 39.3% · ידית 9.6%""}, {""k"": ""bf"", ""s"": ""breakout"", ""lv"": 25.2, ""d"": 0.81, ""tg"": 33.88, ""info"": ""תורן +45% ב-14 ימים · דגל 5 ימים, תיקון 6.8%""}]",0.68,handle,28.1,-9.61,39.3,34.0,9.6,"Chewy, Inc.",NYSE,10.08
+HCA,508.76,433.14,17.46,2.34,20,2026-12-31,False,True,-0.67,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 510.95, ""d"": -0.43, ""tg"": 565.72, ""info"": ""טווח 10.4% · 2 נגיעות למעלה, 2 למטה · 6.2 שבועות""}]",0.37,,,,,,,"HCA Healthcare, Inc.",NYSE,106.99
 ARQT,32.2,27.4,17.5,5.39,20,2026-12-31,False,True,-0.16,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.65, ""d"": -1.38, ""tg"": 40.3, ""info"": ""תורן +29% ב-20 ימים · דגל 7 ימים, תיקון 5.2%""}]",0.64,,,,,,,"Arcutis Biotherapeutics, Inc.",NasdaqGS,4.08
 SLDE,25.9,21.99,17.81,5.22,20,2026-12-31,False,True,-1.78,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 26.69, ""d"": -2.96, ""tg"": 30.19, ""info"": ""ספל 8.0 שבועות בעומק 13.1% · ידית 3.0%""}]",0.49,handle,26.69,-2.96,13.1,8.0,3.0,"Slide Insurance Holdings, Inc.",NasdaqGS,3.09
 YPF,38.4,46.73,-17.81,-2.89,0,2026-12-31,False,True,0.99,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 38.05, ""d"": 0.94, ""tg"": 45.3, ""info"": ""תורן +23% ב-18 ימים · דגל 5 ימים, תיקון 2.9%""}]",0.46,,,,,,,YPF Sociedad Anonima,NYSE,14.96
-CHWY,25.5,21.63,17.89,1.79,16,2026-12-31,False,True,-0.64,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 28.1, ""d"": -9.23, ""tg"": 39.14, ""info"": ""ספל 34.0 שבועות בעומק 39.3% · ידית 9.2%""}, {""k"": ""bf"", ""s"": ""breakout"", ""lv"": 25.4, ""d"": 0.4, ""tg"": 34.08, ""info"": ""תורן +45% ב-14 ימים · דגל 6 ימים, תיקון 7.4%""}]",0.68,handle,28.1,-9.23,39.3,34.0,9.2,"Chewy, Inc.",NYSE,10.08
 BAND,41.75,51.37,-18.73,-2.86,0,2026-12-31,False,True,-2.16,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 42.83, ""d"": -2.52, ""tg"": 54.03, ""info"": ""תורן +31% ב-6 ימים · דגל 6 ימים, תיקון 11.0%""}]",0.85,,,,,,,Bandwidth Inc.,NasdaqGS,1.38
+MANE,140.71,118.41,18.83,4.27,20,2026-12-31,False,True,-2.39,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 144.67, ""d"": -2.74, ""tg"": 174.23, ""info"": ""תורן +24% ב-9 ימים · דגל 5 ימים, תיקון 6.0%""}]",0.39,,,,,,,"Veradermics, Incorporated",NYSE,6.08
 MTSI,226.23,280.52,-19.35,-5.22,0,2026-12-31,False,True,-1.27,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 220.33, ""d"": 2.68, ""tg"": 297.23, ""info"": ""תורן +39% ב-19 ימים · דגל 6 ימים, תיקון 11.8%""}]",0.48,,,,,,,MACOM Technology Solutions Hold,NasdaqGS,17.6
 AMLX,31.36,26.23,19.57,9.92,20,2026-12-31,False,True,-0.6,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 34.24, ""d"": -8.41, ""tg"": 42.22, ""info"": ""ספל 12.6 שבועות בעומק 23.3% · ידית 8.4%""}, {""k"": ""bf"", ""s"": ""breakout"", ""lv"": 31.08, ""d"": 0.91, ""tg"": 39.3, ""info"": ""תורן +32% ב-17 ימים · דגל 5 ימים, תיקון 4.5%""}]",0.97,handle,34.24,-8.41,23.3,12.6,8.4,"Amylyx Pharmaceuticals, Inc.",NasdaqGS,4.06
 FLUT,71.96,89.59,-19.68,-3.94,0,2026-12-31,False,True,1.12,"[{""k"": ""fw"", ""s"": ""setup"", ""lv"": 74.82, ""d"": -3.82, ""tg"": 112.4, ""info"": ""2 שיאים ו-2 שפלים יורדים, מתכנסים · 24.0 שבועות""}]",1.18,,,,,,,Flutter Entertainment plc,NYSE,12.37
-CACI,719.43,598.13,20.28,5.07,20,2026-12-31,False,True,-0.46,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 714.82, ""d"": 0.65, ""tg"": 862.7, ""info"": ""תורן +25% ב-11 ימים · דגל 14 ימים, תיקון 6.2%""}]",0.82,,,,,,,"CACI International, Inc.",NYSE,16.05
-ORCL,111.01,139.25,-20.28,-6.94,0,2026-12-31,False,True,-2.12,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 115.98, ""d"": -4.29, ""tg"": 142.16, ""info"": ""תורן +28% ב-10 ימים · דגל 7 ימים, תיקון 6.2%""}]",0.64,,,,,,,Oracle Corporation,NYSE,356.08
+CACI,719.45,598.13,20.28,5.07,20,2026-12-31,False,True,-0.46,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 714.82, ""d"": 0.65, ""tg"": 862.7, ""info"": ""תורן +25% ב-11 ימים · דגל 14 ימים, תיקון 6.2%""}]",0.82,,,,,,,"CACI International, Inc.",NYSE,16.05
 POWI,44.67,56.08,-20.35,-6.67,0,2026-12-31,False,True,-1.15,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 46.26, ""d"": -3.43, ""tg"": 53.81, ""info"": ""טווח 18.8% · 2 נגיעות למעלה, 2 למטה · 6.8 שבועות""}]",0.74,,,,,,,"Power Integrations, Inc.",NasdaqGS,2.53
+ORCL,110.84,139.25,-20.4,-6.94,0,2026-12-31,False,True,-2.27,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 115.98, ""d"": -4.43, ""tg"": 142.16, ""info"": ""תורן +28% ב-10 ימים · דגל 7 ימים, תיקון 6.2%""}]",0.64,,,,,,,Oracle Corporation,NYSE,356.08
 ALGM,31.27,39.35,-20.52,-5.02,0,2026-12-31,False,True,-0.71,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.02, ""d"": -2.34, ""tg"": 41.45, ""info"": ""תורן +37% ב-20 ימים · דגל 7 ימים, תיקון 10.0%""}]",0.33,,,,,,,"Allegro MicroSystems, Inc.",NasdaqGS,5.87
-MANE,142.76,118.43,20.55,4.28,20,2026-12-31,False,True,-0.96,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 144.67, ""d"": -1.32, ""tg"": 174.23, ""info"": ""תורן +24% ב-9 ימים · דגל 5 ימים, תיקון 6.0%""}]",0.39,,,,,,,"Veradermics, Incorporated",NYSE,6.08
-BMA,58.36,73.64,-20.75,-2.94,0,2026-12-31,False,True,-0.09,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 58.09, ""d"": 0.47, ""tg"": 69.36, ""info"": ""תורן +23% ב-12 ימים · דגל 6 ימים, תיקון 3.7%""}]",0.41,,,,,,,Banco Macro S.A.,NYSE,3.67
 ARGX,1149.43,951.62,20.79,5.18,20,2026-12-31,False,True,-0.46,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 1142.24, ""d"": 0.63, ""tg"": 1442.7, ""info"": ""תורן +34% ב-19 ימים · דגל 16 ימים, תיקון 5.9%""}]",0.35,,,,,,,argenx SE,NasdaqGS,72.62
-STN,90.57,74.88,20.95,1.54,20,2026-12-31,False,True,-0.65,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 90.54, ""d"": 0.04, ""tg"": 108.39, ""info"": ""תורן +24% ב-19 ימים · דגל 13 ימים, תיקון 4.1%""}]",0.6,,,,,,,Stantec Inc,NYSE,10.09
+BMA,58.32,73.64,-20.8,-2.94,0,2026-12-31,False,True,-0.15,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 58.09, ""d"": 0.4, ""tg"": 69.36, ""info"": ""תורן +23% ב-12 ימים · דגל 6 ימים, תיקון 3.7%""}]",0.41,,,,,,,Banco Macro S.A.,NYSE,3.67
+STN,90.59,74.88,20.97,1.54,20,2026-12-31,False,True,-0.64,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 90.54, ""d"": 0.05, ""tg"": 108.39, ""info"": ""תורן +24% ב-19 ימים · דגל 13 ימים, תיקון 4.1%""}]",0.6,,,,,,,Stantec Inc,NYSE,10.09
 FLEX,85.96,109.02,-21.15,-5.67,0,2026-12-31,False,True,-0.03,"[{""k"": ""ch"", ""s"": ""setup"", ""lv"": 88.81, ""d"": -3.21, ""tg"": 114.39, ""info"": ""ספל 7.0 שבועות בעומק 28.8% · ידית 4.8%""}, {""k"": ""bf"", ""s"": ""setup"", ""lv"": 87.11, ""d"": -1.32, ""tg"": 109.68, ""info"": ""תורן +34% ב-19 ימים · דגל 8 ימים, תיקון 4.8%""}]",0.91,handle,88.81,-3.21,28.8,7.0,4.8,Flex Ltd.,NasdaqGS,31.77
-STX,600.13,762.35,-21.28,-3.66,0,2026-12-31,False,True,-1.06,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 598.26, ""d"": 0.31, ""tg"": 771.8, ""info"": ""תורן +38% ב-18 ימים · דגל 7 ימים, תיקון 6.6%""}]",0.59,,,,,,,Seagate Technology Holdings PLC,NasdaqGS,139.25
+STX,599.93,762.35,-21.3,-3.66,0,2026-12-31,False,True,-1.1,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 598.26, ""d"": 0.28, ""tg"": 771.8, ""info"": ""תורן +38% ב-18 ימים · דגל 7 ימים, תיקון 6.6%""}]",0.59,,,,,,,Seagate Technology Holdings PLC,NasdaqGS,139.25
 SHOP,172.09,141.76,21.4,5.63,20,2026-12-31,False,True,-2.25,"[{""k"": ""db"", ""s"": ""setup"", ""lv"": 179.22, ""d"": -3.98, ""tg"": 234.72, ""info"": ""שתי תחתיות בהפרש 2.3% · 10.2 שבועות""}]",0.46,,,,,,,Shopify Inc.,NasdaqGS,226.51
 SITM,147.95,188.43,-21.48,-5.94,0,2026-12-31,False,True,-2.15,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 147.41, ""d"": 0.37, ""tg"": 203.8, ""info"": ""תורן +47% ב-18 ימים · דגל 7 ימים, תיקון 10.5%""}]",0.36,,,,,,,SiTime Corporation,NasdaqGM,13.7
 WDC,346.04,440.96,-21.53,-4.15,0,2026-12-31,False,True,-1.92,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 356.15, ""d"": -2.84, ""tg"": 475.21, ""info"": ""תורן +46% ב-18 ימים · דגל 9 ימים, תיקון 7.7%""}]",0.51,,,,,,,Western Digital Corporation,NasdaqGS,132.07
 LILA,10.13,8.33,21.61,8.61,20,2026-12-31,False,True,-1.46,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 10.21, ""d"": -0.78, ""tg"": 12.36, ""info"": ""תורן +24% ב-20 ימים · דגל 6 ימים, תיקון 6.5%""}]",0.4,,,,,,,Liberty Latin America Ltd.,NasdaqGS,1.92
 EFOR,36.99,30.35,21.87,8.24,20,2026-12-31,False,True,-0.35,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 37.97, ""d"": -2.58, ""tg"": 47.71, ""info"": ""תורן +34% ב-10 ימים · דגל 18 ימים, תיקון 11.5%""}]",0.3,,,,,,,"Everforth, Inc.",NYSE,1.53
-GGAL,31.08,40.44,-23.15,-4.01,0,2026-12-31,False,True,-1.27,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 31.37, ""d"": -0.92, ""tg"": 38.23, ""info"": ""תורן +27% ב-19 ימים · דגל 6 ימים, תיקון 3.2%""}]",0.76,,,,,,,Grupo Financiero Galicia S.A.,NasdaqCM,5.33
+GGAL,31.07,40.44,-23.17,-4.01,0,2026-12-31,False,True,-1.3,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 31.37, ""d"": -0.96, ""tg"": 38.23, ""info"": ""תורן +27% ב-19 ימים · דגל 6 ימים, תיקון 3.2%""}]",0.76,,,,,,,Grupo Financiero Galicia S.A.,NasdaqCM,5.33
 LITE,605.47,792.44,-23.59,-5.23,0,2026-12-31,False,True,-2.41,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 616.47, ""d"": -1.78, ""tg"": 855.35, ""info"": ""תורן +52% ב-18 ימים · דגל 9 ימים, תיקון 11.3%""}]",0.47,,,,,,,Lumentum Holdings Inc.,NasdaqGS,56.26
-TPB,52.96,69.63,-23.94,-6.23,0,2026-12-31,False,True,-3.62,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 54.7, ""d"": -3.18, ""tg"": 65.48, ""info"": ""תורן +24% ב-15 ימים · דגל 10 ימים, תיקון 7.2%""}]",0.64,,,,,,,"Turning Point Brands, Inc.",NYSE,1.09
 VCYT,33.09,43.5,-23.94,-2.28,0,2026-12-31,False,True,-0.6,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 32.47, ""d"": 1.9, ""tg"": 43.71, ""info"": ""תורן +45% ב-20 ימים · דגל 5 ימים, תיקון 6.7%""}]",0.37,,,,,,,"Veracyte, Inc.",NasdaqGM,2.69
+TPB,52.87,69.62,-24.06,-6.23,0,2026-12-31,False,True,-3.79,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 54.7, ""d"": -3.34, ""tg"": 65.48, ""info"": ""תורן +24% ב-15 ימים · דגל 10 ימים, תיקון 7.2%""}]",0.64,,,,,,,"Turning Point Brands, Inc.",NYSE,1.09
 NAVN,32.22,25.84,24.69,7.19,20,2026-12-31,False,True,0.69,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 32.62, ""d"": -1.22, ""tg"": 42.48, ""info"": ""תורן +41% ב-19 ימים · דגל 8 ימים, תיקון 6.7%""}]",0.8,,,,,,,"Navan, Inc.",NasdaqGS,8.45
-FIX,1153.32,1533.2,-24.78,-6.12,0,2026-12-31,False,True,-1.81,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 1179.27, ""d"": -2.2, ""tg"": 1537.23, ""info"": ""ראש 10.6% מתחת לכתפיים · 6.6 שבועות""}]",0.43,,,,,,,"Comfort Systems USA, Inc.",NYSE,41.09
-ZETA,36.47,28.91,26.17,9.02,20,2026-12-31,False,True,0.16,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 35.11, ""d"": 3.86, ""tg"": 44.52, ""info"": ""תורן +32% ב-19 ימים · דגל 5 ימים, תיקון 5.4%""}]",0.8,,,,,,,Zeta Global Holdings Corp.,NYSE,9.57
-CRL,358.48,283.4,26.5,9.26,20,2026-12-31,False,True,-0.57,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 363.49, ""d"": -1.38, ""tg"": 412.66, ""info"": ""טווח 12.8% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",0.4,,,,,,,Charles River Laboratories Inte,NYSE,17.28
-RHLD,171.67,135.58,26.62,5.52,20,2026-12-31,False,True,-1.26,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 171.77, ""d"": -0.06, ""tg"": 216.76, ""info"": ""תורן +33% ב-20 ימים · דגל 5 ימים, תיקון 4.4%""}]",0.67,,,,,,,Resolute Holdings Management,NYSE,1.36
-MTZ,185.94,253.65,-26.69,-10.63,0,2026-12-31,False,True,-1.09,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 192.57, ""d"": -3.44, ""tg"": 240.43, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.8 שבועות""}]",0.53,,,,,,,"MasTec, Inc.",NYSE,15.1
+FIX,1153.66,1533.2,-24.75,-6.12,0,2026-12-31,False,True,-1.78,"[{""k"": ""ihs"", ""s"": ""setup"", ""lv"": 1179.27, ""d"": -2.17, ""tg"": 1537.23, ""info"": ""ראש 10.6% מתחת לכתפיים · 6.6 שבועות""}]",0.43,,,,,,,"Comfort Systems USA, Inc.",NYSE,41.09
+ZETA,36.48,28.91,26.2,9.02,20,2026-12-31,False,True,0.19,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 35.11, ""d"": 3.89, ""tg"": 44.52, ""info"": ""תורן +32% ב-19 ימים · דגל 5 ימים, תיקון 5.4%""}]",0.8,,,,,,,Zeta Global Holdings Corp.,NYSE,9.57
+CRL,358.59,283.4,26.53,9.27,20,2026-12-31,False,True,-0.54,"[{""k"": ""rect"", ""s"": ""setup"", ""lv"": 363.49, ""d"": -1.35, ""tg"": 412.66, ""info"": ""טווח 12.8% · 2 נגיעות למעלה, 2 למטה · 7.2 שבועות""}]",0.4,,,,,,,Charles River Laboratories Inte,NYSE,17.28
+RHLD,171.55,135.58,26.53,5.52,20,2026-12-31,False,True,-1.33,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 171.77, ""d"": -0.13, ""tg"": 216.76, ""info"": ""תורן +33% ב-20 ימים · דגל 5 ימים, תיקון 4.4%""}]",0.67,,,,,,,Resolute Holdings Management,NYSE,1.36
 RKLB,51.93,70.85,-26.7,-9.95,0,2026-12-31,False,True,-2.86,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 51.58, ""d"": 0.68, ""tg"": 67.28, ""info"": ""תורן +35% ב-20 ימים · דגל 5 ימים, תיקון 11.3%""}]",0.74,,,,,,,Rocket Lab Corporation,NasdaqGS,35.98
+CLS,224.75,307.15,-26.83,-6.44,0,2026-12-31,False,True,-0.31,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 227.05, ""d"": -1.01, ""tg"": 282.12, ""info"": ""תורן +29% ב-9 ימים · דגל 8 ימים, תיקון 7.5%""}]",0.51,,,,,,,"Celestica, Inc.",NYSE,28.43
 ADEA,17.41,23.79,-26.83,-6.46,0,2026-12-31,False,True,-0.34,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 17.54, ""d"": -0.77, ""tg"": 22.86, ""info"": ""תורן +41% ב-20 ימים · דגל 7 ימים, תיקון 3.5%""}]",0.79,,,,,,,Adeia Inc.,NasdaqGS,1.93
-CLS,224.53,307.15,-26.9,-6.44,0,2026-12-31,False,True,-0.41,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 227.05, ""d"": -1.11, ""tg"": 282.12, ""info"": ""תורן +29% ב-9 ימים · דגל 8 ימים, תיקון 7.5%""}]",0.51,,,,,,,"Celestica, Inc.",NYSE,28.43
-PD,17.09,13.44,27.13,10.44,20,2026-12-31,False,True,-2.23,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 17.0, ""d"": 0.55, ""tg"": 19.96, ""info"": ""תורן +21% ב-6 ימים · דגל 13 ימים, תיקון 7.4%""}]",1.0,,,,,,,"PagerDuty, Inc.",NYSE,1.36
-RDDT,104.9,144.94,-27.62,-4.73,0,2026-12-31,False,True,-2.5,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 105.93, ""d"": -0.98, ""tg"": 131.05, ""info"": ""תורן +28% ב-20 ימים · דגל 5 ימים, תיקון 6.8%""}]",0.77,,,,,,,"Reddit, Inc.",NYSE,20.77
+MTZ,185.42,253.65,-26.9,-10.63,0,2026-12-31,False,True,-1.36,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 192.57, ""d"": -3.71, ""tg"": 240.43, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.8 שבועות""}]",0.53,,,,,,,"MasTec, Inc.",NYSE,15.1
+PD,17.15,13.44,27.57,10.44,20,2026-12-31,False,True,-1.89,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 17.0, ""d"": 0.9, ""tg"": 19.96, ""info"": ""תורן +21% ב-6 ימים · דגל 13 ימים, תיקון 7.4%""}]",1.0,,,,,,,"PagerDuty, Inc.",NYSE,1.36
 MRVL,155.48,216.14,-28.07,-1.24,0,2026-12-31,False,True,-1.57,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 153.94, ""d"": 1.0, ""tg"": 208.35, ""info"": ""תורן +44% ב-18 ימים · דגל 7 ימים, תיקון 9.1%""}]",0.5,,,,,,,"Marvell Technology, Inc.",NasdaqGS,142.05
+RDDT,104.22,144.93,-28.09,-4.74,0,2026-12-31,False,True,-3.13,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 105.93, ""d"": -1.62, ""tg"": 131.05, ""info"": ""תורן +28% ב-20 ימים · דגל 5 ימים, תיקון 6.8%""}]",0.77,,,,,,,"Reddit, Inc.",NYSE,20.77
 IQMX,13.12,10.2,28.6,0.56,13,2026-12-31,False,True,-0.08,"[{""k"": ""htf"", ""s"": ""breakout"", ""lv"": 12.75, ""d"": 2.91, ""tg"": 21.0, ""info"": ""זינוק +134% ב-17 ימים · דגל 6 ימים, תיקון 11.5%""}]",0.77,,,,,,,IQM Quantum Computers Oyj,NasdaqGS,2.63
+U,52.69,40.78,29.2,8.65,20,2026-12-31,False,True,-0.96,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 54.15, ""d"": -2.7, ""tg"": 63.55, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.4 שבועות""}]",0.47,,,,,,,Unity Software Inc.,NYSE,23.61
 EXTR,34.46,26.65,29.32,3.68,20,2026-12-31,False,True,-2.87,"[{""k"": ""ch"", ""s"": ""breakout"", ""lv"": 33.48, ""d"": 2.93, ""tg"": 46.1, ""info"": ""ספל 22.6 שבועות בעומק 37.7% · ידית 1.6%""}]",1.0,breakout,33.48,2.93,37.7,22.6,1.6,"Extreme Networks, Inc.",NasdaqGS,4.65
-U,52.75,40.78,29.35,8.65,20,2026-12-31,False,True,-0.85,"[{""k"": ""at"", ""s"": ""setup"", ""lv"": 54.15, ""d"": -2.59, ""tg"": 63.55, ""info"": ""2 נגיעות בהתנגדות · 2 שפלים עולים · 6.4 שבועות""}]",0.47,,,,,,,Unity Software Inc.,NYSE,23.61
 KTOS,31.8,45.06,-29.44,-6.89,0,2026-12-31,False,True,-1.59,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 31.75, ""d"": 0.15, ""tg"": 39.64, ""info"": ""תורן +29% ב-20 ימים · דגל 5 ימים, תיקון 5.5%""}]",0.76,,,,,,,Kratos Defense & Security Solut,NasdaqGS,6.08
-VOYG,21.27,30.18,-29.51,-5.65,0,2026-12-31,False,True,-0.79,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 21.74, ""d"": -2.15, ""tg"": 27.57, ""info"": ""תורן +33% ב-18 ימים · דגל 7 ימים, תיקון 9.6%""}]",0.65,,,,,,,"Voyager Technologies, Inc.",NYSE,1.33
 HLF,17.78,13.71,29.67,4.36,20,2026-12-31,False,True,-1.11,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 18.5, ""d"": -3.88, ""tg"": 22.09, ""info"": ""תורן +24% ב-17 ימים · דגל 16 ימים, תיקון 6.8%""}]",0.5,,,,,,,Herbalife Ltd.,NYSE,1.89
-CIEN,254.38,365.86,-30.47,-9.67,0,2026-12-31,False,True,-2.58,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 247.3, ""d"": 2.86, ""tg"": 311.66, ""info"": ""תורן +28% ב-5 ימים · דגל 6 ימים, תיקון 10.3%""}]",0.51,,,,,,,Ciena Corporation,NYSE,37.01
+VOYG,21.03,30.17,-30.31,-5.66,0,2026-12-31,False,True,-1.91,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 21.74, ""d"": -3.25, ""tg"": 27.57, ""info"": ""תורן +33% ב-18 ימים · דגל 7 ימים, תיקון 9.6%""}]",0.65,,,,,,,"Voyager Technologies, Inc.",NYSE,1.33
+CIEN,254.4,365.86,-30.46,-9.67,0,2026-12-31,False,True,-2.57,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 247.3, ""d"": 2.87, ""tg"": 311.66, ""info"": ""תורן +28% ב-5 ימים · דגל 6 ימים, תיקון 10.3%""}]",0.51,,,,,,,Ciena Corporation,NYSE,37.01
 BIIB,302.68,231.71,30.63,6.63,20,2026-12-31,False,True,-0.56,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 299.62, ""d"": 1.02, ""tg"": 363.94, ""info"": ""תורן +26% ב-19 ימים · דגל 14 ימים, תיקון 4.5%""}]",0.46,,,,,,,Biogen Inc.,NasdaqGS,44.99
 RLAY,24.71,18.81,31.35,7.29,20,2026-12-31,False,True,-0.64,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 24.72, ""d"": -0.04, ""tg"": 32.84, ""info"": ""תורן +46% ב-11 ימים · דגל 5 ימים, תיקון 4.2%""}]",0.59,,,,,,,"Relay Therapeutics, Inc.",NasdaqGM,5.5
 SMMT,21.41,16.22,32.01,5.44,20,2026-12-31,False,True,0.75,"[{""k"": ""htf"", ""s"": ""breakout"", ""lv"": 21.18, ""d"": 1.09, ""tg"": 40.28, ""info"": ""זינוק +192% ב-9 ימים · דגל 14 ימים, תיקון 22.5%""}]",0.33,,,,,,,Summit Therapeutics Inc.,NasdaqGM,16.99
 ARM,171.57,256.8,-33.19,-3.46,0,2026-12-31,False,True,-2.18,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 178.49, ""d"": -3.88, ""tg"": 223.79, ""info"": ""תורן +30% ב-5 ימים · דגל 7 ימים, תיקון 11.1%""}]",0.6,,,,,,,Arm Holdings plc,NasdaqGS,187.68
 FEIM,94.62,71.02,33.24,4.81,15,2026-12-31,False,True,-1.73,"[{""k"": ""htf"", ""s"": ""setup"", ""lv"": 96.06, ""d"": -1.5, ""tg"": 146.89, ""info"": ""זינוק +95% ב-18 ימים · דגל 7 ימים, תיקון 10.6%""}]",0.64,,,,,,,"Frequency Electronics, Inc.",NasdaqGM,1.09
 ALKS,65.01,48.7,33.48,6.96,20,2026-12-31,False,True,-1.02,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 67.53, ""d"": -3.73, ""tg"": 92.17, ""info"": ""תורן +55% ב-19 ימים · דגל 8 ימים, תיקון 6.0%""}]",0.47,,,,,,,Alkermes plc,NasdaqGS,11.04
-DOCN,77.67,116.98,-33.6,-7.23,0,2026-12-31,False,True,-2.3,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 80.63, ""d"": -3.67, ""tg"": 100.77, ""info"": ""תורן +30% ב-19 ימים · דגל 8 ימים, תיקון 8.5%""}]",0.34,,,,,,,"DigitalOcean Holdings, Inc.",NYSE,9.38
+DOCN,77.68,116.98,-33.59,-7.23,0,2026-12-31,False,True,-2.29,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 80.63, ""d"": -3.65, ""tg"": 100.77, ""info"": ""תורן +30% ב-19 ימים · דגל 8 ימים, תיקון 8.5%""}]",0.34,,,,,,,"DigitalOcean Holdings, Inc.",NYSE,9.38
 CHKP,192.62,142.51,35.17,5.62,20,2026-12-31,False,True,-1.69,"[{""k"": ""rb"", ""s"": ""breakout"", ""lv"": 190.0, ""d"": 1.38, ""tg"": 267.53, ""info"": ""עומק 40.8% · 48.0 שבועות · התאמה לקשת 86%""}]",0.96,,,,,,,Check Point Software Technologi,NasdaqGS,20.0
-NET,410.3,302.09,35.82,7.5,20,2026-12-31,False,True,-1.61,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 397.98, ""d"": 3.1, ""tg"": 521.02, ""info"": ""תורן +45% ב-20 ימים · דגל 5 ימים, תיקון 2.4%""}]",0.92,,,,,,,"Cloudflare, Inc.",NYSE,149.45
-HNGE,130.88,96.32,35.89,11.07,20,2026-12-31,False,True,-1.09,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 132.79, ""d"": -1.44, ""tg"": 160.06, ""info"": ""תורן +26% ב-20 ימים · דגל 7 ימים, תיקון 1.7%""}]",0.44,,,,,,,"Hinge Health, Inc.",NYSE,10.75
+NET,410.13,302.08,35.77,7.5,20,2026-12-31,False,True,-1.65,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 397.98, ""d"": 3.05, ""tg"": 521.02, ""info"": ""תורן +45% ב-20 ימים · דגל 5 ימים, תיקון 2.4%""}]",0.92,,,,,,,"Cloudflare, Inc.",NYSE,149.45
+HNGE,130.89,96.32,35.9,11.07,20,2026-12-31,False,True,-1.08,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 132.79, ""d"": -1.43, ""tg"": 160.06, ""info"": ""תורן +26% ב-20 ימים · דגל 7 ימים, תיקון 1.7%""}]",0.44,,,,,,,"Hinge Health, Inc.",NYSE,10.75
 LSCC,175.99,128.89,36.54,3.76,20,2026-12-31,False,True,-2.14,"[{""k"": ""htf"", ""s"": ""setup"", ""lv"": 178.55, ""d"": -1.43, ""tg"": 275.66, ""info"": ""זינוק +104% ב-35 ימים · דגל 7 ימים, תיקון 5.4%""}]",1.28,,,,,,,Lattice Semiconductor Corporati,NasdaqGS,25.58
 PRCH,23.71,17.15,38.28,11.11,20,2026-12-31,False,True,-0.46,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 23.66, ""d"": 0.21, ""tg"": 27.65, ""info"": ""תורן +20% ב-12 ימים · דגל 11 ימים, תיקון 4.5%""}]",0.48,,,,,,,"Porch Group, Inc.",NasdaqCM,2.72
 TSEM,125.34,203.97,-38.55,-7.0,0,2026-12-31,False,True,-1.95,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 119.79, ""d"": 4.63, ""tg"": 154.96, ""info"": ""תורן +30% ב-18 ימים · דגל 5 ימים, תיקון 11.2%""}]",0.33,,,,,,,Tower Semiconductor Ltd.,NasdaqGS,14.51
 INSM,170.29,122.15,39.41,6.32,20,2026-12-31,False,True,-0.03,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 170.24, ""d"": 0.03, ""tg"": 236.69, ""info"": ""תורן +64% ב-19 ימים · דגל 19 ימים, תיקון 0.6%""}]",0.18,,,,,,,Insmed Incorporated,NasdaqGS,37.58
 MXL,42.97,71.35,-39.78,-7.56,0,2026-12-31,False,True,-3.76,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 41.87, ""d"": 2.62, ""tg"": 55.24, ""info"": ""תורן +32% ב-18 ימים · דגל 5 ימים, תיקון 11.6%""}]",0.4,,,,,,,"MaxLinear, Inc",NasdaqGS,4.06
-BAH,109.93,78.62,39.82,5.62,20,2026-12-31,False,True,-1.17,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 109.6, ""d"": 0.3, ""tg"": 138.34, ""info"": ""תורן +35% ב-13 ימים · דגל 11 ימים, תיקון 7.0%""}]",0.71,,,,,,,Booz Allen Hamilton Holding Cor,NYSE,13.19
+BAH,109.92,78.62,39.81,5.62,20,2026-12-31,False,True,-1.18,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 109.6, ""d"": 0.29, ""tg"": 138.34, ""info"": ""תורן +35% ב-13 ימים · דגל 11 ימים, תיקון 7.0%""}]",0.71,,,,,,,Booz Allen Hamilton Holding Cor,NYSE,13.19
 QLYS,250.82,178.65,40.39,12.03,20,2026-12-31,False,True,-2.29,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 249.34, ""d"": 0.59, ""tg"": 327.75, ""info"": ""תורן +45% ב-16 ימים · דגל 14 ימים, תיקון 10.8%""}]",1.42,,,,,,,"Qualys, Inc.",NasdaqGS,8.96
 RSI,12.77,21.85,-41.56,-8.18,0,2026-12-31,False,True,0.39,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 12.93, ""d"": -1.24, ""tg"": 15.58, ""info"": ""תורן +24% ב-13 ימים · דגל 7 ימים, תיקון 6.5%""}]",0.6,,,,,,,"Rush Street Interactive, Inc.",NYSE,3.1
 SLN,19.9,13.94,42.78,14.37,20,2026-12-31,False,True,0.1,"[{""k"": ""htf"", ""s"": ""breakout"", ""lv"": 19.86, ""d"": 0.18, ""tg"": 31.2, ""info"": ""זינוק +131% ב-29 ימים · דגל 18 ימים, תיקון 0.8%""}]",0.27,,,,,,,Silence Therapeutics Plc - Amer,NasdaqGM,1.26
 TTMI,66.13,117.33,-43.64,-10.4,0,2026-12-31,False,True,-1.31,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 64.13, ""d"": 3.11, ""tg"": 81.44, ""info"": ""תורן +30% ב-16 ימים · דגל 6 ימים, תיקון 9.3%""}]",0.35,,,,,,,"TTM Technologies, Inc.",NasdaqGS,7.06
 GPCR,18.76,35.31,-46.87,-6.78,0,2026-12-31,False,True,0.11,"[{""k"": ""bf"", ""s"": ""breakout"", ""lv"": 18.71, ""d"": 0.24, ""tg"": 24.59, ""info"": ""תורן +36% ב-18 ימים · דגל 7 ימים, תיקון 11.4%""}]",1.27,,,,,,,Structure Therapeutics Inc.,NasdaqGM,1.34
+MGRT,164.78,109.49,50.5,4.08,20,2026-12-31,False,True,-4.2,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 171.53, ""d"": -3.93, ""tg"": 211.8, ""info"": ""תורן +30% ב-12 ימים · דגל 6 ימים, תיקון 6.7%""}]",1.91,,,,,,,Mega Fortune Company Limited,NasdaqCM,2.36
 REPL,23.33,15.09,54.57,21.41,20,2026-12-31,False,True,2.08,"[{""k"": ""htf"", ""s"": ""breakout"", ""lv"": 23.2, ""d"": 0.54, ""tg"": 39.24, ""info"": ""זינוק +148% ב-35 ימים · דגל 12 ימים, תיקון 14.7%""}]",1.02,,,,,,,"Replimune Group, Inc.",NasdaqGS,2.17
 MRNA,255.19,151.59,68.34,20.8,20,2026-12-31,False,True,-1.8,"[{""k"": ""st"", ""s"": ""breakout"", ""lv"": 248.9, ""d"": 2.53, ""tg"": 322.9, ""info"": ""2 שיאים יורדים · 2 שפלים עולים · 6.6 שבועות""}]",0.59,,,,,,,"Moderna, Inc.",NasdaqGS,105.15
 GDYN,15.66,9.22,69.82,13.89,20,2026-12-31,False,True,-0.67,"[{""k"": ""bf"", ""s"": ""setup"", ""lv"": 15.83, ""d"": -1.03, ""tg"": 18.98, ""info"": ""תורן +25% ב-20 ימים · דגל 7 ימים, תיקון 4.2%""}]",0.48,,,,,,,"Grid Dynamics Holdings, Inc.",NasdaqCM,1.27
